@@ -1,0 +1,29 @@
+SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only voices, breathing and sound effects. Bus engine, footsteps, street chatter, birds; a near-silence in the stand-off; watch chimes.
+
+REFERENCES. @image1 REN. @image2 MARA. @image3 passersby. @image4 bus interior. @image5 INVENTORY screen. @image6 edge of town. @image7 crossroads. @image8 CHALLENGE SENT screen. @image9 CHALLENGE! screen. @image10 bus, side without doors.
+
+40-second hand-drawn anime film drama scene: REN rides into town, locks eyes with MARA from diagonally opposite corners of a crossroads and challenges her on his watch; she accepts.
+
+CHARACTERS. REN (@image1): 17, dark brown skin, spiky purple hair, white hoodie, red scarf; a relaxed, playful voice. MARA (@image2): green ponytail, green eyes, black trench coat, green boots. Both wear the steel watch on the left wrist; no sword, no daggers. Passersby only as in @image3, always on pavements or walking straight across zebra crossings from kerb to kerb, facing where they walk, never elsewhere in the road. No blood.
+
+EDITING. 14 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. REN looks and moves left to right, MARA right to left. Late afternoon throughout: low warm sun, long shadows.
+
+LOOK. Hand-drawn 2D anime, with the character designs of the references: shonen style, fine warm dark-brown linework, clean silhouettes, multi-toned cel shading; acting on twos, fast motion on ones. Warm cream and gold town; watch screens glow cyan, or orange-red for challenges. No subtitles or captions: the only words are on the watch screens. No flash frames, bloom or lens flares.
+
+SHOTS.
+1 (0-3s) TOP-DOWN inside the bus of @image4: REN slouches in a window seat; on his wrist the INVENTORY screen of @image5 glows cyan; his thumb drags the crystal icon into an empty slot and taps.
+2 (3-6s) MEDIUM, slow PAN to the side: from REN to the window, where the edge of town of @image6 slides by: block walls, tiled roofs, the six-storey cream block; the bus slows to a stop.
+3 (6-8.5s) FOREGROUND FRAME through the bus's middle doors, from inside, LOCKED: the glass doors fold open onto the pavement and REN's purple and black trainers step down onto it; the doors fold shut behind him.
+4 (8.5-12s) WIDE from across the road, slow CRANE UP: the bus of @image10 pulls away left to right, its doorless side to the camera, revealing REN on the far pavement; he walks left to right into town, hands in his hoodie pocket, his shadow long beside him.
+5 (12-15.5s) MEDIUM TRACKING beside REN: a busy pavement; passersby of @image3 stream past in both directions, shoppers, a running child, an old man with a cane, office workers.
+6 (15.5-18.5s) FOREGROUND FRAME through passing shoulders: REN reaches the near corner of the crossroads of @image7, beside the cream apartment with curved balconies, and stops at the kerb, eyes fixed diagonally across the junction, not on the camera; his easy smile fades.
+7 (18.5-21s) POV of REN diagonally across the junction, slow PUSH-IN: two crossings away, on the pavement in front of the wooden house with a dark tiled roof and brick base, MARA stands motionless, hands in her coat pockets, staring straight back.
+8 (21-23.5s) CLOSE on MARA: her green eyes lock on his, unblinking, her face set and serious; only her ponytail stirs in the breeze.
+9 (23.5-27.5s) HIGH ANGLE over the junction, slow CRANE DOWN: birds burst off the power lines and wheel overhead; pedestrians keep to the pavements and zebra crossings, chatting, unaware; REN and MARA stay completely still on diagonally opposite corners, the white cross between them, only their hair and clothes moving in the wind.
+10 (27.5-30s) LOW ANGLE CLOSE on REN: eyes still on her, he lifts his left wrist. REN: "It's time."
+11 (30-32s) EXTREME CLOSE-UP, fast PUSH-IN: his thumb taps; the screen of @image8 flares orange-red with CHALLENGE SENT and its light bars turn orange-red.
+12 (32-34.5s) MEDIUM across the junction, HANDHELD: on her corner's pavement, MARA's left wrist buzzes; she glances down at it, unhurried, the orange-red CHALLENGE! screen of @image9 lighting her chin.
+13 (34.5-36.5s) EXTREME CLOSE-UP: her fingertip taps ACCEPT without hesitation, and the screen changes to the word ACCEPTED in the same orange-red, under crossed swords in a ring with a tick.
+14 (36.5-40s) CLOSE on REN, slow PUSH-IN: the orange glow fades from his face and he grins, eyes on MARA across the junction, not the camera. REN: "Let's go."
+
+TALK. Only the written lines, in English, each by the one named, mouth moving. No subtitles.

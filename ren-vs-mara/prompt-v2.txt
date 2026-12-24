@@ -1,0 +1,63 @@
+Anime Studio · 45 seconds · 16:9 · 24 fps · English dialogue
+
+REFERENCES. These are design references only. Never show the sheets, their panels, labels or turnaround poses in the film.
+@image1 REN: take his face, spiky hair, long white coat with the ember-orange fading hem, dark high-collar uniform and red scarf exactly as drawn.
+@image2 REN's katana: take the hilt, guard and blade shape.
+@image3 MARA: take her face, short silver hair, violet eyes, long black coat and teal turtleneck exactly as drawn.
+@image4 MARA's twin curved daggers: take their shape.
+@image5 the dusk crossing: take the layout, buildings, colours and painted treatment.
+@image6 the wrist watch: everyone wears this model.
+Every character, prop and place keeps the exact design, face, outfit and colours of its reference in every shot. Do not redesign anything.
+
+STYLE. 2D Japanese TV anime, drawn by one hand in every shot: hand-drawn cel animation, a thin dark outline of even weight, flat fills with one hard shadow tone, painted backgrounds. Close-ups are drawn as flat as wide shots. Fast motion uses smear frames. 24 fps: acting on twos (12 drawings per second), the fastest action on ones. No 3D gradients, no CGI look, no lens flares, no bloom.
+
+SCENE CONTEXT. A 45-second shounen duel on a city crossing at dusk. REN is faster; MARA is smarter. Every use of his time power drains him, so he has to win before it empties him. The scene exists for one turn: she beats him by reading his rhythm, then he beats her by reading her habit. Tone: cocky start, a sting, escalation, silence, a clean finish, a grin.
+
+WORLD RULES.
+- Everyone wears the watch from @image6. A challenge sent and accepted on the watch starts a duel.
+- A Veil is a translucent violet dome over the duel area. Damage inside it is not real. When it lifts, every object and wound is restored exactly as before. The cost of REN's power is not damage, so his nosebleed stays.
+- REN SPEED-UP: an orange ring ripples out from his feet, the world dims, and he moves as a blur with orange ghost trails.
+- REN SLOW-DOWN: a pale blue-grey ring spreads over a target or an area; inside it, people, sparks, glass and droplets drift almost still. REN himself always moves at normal speed.
+- MARA SHADOW-STEP: she sinks into any shadow and comes out of another one instantly. It is an exit, not travel, so time powers never slow the step itself. Once she is out, she is in normal space and his powers can catch her.
+- Every power use costs REN: heavier breathing, shaking hands, then a nosebleed.
+
+CHARACTERS.
+REN, as in @image1. Cocky and relaxed: one hand in his coat pocket, a half-smile, loose shoulders. He fights one-handed until the end of shot 5. His katana from @image2 burns with flat orange flame. The drain shows in his body, not in a pained face: faster breath, rising shoulders, a shaking sword hand, sweat at the temple, while his face keeps trying to stay cocky.
+MARA, as in @image3. Cool and watchful: her face barely moves and her violet eyes track his rhythm. Her twin curved daggers from @image4 stay at her side until shot 4, then she holds one in each hand. When she is shocked, her pupils shrink and her lips part; her eyes keep their normal size and shape, never huge or round.
+REN'S BODY THROUGH THE SCENE: no marks until 17.8 s. From 17.8 s to 35.0 s, one thin red cut on his right cheek. From 29.0 s to the end, a thin line of blood from his nose. When the Veil lifts at 35.0 s the cheek cut is gone and the nosebleed stays.
+HIS BLADE: no flame until 10.8 s; burning orange from 10.8 s to 29.0 s; out from 29.0 s; re-ignites at 32.0 s; out for good when the Veil lifts.
+
+LOCATION MAP. The crossing from @image5 at dusk: a bus stop with glass panels on screen left, a lamppost at the curb on screen right, a six-storey glass office block behind them, lit shop signs. [WRITE HERE where the sun is in @image5 and which way the shadows fall.] The lamppost's long shadow lies on the road on screen right, where MARA can use it.
+
+CAMERA RULE. REN is on screen left and MARA is on screen right in every shot. The camera stays on one side of the line between them for the whole scene, never orbits and never crosses it.
+
+BIG IDEA. Time has a colour, so the viewer always knows which time we are in. Normal time is warm dusk orange. Inside the Veil everything takes a faint violet tint. REN's speed-up dims the world and leaves only him bright orange. His slow-down washes its area pale blue-grey. MARA's shadow-step is violet-black.
+
+FIRST FRAME. Meaning: two strangers in a crowd who have already chosen each other. Wide, eye level: REN on the left third, relaxed, hand in pocket; MARA on the right third, hand on a dagger; pedestrians cross between and around them in both directions; the office block fills the background; the brightest spot is the orange sky reflected in its glass between them.
+
+RHYTHM. One wave: calm (0-10 s), charge and release (10-20 s), escalation (20-30 s), silence before the peak (30-33 s), a peak shorter than two seconds, then release (35-45 s). Key poses hold for half a second to a second, then change in two to four drawings. The fastest moves are never shown cleanly: the pose before, a smear, the pose after.
+
+SHOTS. Ten shots. Shot 2 contains one hard cut (2A to 2B). No other cuts. All times count from the first frame.
+1 (0.0-3.0 s) WIDE, slow push-in, on the first frame above. The crowd flows around them; neither of them moves. At 2.0 s REN's eyes slide to MARA and her fingers tighten on the dagger hilt.
+2A (3.0-4.5 s) CLOSE on the watch on REN's wrist. He taps it once with two fingers; the screen flashes orange. First chime.
+2B (4.5-6.0 s) HARD CUT to MARA's wrist, the same watch; its screen flashes the same orange. Second chime.
+3 (6.0-10.0 s) LOW WIDE from road level. The violet dome ripples down over the crossing like a soap-bubble wall settling. Pedestrians step back to its edge and watch from outside, calm, as if this happens every day. The city noise drops to a muffled hush. REN, hand still in his pocket, half-smiles: "Try to keep up."
+4 (10.0-15.0 s) WIDE SIDE-ON, locked. 10.0-10.8 s: REN holds his stance for one breath. 10.8 s: an orange ring ripples out from his feet, his blade catches fire and the world dims. 11.0-13.5 s: he crosses as a blur with orange ghost trails and lands exactly three fire slashes, one-handed; MARA blocks each one on her crossed daggers, barely, sparks flying, her boots skidding back toward the right edge of frame. 13.5-15.0 s: the light comes back; REN stands loose, slightly out of breath.
+5 (15.0-20.0 s) LOW STATIC. 15.0-16.0 s: REN swings a fourth slash on the same beat as the first three; MARA's eyes follow the beat. 16.0-16.6 s: she sinks into her own shadow like dropping into still black water, and the slash cuts only road, leaving a glowing orange gash. 16.6-17.4 s: she rises out of the lamppost's shadow inside his guard, still on screen right, and flicks one dagger past his face. 17.4-17.8 s: nothing moves. 17.8 s: a thin red cut opens on his right cheek, with a two-frame black-and-white impact drawing. 17.9-20.0 s: his smirk fades and his hand comes out of his pocket to grip the hilt.
+6 (20.0-25.0 s) MEDIUM SIDE-ON. 20.0-20.8 s: REN breathes in and steadies, both hands on the hilt. 20.8 s: a pale blue-grey ring spreads over MARA and her movement turns syrupy. 21.0-23.5 s: he chains fire slashes into her crossed daggers; sparks drift like embers in still air. 22.0-22.6 s: the same pale ring flickers over the lamppost's shadow, then the shadow looks normal again. 23.5-24.8 s: heavy breathing, his sword hand shaking; one last heavy two-handed slash onto her daggers throws her back, and its shockwave bursts the bus-stop glass behind him. 24.8 s: two-frame black-and-white impact drawing.
+7 (25.0-30.0 s) Looser painterly drawing for this shot only, same designs and colours. Slow-motion spectacle: the pale blue-grey wash now covers the whole crossing. The bus-stop glass hangs in the air as shards glowing orange. REN walks left to right through them at normal speed and stops left of centre; MARA hangs frozen mid-fall on the right. 28.0 s: time snaps back, the glass crashes down all at once, and MARA hits the road and rolls to one knee. 28.5-30.0 s: his blade's fire gutters out and a thin line of blood runs from his nose.
+8 (30.0-35.0 s) MEDIUM SIDE-ON, clean cels again. 30.0-31.0 s: REN bent over, blade low and unlit, breathing hard. 31.0-31.6 s: MARA dives into her own shadow. 31.6 s: she leaps out of the lamppost's shadow at him, straight into the slowed air he left there: the pale blue-grey shimmer flares back on and she hangs mid-air, nearly frozen, shocked. 31.6-33.2 s: he turns calmly; at 32.0 s his blade re-ignites; he swings. 33.2 s: the fire slash stops a finger's width from her throat, with a two-frame black-and-white impact drawing. 33.3-34.0 s: the slow field lets go and she drops to her feet, the blade still at her throat. 34.0-35.0 s: MARA: "...Fine. You win."
+9 (35.0-39.0 s) WIDE, locked, the same framing as the first frame. The Veil breaks into violet flakes that fall upward and fade. Everything is restored: the bus stop whole, the office block unmarked, the road unbroken, the fire gone, REN's cheek cut gone. His nosebleed stays. Pedestrians walk on. REN on the left and MARA on the right stand where they stood in shot 1.
+10 (39.0-45.0 s) CLOSE on REN's watch. 39.0 s: a holographic panel opens above it. Behind the panel, slightly soft, REN wipes his nose with the back of his hand and grins. 44.0-45.0 s: hold the last frame completely still.
+
+PHYSICS. Fire slashes are arcs of flat orange flame drawn as cel shapes; their cuts in the asphalt glow and fade like cooling metal. Blade on dagger throws small flat sparks. Shadow-step: she sinks and rises like dropping into still black water, with a thin violet ripple at the edge and no splash. The bus-stop glass breaks into flat triangular shards and lands like a dropped tray of ice.
+
+LIGHT. Flat cel lighting with one shadow tone. Warm orange dusk sky; shop signs glow as flat colour shapes. Speed-up dims and desaturates everything except REN and his trails. Slow-down washes its area pale blue-grey.
+
+SOUND. City ambience, distant traffic and a low synth hum from 0 to 6 s. Two electronic chimes in shot 2. A muffled hush once the Veil closes. Fight sound in shots 4 to 7: the deep whoomp of the orange ring, flame crackle, bright dry clangs of blade on dagger, boots skidding; inside the slow-down, sounds stretch low and long. Shot 8: no city noise, only REN's breath, the hiss of the blade re-igniting and MARA's line. Shot 9: a soft chime and the city noise returning. Shot 10: a system chime. No music anywhere in this video; the score is added in the edit.
+
+VOICES. English. Exactly two lines; lips move only on them; each speaker keeps one voice.
+REN (shot 3): a young man's bright, teasing voice with a grin in it, as if this is easy, a little smile on the last word: "Try to keep up."
+MARA (shot 8): a low, dry voice, out of breath: a short breath out, annoyed on "Fine", a reluctant smile on "You win": "...Fine. You win."
+
+POSITIVE CONSTRAINTS. Hard cuts only, no fades, no black frames at the end. Exactly three fire slashes in shot 4. Exactly three impact drawings, at 17.8 s, 24.8 s and 33.2 s, and none anywhere else. The watch screens and the holographic panel glow with light only and carry no lettering. No subtitles, captions, logos or watermarks.

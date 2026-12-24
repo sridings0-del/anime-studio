@@ -1,0 +1,29 @@
+SOUND. English voices. City ambience, distant traffic, low synth hum. Two electronic chimes in shot 2. Energetic shounen battle score from shot 4 to end of shot 6. Silence in shot 8. Soft chime and returning city noise in shot 9. System chime and one orchestral sting in shot 10. Only two spoken lines, shots 3 and 8.
+
+REFERENCES. @image1 REN's three-view sheet. @image2 his katana. @image3 MARA's three-view sheet. @image4 her twin curved daggers. @image5 the dusk crossing. @image6 the wrist watch. Keep every design as shown; do not redesign.
+
+SETTING. City crossing at dusk, warm orange sky, shop signs lighting. Lamppost right at the curb, bus stop left, six-storey glass office block behind them. REN stays left of frame, MARA right, in every shot; the camera never orbits and cuts stay on the same side.
+
+45-second shounen anime duel on a locked crossing. The faster fighter must finish before his time power drains him.
+
+WORLD. Everyone wears the watch. A Veil is a translucent violet dome over the area for a locked-in duel; damage inside is not real and when it lifts everything is restored exactly as before.
+
+CHARACTERS. REN, spiky-haired, long white coat with ember-orange fading hem, dark high-collar uniform, red scarf, katana igniting orange; cocky, hand often pocketed. SPEED-UP: orange ring ripples out, world dims, he blurs with orange ghost trails. SLOW-DOWN: pale blue-grey ring spreads over a target or area and sparks, glass and droplets drift almost still. Each use drains him: heavier breathing, shaking hands. MARA, short silver hair, long black coat over a teal turtleneck, violet eyes, twin curved daggers. Shadow-step: she sinks into any shadow and exits instantly from another; it is an exit, not travel, so time effects never slow it.
+
+EDITING. Exactly 10 shots at the written times, one clock, no extra cuts, no fades, no black tails.
+
+LOOK. 2D Japanese TV anime, hand-drawn cel animation, flat two-tone cel shading, bold clean line art, painted backgrounds, 12fps on twos, smear frames on fast motion. No 3D, no CGI, no cinematic lighting, no lens flares, no subtitles, no logos. A two-frame black-and-white impact drawing only at the end of shot 5, the end of shot 6 and in shot 8. On-screen text only in shots 2 and 10.
+
+SHOTS.
+1 (0-3s) WIDE, slow push-in. Crowd crossing at dusk. REN stands left, relaxed, hand in pocket; MARA stands right, hand on a dagger. The crowd flows around them.
+2 (3-6s) CLOSE on the watch on REN's wrist; he taps it, the screen reads CHALLENGE SENT. Cut to MARA's wrist, device pulsing violet, ACCEPTED.
+3 (6-10s) LOW WIDE. The Veil ripples down as a violet dome and the street goes quiet. Passersby outside watch calmly. REN: "Try to keep up."
+4 (10-15s) WIDE SIDE-ON, locked. REN's SPEED-UP: orange ring, world dims, he crosses as orange ghost trails and lands three fire slashes; MARA barely blocks each, skidding back.
+5 (15-20s) LOW STATIC. MARA reads his rhythm and sinks into her shadow; the slash cuts only road. She rises from the lamppost's shadow behind him and her dagger draws a thin cut on his cheek. A 0.4-second pause, then the impact drawing. His smirk fades, his hand leaves his pocket.
+6 (20-25s) MEDIUM SIDE-ON. REN steadies his breath, SLOW-DOWN: pale blue-grey ring over MARA, her movement turns syrupy, his chained fire slashes land, sparks drift slow. The same pale ring flickers over the lamppost's shadow, then fades. Heavy breathing, shaking sword hand. A last heavy slash on her daggers ends on the impact drawing.
+7 (25-30s) Looser painterly drawing, slow-motion spectacle. The bus stop glass is shattered, shards hang glowing orange. REN walks left to right through them, MARA frozen mid-fall right. Time snaps back, glass crashes down. A thin line of blood runs from his nose.
+8 (30-35s) MEDIUM SIDE-ON. REN bent over, blade low. MARA dives into the lamppost's shadow; she exits late and mid-air, nearly frozen, face shocked. He turns calmly, ignites his blade, and the impact drawing lands as his fire slash stops at her throat. MARA: "...Fine. You win."
+9 (35-39s) WIDE, locked. The Veil dissolves upward like falling glass; bus stop whole, office block unmarked, road unbroken, fire gone. Passersby walk on. REN and MARA stand where they were.
+10 (39-45s) CLOSE on the watch. A holographic panel opens: VICTORY, +480 EXP, LEVEL 9 > 10, NEW SKILL: TIME WARP II. Behind it REN wipes his nose and grins. Hold the last frame one second.
+
+TALK. English. Shot 3, REN: "Try to keep up." Shot 8, MARA: "...Fine. You win." Lips move only for those lines; no other speech or captions.

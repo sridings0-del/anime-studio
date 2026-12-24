@@ -1,0 +1,25 @@
+Two music cues for the edit. Generate each in Anime Studio as its own video. Then, in your editor, unlink the audio, delete the black picture and lay the music under the cut. This is the method from Higgsfield's "The Iron String" breakdown.
+Settings for both: 16:9, 480p, language Auto, batch of 2. Remove all reference images first.
+Placement times refer to the recommended cut in project-audit/AUDIT.md: take B from 0 to 38.042 s, then take A from 38.167 s to the end.
+
+---------------------------------------------------------------
+CUE 1 - BATTLE SCORE (duration 15 seconds)
+Placement: slide it so its final hit lands on the second impact drawing at 23.4 s. It will then start at about 8.9 s, on the first frame of shot 4. The slow-motion shot that follows plays without music, as in your original plan.
+---------------------------------------------------------------
+15 seconds of uninterrupted pure black picture from the first frame to the last. No titles, graphics, footage or transitions. The audio is a standalone instrumental cue for a shounen anime sword duel between a time-bending swordsman and a shadow-stepping fighter.
+Energetic shounen battle score, around 160 BPM. Driving drum kit and taiko, fast staccato strings, distorted electric guitar riff, brass stabs on the accents.
+0-1.5 s: a rising string swell and a drum roll.
+1.5-10 s: full battle groove, the guitar riff over the drums, brass stabs every two bars.
+10-14.5 s: the groove lifts a step and gets denser, building to the end.
+14.5 s: one last full brass and taiko hit, then a hard stop with a short reverb tail.
+Keep the level even. No singing, dialogue, sound effects or city noise.
+
+---------------------------------------------------------------
+CUE 2 - VICTORY STING (duration 4 seconds)
+Placement: put its first hit at 39.4 s, as the panel starts opening. It ends just before the cut ends at 43.9 s.
+---------------------------------------------------------------
+4 seconds of uninterrupted pure black picture from the first frame to the last. No titles, graphics, footage or transitions. The audio is a single orchestral victory sting for a shounen anime.
+0-0.5 s: one full-orchestra hit with timpani and cymbal.
+0.5-2 s: a short rising brass fanfare figure, bright and confident.
+2-4 s: a held major chord that decays naturally to silence before the end.
+No singing, dialogue or sound effects.

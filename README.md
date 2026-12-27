@@ -1,3 +1,5 @@
+> **All video work** starts with the [studio production framework](studio/README.md). Apply it to planning, generation, editing and review. Use the [direction workbook](studio/Action-Direction-Workbook.md) for shot-level decisions and the [research guide](studio/MAPPA-Action-Direction.pdf) for examples.
+
 > **Start here for new fight productions:** [Studio-quality AI fight-production playbook](fight-production/README.md) and [AI agent instructions](fight-production/AGENTS.md). The reusable playbook reflects the latest approved choreography approach. The REN/MARA fixed left/right rule below is historical and superseded for new fight direction by the controlled 180-degree axis guideline: show side changes and preserve world-space continuity. Project notes below are an earlier checkpoint.
 
 # REN vs MARA

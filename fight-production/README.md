@@ -1,3 +1,5 @@
+> **All video work** starts with the [studio production framework](../studio/README.md). Apply it to planning, generation, editing and review. Use the [direction workbook](../studio/Action-Direction-Workbook.md) for shot-level decisions and the [research guide](../studio/MAPPA-Action-Direction.pdf) for examples.
+
 # Studio-quality AI fight production
 
 **Version 1.0 · 2026-12-26** | A living action-direction knowledge base for WhatIfWeMadeItLab and future AI-assisted productions.

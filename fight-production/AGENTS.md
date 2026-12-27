@@ -1,3 +1,5 @@
+> **All video work** starts with the [studio production framework](../studio/README.md). Apply it to planning, generation, editing and review. Use the [direction workbook](../studio/Action-Direction-Workbook.md) for shot-level decisions and the [research guide](../studio/MAPPA-Action-Direction.pdf) for examples.
+
 # Instructions for AI fight directors and production agents
 
 Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CHOREOGRAPHY.md), [02-CINEMATOGRAPHY.md](02-CINEMATOGRAPHY.md), [03-PROMPTING.md](03-PROMPTING.md) and the relevant project bible, current locked scene and latest explicit director decisions. Consult the other playbook modules as needed.

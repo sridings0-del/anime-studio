@@ -2,6 +2,12 @@
 
 Default for every new video and every revision, from shorts and dialogue to full action episodes. Scale the detail to the job. A single shot may need only a few lines. For an edit, start at the affected stage and check both joins. Keep the latest director decisions, story bible and approved material authoritative.
 
+## Before spending credits
+
+Use the [pre-production process](Pre-Production.md) and copy the [decision record](Decision-Record.md) into the project. Rehearse the story in timed panels, block difficult actions continuously, then compare the cut with the same movement. Use the [offline rehearsal player](Rehearsal.html) for the worked example or your own drawings. See the [research notes](Research-Notes.md) for the production accounts behind these choices.
+
+Report the first failure, evidence, smallest correction and unresolved questions. Fix story, movement, camera and continuity problems before requesting a paid pilot. A quote is appropriate when the remaining question needs the model. Only explicit approval authorises the quoted run. Reuse approved material when an edit will do.
+
 ## From brief to master
 
 1. **Define the change.** Record audience, format, duration, creative intent, constraints and the closing image. What should the viewer feel, know or want next? Allocate effort to the hardest moment.

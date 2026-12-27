@@ -1,0 +1,283 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehearsal room · WhatIfWeMadeItLab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#132530;font:16px/1.5 system-ui,sans-serif}main{max-width:1110px;margin:auto;padding:16px 22px 65px}header,.bar,.row,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #c5caca;padding:4px 0 14px}small,.label,output{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase}.label{color:#00695f}h1{font-size:clamp(27px,4vw,46px);letter-spacing:-.05em;line-height:1.1;margin:16px 0 6px}h2{font-size:21px;letter-spacing:-.035em;margin:0 0 8px}p{margin:5px 0 14px;color:#40545b;font-size:15px}button,select,.file,input,textarea{font:inherit;color:inherit;border:1px solid #acbdbb;background:#fff;border-radius:6px;padding:8px 11px;max-width:100%}button,select,.file{cursor:pointer;font-weight:600;font-size:14px}button[aria-pressed=true],.go{background:#01695f;color:white;border-color:#01695f}button:disabled{opacity:.45;cursor:wait}button:hover,.file:hover{border-color:#008e78}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.file:focus-within{outline:3px solid #ff8051;outline-offset:1px}.grid{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(255px,1fr);gap:18px;margin:16px 0}.player{min-width:0}.screen{position:relative;background:#172932;border-radius:8px;overflow:hidden}canvas{display:block;aspect-ratio:16/9;width:100%;object-fit:contain}input[type=range]{width:100%;padding:0;accent-color:#0b8678;margin:10px 0 4px}.bar output{margin-left:auto}#measure{margin-top:14px}#measure b{margin-bottom:7px}.box{border:1px solid #c1cfcc;background:#fff;border-radius:9px;padding:17px}.box p{font-size:14px}#facts{background:#162c34;color:white;border:0}#facts p,#facts small{color:#ccd9d9}#facts h2{color:#7becd2}#facts b{font-size:20px;display:block;color:#fff}#facts label{display:block;margin:10px 0;font-size:14px}input[type=checkbox]{accent-color:#26ab95}#segments{display:flex;gap:3px;margin:6px 0}#segments button{padding:6px 0;overflow:hidden;font:600 12px monospace;color:#244941;background:#d4e7df;border:0}#segments button[aria-pressed=true]{background:#ffaf76;color:#302621}.row{margin:6px 0}.fine{color:#41585c;font-size:13px}.file input{position:absolute;opacity:0;width:1px;height:1px}.tile{display:grid;grid-template-columns:68px minmax(100px,1fr) 78px auto;align-items:center;gap:7px;padding:8px 0;border-bottom:1px solid #dde6e3}.tile img{display:block;width:100%;height:38px;object-fit:contain;background:#19313a}.tile button{padding:7px 10px}.tile input{min-width:0;width:100%;font-size:14px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:14px}textarea{width:100%;font-size:15px;min-height:86px;display:block;margin-top:5px;resize:vertical}.answers label{font-size:14px;font-weight:650}#info{min-height:21px;font-size:14px;color:#00695f}details{margin-top:15px}summary{cursor:pointer;font-weight:680}strong{color:#00695f}[hidden]{display:none!important}
+body.blind header,body.blind h1,body.blind .intro,body.blind .view,body.blind #facts,body.blind #segments,body.blind #boards,body.blind #record,body.blind details,body.blind #info{display:none}body.blind .grid{display:block}body.blind{background:#162a33;color:white}body.blind button,body.blind select{color:#162a33}body.blind .go{color:white}
+@media(max-width:800px){main{padding:10px 12px 52px}.grid,.answers{grid-template-columns:1fr}.grid{gap:10px}.tile{grid-template-columns:48px minmax(90px,1fr) 65px}.tile .row{grid-column:1/-1;margin:0}button,select,.file{padding:8px;font-size:13px}.box{padding:13px}.bar output{font-size:11px}.bar{gap:5px}}
+</style>
+<main>
+<header><span class="label">WhatIfWeMadeItLab &nbsp; / &nbsp; Pre-production</span><nav><button id="demo" aria-pressed="true">3D exercise</button><button id="own" aria-pressed="false">My boards</button></nav></header>
+<h1 id="title">The shoulder pass</h1><p class="intro" id="intro">Compare the same action in different views. Switch to My boards to time your own drawings. Everything runs on this device.</p>
+<div class="view row"><label for="angle" class="label">Camera</label><select id="angle"><option value="cut">B · Proposed edit</option><option value="wide">Neutral · No cuts</option><option value="plan">Overhead · No cuts</option><option value="bad">A · Lower angle at pass</option></select><button id="jump">Go to F28</button><button id="clean">Watch without notes</button></div>
+<div class="grid"><div class="player">
+<div class="screen"><canvas width="640" height="360" id="frame" aria-label="Silent rehearsal player. Purple and teal figures in the demo."></canvas></div>
+<div id="segments"></div><input id="time" type="range" min="0" max="71" value="28" aria-label="Current frame">
+<div class="bar"><button id="play" class="go">Play</button><button id="back" aria-label="Previous frame">−1f</button><button id="next" aria-label="Next frame">+1f</button><select id="speed" aria-label="Review speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select><button id="return" hidden>Exit</button><output id="clock"></output></div>
+<div id="info" role="status"></div></div>
+<aside class="box" id="facts"><small id="cap"></small><h2 id="focus"></h2><p id="desc"></p>
+<div id="demoFields">
+<label><input type="checkbox" id="extra"> Shift REN’s lane 45 cm south</label>
+<label><input type="checkbox" id="fx" checked> Show wall ripple and residual mark</label>
+<div id="measure"></div>
+</div><div id="boardFields" hidden><p>Use identical durations for both angles. If you only have a single track, the player repeats it for the missing view and flags that gap here.</p><p id="miss"></p></div>
+</aside></div>
+<section id="boards" class="box" hidden>
+<h2>Time your panels</h2><p>Choose images in batches. They append in filename order. Give each pose a duration in frames. Attach its matching neutral view with the same row’s + Wide button. Use local JPG, PNG or WebP stills. Each image is reduced to fit 960 × 540. Save your project before closing this page.</p>
+<div class="row"><label class="file">+ Edit panels<input type="file" multiple id="files" accept="image/png,image/jpeg,image/webp"></label><label>fps <select id="fps"><option>24</option><option>12</option><option>25</option><option>30</option><option>48</option><option>60</option></select></label><button id="save">Save project</button><label class="file">Open project<input type="file" id="open" accept=".json,application/json"></label></div>
+<div id="rows"></div>
+<p class="fine" id="projectStatus" role="status"></p></section>
+<section class="box" id="record"><h2>Director’s review</h2>
+<p>Show the edit once at 1× without notes, then inspect it. Keep a fresh viewer’s exact answer separate from your interpretation. Record gaps as unknown. Notes stay in this tab until you export them.</p>
+<div class="answers" id="answers"></div><div class="row"><button class="go" id="notes">Export review (.md)</button><span id="verdict" class="fine"></span></div></section>
+<details><summary>How to interpret this test</summary><p>The demo uses original REN and MARA stand-ins. Local F00–71 at 24 fps is a proposed reblocking of the decisive pass. This clock is independent of existing edits. Purple carries the sword on his right. His gold left hand needs to reach the pale patch on the teal figure. The arm has 0.70 m of reach. The patch and palm use separate proxy radii of 8.5 and 5.8 cm. A 13 cm separation of their centres allows 1.3 cm of illustrative compression. The mark is conditional on reach at F29 in these two examples.</p>
+<p>Pixels are counted after depth testing at the preview resolution. The exact counts will differ from the 960 × 540 research plates. Counts indicate exposure, never comprehension. The exercise tests paths, staging and timing. Joint limits, cloth, complete collisions, acceleration effects, facial acting and actual model behaviour still need review. If playback stutters, check the skipped-frame report before drawing conclusions. A review is never payment permission.</p></details>
+</main>
+<script>
+'use strict';
+// Original schematic exercise. Metres, east/north/up, integer frames at 24 fps.
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]], mul=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],sub=(a,b)=>add(a,mul(b,-1)),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],mag=a=>Math.sqrt(dot(a,a)),unit=a=>mul(a,1/(mag(a)||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],mix=(a,b,t)=>add(mul(a,1-t),mul(b,t)),clamp=t=>Math.max(0,Math.min(1,t)),lerp=(a,b,t)=>a+(b-a)*t,sm=t=>(t=clamp(t),t*t*(3-2*t)),step=(f,a,b)=>sm((f-a)/(b-a)),Z=[0,0,1],X=[1,0,0],Y=[0,1,0],tau=2*Math.PI;
+function key(f,rows){
+ if(f<=rows[0][0])return rows[0].slice(1);
+ for(let j=1;j<rows.length;j++){let a=rows[j-1],b=rows[j];if(f<=b[0])return a.slice(1).map((v,i)=>lerp(v,b[i+1],(f-a[0])/(b[0]-a[0])))}
+ return rows[rows.length-1].slice(1)
+}
+function rig(s,t,pole,a,b){
+ let v=sub(t,s),d=Math.max(.0001,mag(v)),u=unit(v),l=Math.min(d,a+b-.00001),m=(a*a-b*b+l*l)/(2*l),dir=unit(sub(pole,mul(u,dot(pole,u))));
+ return [add(add(s,mul(u,m)),mul(dir,Math.sqrt(Math.max(0,a*a-m*m)))),add(s,mul(u,l)),d]
+}
+const cuts=[[0,13,'Load','Read the wall and the guard.'],[14,23,'Release','Follow the drive out of the plant.'],[24,32,'Pass','Look for the hand, then separation.'],[33,53,'Answer','Follow the miss and the braking steps.'],[54,71,'Residue','Keep the mark quiet. Let the guard recover.']];
+function state(f,gap=.98){
+ let t=(f-18)/24,air=f>=18&&f<=34;
+ let [x,h,p]=key(f,[[0,-1.06,1.13,.29],[5,-2.4,1.2,.43],[8,-3.25,1.03,.76],[10,-3.78,.92,.88],[13,-4.12,.71,1.06],[16,-3.99,.73,1.10],[17,-3.86,.74,1.08],[18,-3.67,.77,1.04],[24,-1.87,0,1.12],[28,-.67,0,1.00],[31,.23,0,.88],[34,1.13,.82,.62],[36,1.67,.62,.81],[38,2.04,.69,.74],[40,2.32,.78,.51],[43,2.65,.65,.60],[47,2.91,.80,.39],[51,3.02,.72,.40],[59,3.01,.83,.24],[71,2.94,.85,.14]]);
+ if(air){x=-.67+.30*(f-28);h=.77+(9.81/3+.075)*t-4.905*t*t}
+ let H=[x,-gap,h],D=[Math.sin(p),0,Math.cos(p)],S=add(H,mul(D,.53)),L=add(S,[0,.2,0]),R=add(S,[0,-.2,0]);
+ let rot=step(f,31,44)*1.22-step(f,47,63)*.56,front=[-Math.cos(rot),-Math.sin(rot),0],left=[-front[1],front[0],0], crouch=step(f,0,12)-step(f,13,21),swing=step(f,31,41)-step(f,43,63);
+ let MH=[.04+.05*crouch,-.12*swing,.83-.095*crouch-.16*swing+.025*step(f,50,70)],MS=add(add(MH,mul(front,.04+.18*swing)),[0,0,.52-.035*swing]),ML=add(MS,mul(left,.2)),MR=add(MS,mul(left,-.2));
+ let T=add(ML,mul(left,.13)),to=mix(add(L,[.37,.17,-.27]),T,step(f,21,28));
+ to=mix(to,add(L,[-.52,.10,-.24]),step(f,30,34));to=mix(to,add(L,[.34,.16,-.34]),step(f,35,44));
+ let [E,P,reach]=rig(L,to,[-.5,.25,-1],.32,.38);
+ let drawBack=step(f,17,24),rightPalm=add(R,[.20-.71*drawBack,-.32,-.25+.14*drawBack]);let rightFoot=key(f,[[0,-1.79,-.15,.73],[6,-3.34,-.15,.70],[10,-4.48,-.15,.57],[18,-4.48,-.15,.57],[21,-3.52,-.15,.72],[25,-2.23,-.15,1.41],[29,-1.04,-.15,1.52],[33,.16,-.15,.97],[36,1.25,-.15,.68],[38,2.23,-.15,.42],[40,2.76,-.15,.09],[71,2.76,-.15,.09]]);
+ let leftFoot=key(f,[[0,-1.50,.13,.55],[7,-3.18,.13,.69],[11,-4.48,.13,.86],[14,-4.48,.13,.86],[18,-4.26,.13,.61],[22,-2.65,.13,.62],[25,-1.48,.13,.81],[28,-.51,.13,.71],[32,.87,.13,.39],[34,1.57,.13,.09],[38,1.57,.13,.09],[40,1.97,.13,.30],[44,2.91,.13,.35],[47,3.29,.13,.09],[71,3.29,.13,.09]]);
+ for(let a of [rightFoot,leftFoot])a[1]-=gap;
+ let theta=1.02+drawBack*1.94+.20*step(f,34,49),blade=add(rightPalm,[.98*Math.cos(theta),-.14,.98*Math.sin(theta)]);
+ let mp1=add(add(ML,mul(front,.37+.17*swing)),add(mul(left,-.09+.08*swing),[0,0,.10-.45*swing+.05*crouch]));
+ let mp2=add(add(MR,mul(front,.48)),add(mul(left,.03),[0,0,-.09+.20*step(f,2,20)]));
+ return {H,D,S,L,R,E,P,T,reach,ML,MR,MS,MH,left,front,mp1,mp2,blade,rightPalm,swing,rightFoot,leftFoot}
+}
+// Simple depth-buffered disposable layout. ID 1 = palm, ID 2 = shoulder.
+function drawFrame(cv,f,mode='cut',gap=.98,fx=true){
+ const W=cv.width,K=cv.height,ctx=cv.getContext('2d'),s=state(f,gap),{H,D,S,L,R,E,P,T,reach,ML,MR,MS,MH,left,front,mp1,mp2,blade,rightPalm,swing,rightFoot,leftFoot}=s;
+ let ci=cuts.findIndex(q=>f<=q[1]),a=step(f,0,13),b=step(f,14,24),d=step(f,33,48);
+ let [cam,aim,width]=[
+ [[-1.18,-6.48,2.47],[-1.93,-.6,1],6.65-.25*a],
+ [[-2.55+1.58*b,-4.25,.50],[-3.75+1.70*b,-.85,1.05],3.55+.52*b],
+ [[2.1,-3.7,4.35],[-.04,-.57,1.24],3.00],
+ [[-1.23,-5.2,3.75],[.86+.65*d,-.47,.93],5.35+.4*d],
+ [[1.07,-2.9,1.96],[-.03,-.21,1.32],1.58]
+ ][ci];
+ if(mode==='wide'){cam=[-.40,-14,3.4];aim=[-.4,-.4,1.24];width=10}
+ if(mode==='plan'){cam=[-.4,-.51,18];aim=[-.4,-.5,0];width=10}
+ if(mode==='bad'&&ci===2){cam=[-1.95,-4.6,2.09];aim=[-.04,-.57,1.24]}
+ let F=unit(sub(aim,cam)),A=unit(cross(F,Z)),B=cross(A,F),foc=W*mag(sub(aim,cam))/width;
+ function project(v){let u=sub(v,cam),z=dot(F,u);return [W/2+dot(A,u)*foc/z,K/2-dot(B,u)*foc/z,z]}
+ let im=ctx.createImageData(W,K),pixels=new Uint32Array(im.data.buffer),depth=new Float32Array(W*K),ids=new Uint8Array(W*K),cache={};
+ function col(c,m=1){let k=c+m;if(cache[k])return cache[k];let n=parseInt(c,16);return cache[k]=0xff000000|(Math.min(255,Math.round((n&255)*m))<<16)|(Math.min(255,Math.round(((n>>8)&255)*m))<<8)|Math.min(255,Math.round((n>>16)*m))}
+ pixels.fill(col('e2e6e3'));
+ function tri(a,b,c,u,id=0){
+  if(Math.min(a[2],b[2],c[2])<.04)return;
+  let x0=Math.max(0,Math.ceil(Math.min(a[0],b[0],c[0]))),y0=Math.max(0,Math.ceil(Math.min(a[1],b[1],c[1]))),x1=Math.min(W-1,Math.floor(Math.max(a[0],b[0],c[0]))),y1=Math.min(K-1,Math.floor(Math.max(a[1],b[1],c[1])));
+  if(x1<x0||y1<y0)return;
+  let bx=b[0]-a[0],by=b[1]-a[1],cx=c[0]-a[0],cy=c[1]-a[1],v=bx*cy-by*cx;if(Math.abs(v)<.00001)return;
+  let ia=1/a[2],ib=1/b[2]-ia,ic=1/c[2]-ia;
+  for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){
+   let r=((x-a[0])*cy-(y-a[1])*cx)/v,t=((y-a[1])*bx-(x-a[0])*by)/v;
+   if(r<-.000001||t<-.000001||r+t>1.000001)continue;
+   let z=ia+r*ib+t*ic,i=y*W+x;if(z>depth[i]){depth[i]=z;pixels[i]=u;ids[i]=id}
+  }
+ }
+ function face(v,c,l=1,id=0){let w=v.map(project);for(let i=2;i<w.length;i++)tri(w[0],w[i-1],w[i],col(c,l),id)}
+ function floor(x,y,xx,yy,z,c){face([[x,y,z],[xx,y,z],[xx,yy,z],[x,yy,z]],c)}
+ function tube(a,b,r,t,c,id=0,sz=12){
+  let u=unit(sub(b,a)),v=unit(cross(u,Math.abs(u[2])>.89?X:Z)),w=cross(u,v),p,q,one,two;
+  for(let i=0;i<=sz;i++){
+   let n=add(mul(v,Math.cos(i*tau/sz)),mul(w,Math.sin(i*tau/sz))),aa=add(a,mul(n,r)),bb=add(b,mul(n,t));
+   if(i){let l=dot(n,[-.5,-.42,.74]);face([p,aa,bb,q],c,l>.52?1.13:l>-.13?1:.74,id);face([p,a,aa],c,.79,id);face([q,b,bb],c,1.05,id)}
+   p=aa;q=bb
+  }
+ }
+ function ball(o,r,c,id=0,scale=1){
+  let m=7;
+  for(let j=0;j<m;j++){let a=Math.PI*(j/m-.5),b=a+Math.PI/m;tube(add(o,[0,0,scale*r*Math.sin(a)]),add(o,[0,0,scale*r*Math.sin(b)]),r*Math.cos(a),r*Math.cos(b),c,id,12)}
+ }
+ function oval(o,r,t,c){for(let j=0;j<32;j++){let g=i=>add(o,[r*Math.cos(tau*i/32),t*Math.sin(tau*i/32),0]);face([o,g(j),g(j+1)],c)}}
+ // street grid, painted stripes, one kerb, far railing and a broken white line
+ for(let i=-8;i<9;i++)for(let j=-7;j<7;j++){floor(i,j,i+1,j+1,0,'a9b4b7');floor(i+.009,j+.009,i+.991,j+.991,.002,(i+j)%2?'c7cfd0':'cbd3d3')}
+ for(let i=-4;i<=4;i++){floor(i-.28,.55,i+.1,2.52,.008,'f1f2ed');floor(i,-2.25,i+.56,-2.21,.01,'f5f7ee')}
+ for(let i=-8;i<8;i++){
+  floor(i,2.92,i+1,6,.14,'dfe4df');face([[i,2.92,0],[i+1,2.92,0],[i+1,2.92,.14],[i,2.92,.14]],'919fa3');
+  let ht=2.6+((i+12)%3)*1.13;
+  face([[i,6,0],[i+1,6,0],[i+1,6,ht],[i,6,ht]],i%2?'c5cdcb':'d4dad9');
+  for(let j=.53;j<ht-.4;j+=.84)face([[i+.14,5.98,j],[i+.81,5.98,j],[i+.81,5.98,j+.43],[i+.14,5.98,j+.43]],'b2bfc1');
+  if(!(i%2))tube([i,3.1,.14],[i,3.1,.88],.03,.03,'74888e')
+ }
+ tube([-8,3.1,.86],[8,3.1,.86],.026,.026,'74888e');
+ tube([2.8,2.87,.14],[2.8,2.87,4.4],.058,.053,'556974');
+ for(let z of [1.1,1.34])tube([2.8,2.87,z],[2.8,2.87,z+.10],.06,.06,'f7fbf0')
+ for(let j=-5;j<=5;j++)tube([-4.55,j,0],[-4.55,j+1,0],.035,.035,'f6ffff');
+ for(let z of [.18,2.45])tube([-4.55,-3.5,z],[-4.55,2,z],.012,.012,'f8ffff');
+ if(fx&&f>=10&&f<26)for(let i=0;i<2;i++){
+   let r=.11+.035*(f-10)+i*.15;
+   for(let j=0;j<36;j++){let g=n=>[-4.55,-gap-.15+r*Math.cos(tau*n/36),.57+r*Math.sin(tau*n/36)];
+   if(g(j)[2]>.02)tube(g(j),g(j+1),.013,.013,'f9ffff',0,5)}
+ }
+ for(let v of [H,MH])oval([v[0]+.08,v[1]+.03,.013],.55,.235,'9ba8ad');
+ const ink='172138',plum='7350b8',mint='13a491',ash='344354',white='f6f7ed',gold='ffc154',violet='a886f0';
+ function body(o,s,D,left,front,c,isR){
+  let coat=isR?'433272':'125553';
+  tube(add(o,mul(D,-.06)),mix(o,s,.44),.135,.12,coat);
+  tube(mix(o,s,.36),mix(o,s,.94),.117,.195,c);
+  tube(mix(o,s,.19),mix(o,s,.26),.149,.147,ink);
+  tube(add(s,mul(left,-.203)),add(s,mul(left,.203)),.094,.094,c);
+  tube(s,add(s,[0,0,.21]),.07,.068,ink);
+  let head=add(s,add([0,0,.225],mul(front,isR?.09:.046)));
+  if(!isR){let hair=add(head,mul(front,-.125));tube(hair,add(hair,add(mul(front,-.145),[0,0,-.385])),.09,.018,ink);ball(hair,.072,mint)}
+  ball(head,.135,ink,0,1.18);
+  tube(add(head,[0,0,.039]),add(head,[0,0,.090]),.138,.121,c);
+  let yaw=isR?step(f,41,68)*1.18:step(f,30,52)*1.07, gaze=add(mul(front,Math.cos(yaw)),mul(left,Math.sin(yaw))),side=cross(Z,gaze),eye=add(add(head,mul(gaze,.119)),[0,0,.007]);tube(add(eye,mul(side,-.076)),add(eye,mul(side,.076)),.017,.017,isR?'d5baff':'66ffcf');
+  tube(add(s,[0,0,.045]),add(s,[0,0,.102]),.109,.114,isR?violet:mint);
+ }
+ let legLengths=[];
+ function leg(o,ankle,pole,c,wall=false){
+   let [k,a,l]=rig(o,ankle,pole,.45,.46);legLengths.push(l);
+   tube(o,k,.102,.081,c);ball(k,.081,ink);tube(k,a,.080,.047,ash);tube(mix(k,a,.63),mix(k,a,.72),.067,.064,c);
+   let toe=add(a,wall?[0,0,-.138]:[.132*pole[0],.132*pole[1],-.026]);tube(a,toe,.071,.056,ink);ball(a,.063,ink)
+ }
+ function arm(o,e,p,c,palm,id=0){
+  tube(o,e,.071,.059,c);ball(e,.058,ink);tube(e,p,.063,.038,ash);
+  tube(mix(e,p,.63),mix(e,p,.78),.057,.052,c);ball(p,.058,palm,id)
+ }
+ body(MH,MS,unit(sub(MS,MH)),left,front,mint,false);body(H,S,D,Y,X,plum,true);
+ for(let i of [-1,1]){
+  leg(add(MH,mul(left,i*.106)),[-.275*i,-.215*i,.09],add(front,mul(left,i*.26)),'155d60');
+  leg(add(H,[0,i*.106,0]),i<0?rightFoot:leftFoot,[1,i*.19,0],'483682',i<0?f>=10&&f<=18:f>=11&&f<=14);
+ }
+ ball(ML,.085,'e5fff2',2);
+ for(let [o,p,k] of [[ML,mp1,1],[MR,mp2,-1]]){
+  let [e,w]=rig(o,p,add([0,0,-1],mul(left,k*.47)),.32,.38);
+  arm(o,e,w,mint,ink);let v=k===1?add(mul(front,.13),[0,0,-.28+.14*swing]):add(mul(front,.22),[0,0,.21]);tube(w,add(w,v),.037,.003,'101527')
+ }
+ arm(R,rig(R,rightPalm,[0,-.4,-1],.32,.38)[0],rightPalm,plum,ink);
+ tube(rightPalm,blade,.02,.004,'302050');tube(rightPalm,mix(rightPalm,blade,.18),.037,.03,'211d35');
+ tube(add(mix(rightPalm,blade,.18),[0,0,-.074]),add(mix(rightPalm,blade,.18),[0,0,.074]),.022,.022,violet);
+ arm(L,E,P,violet,gold,1);
+ if(fx&&f>=31&&state(29,gap).reach<=.70){
+  const n=add(ML,mul(left,.088)),g=(x,y)=>add(n,add(mul(front,x),[0,0,y]));
+  for(let [a,b] of [[[-1,-1],[1,-1]],[[1,-1],[-1,1]],[[-1,1],[1,1]],[[1,1],[-1,-1]]])tube(g(.037*a[0],.045*a[1]),g(.037*b[0],.045*b[1]),.008,.008,'ab55fc')
+ }
+ ctx.putImageData(im,0,0);
+ let count=[0,0,0];for(let id of ids)count[id]++;
+ return {palmPx:count[1],seamPx:count[2],reach,miss:mag(sub(P,T)),legs:legLengths,point:project(P),ci}
+}
+const el=id=>document.getElementById(id),cv=el('frame'),ctx=cv.getContext('2d'),modes=el('angle'),labels=['Version, intended change and incoming state','Narrative · What did the viewer actually say?','Physical · Which pose proves contact or the miss?','Camera · What survives the cut at normal speed?','Continuity, look, abilities and later reveals','First failure, smallest fix, retest and remaining pilot question'];
+let custom=false,boards=[],current=0,savedFrame=0,ownFrame=0,playing=false,prefetch=false,serial=0,cache=new Map(),blind=false,fields=[],notes=[labels.map(()=>''),labels.map(()=>'')],fps=24,starts=[],skips=0,modeStored='cut',ownMode='cut';
+const pad=n=>String(n).padStart(2,'0'),say=t=>el('info').textContent=t,rows=()=>custom?boards.map((b,i)=>[starts[i],starts[i]+b.frames-1,b.name,'']):cuts,total=()=>custom?boards.reduce((a,b)=>a+b.frames,0):72;
+function tag(name,text,root){let x=document.createElement(name);x.textContent=text;root.append(x);return x}
+function btn(t,root,fn){let x=tag('button',t,root);x.onclick=fn;return x}
+function assess(){let missing=notes[+custom].filter(a=>!a.trim()).length;
+ el('verdict').textContent=missing?'Incomplete · '+missing+' open fields':'Recorded · Review evidence and blockers separately. No spend authorised.'}
+labels.forEach((s,i)=>{let x=tag('textarea','',tag('label',s,el('answers')));x.oninput=()=>{notes[+custom][i]=x.value;assess()};fields.push(x)});
+function loadNotes(){fields.forEach((x,i)=>x.value=notes[+custom][i]);assess()}
+function structure(){
+ let n=0;starts=boards.map(b=>{let i=n;n+=b.frames;return i});el('segments').replaceChildren();el('time').max=Math.max(0,total()-1);current=Math.min(+el('time').max,current);
+ for(let [i,[a,b,name]] of rows().entries()){let x=btn(pad(i+1),el('segments'),()=>seek(a));x.style.flex=b-a+1;x.title=name+' · '+a+'–'+b;x.setAttribute('aria-label',x.title)}
+ el('segments').hidden=custom&&boards.length>14;
+ el('miss').textContent=boards.filter(x=>!x.wide).length+' of '+boards.length+' panels lack a neutral view.';
+ for(let id of ['play','clean','next','back','time'])el(id).disabled=!total();
+ paint()
+}
+function drawCached(f){
+ let item=cache.get(f);if(!item){let rec=drawFrame(cv,f,modes.value,el('extra').checked?1.43:.98,el('fx').checked);
+ item={rec,img:ctx.getImageData(0,0,cv.width,cv.height)};cache.set(f,item)}
+ return item
+}
+function paint(){
+ let n=total();el('time').value=current;el('clock').textContent='F'+pad(current)+' / '+n+'f · '+(n/fps).toFixed(2)+'s';
+ if(!n){ctx.fillStyle='#162c34';ctx.fillRect(0,0,cv.width,cv.height);ctx.font='20px sans-serif';ctx.fillStyle='white';ctx.textAlign='center';ctx.fillText('Add edit panels below to begin.',320,185);el('focus').textContent='No panels yet';el('cap').textContent='Edit / Wide';el('desc').textContent='';return}
+ let list=rows(),i=list.findIndex(q=>current<=q[1]),[a,b,name,desc]=list[i];
+ Array.from(el('segments').children).forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));
+ el('cap').textContent=(custom?'Panel ':'Cut ')+pad(i+1)+'   /   F'+pad(a)+'–'+pad(b);el('focus').textContent=name;el('desc').textContent=desc;
+ if(custom){let p=boards[i],wide=modes.value==='wide',pic=wide&&p.wide?p.wide:p.pic;
+ ctx.fillStyle='#172932';ctx.fillRect(0,0,640,360);let z=Math.min(640/pic.width,360/pic.height);
+ ctx.drawImage(pic,(640-pic.width*z)/2,(360-pic.height*z)/2,pic.width*z,pic.height*z);el('desc').textContent=wide&&!p.wide?'Missing wide. Showing the edit panel.':(b-a+1)+' frames on this pose.';return}
+ let {rec:r,img}=drawCached(current);ctx.putImageData(img,0,0);let q=state(current,el('extra').checked?1.43:.98),m=mag(sub(q.P,q.ML)),out=el('measure');out.replaceChildren();
+ tag('small','Gold palm / visible pixels',out);tag('b',String(r.palmPx)+' px',out);
+ tag('small','Surface gap / 3D proxies',out);tag('b',m<=.143?'Contact':((m-.143)*100).toFixed(1)+' cm',out);
+ tag('p',current>=28&&current<=30?'Required reach '+(mag(sub(q.L,q.T))*100).toFixed(1)+' cm of 70 cm. '+(m>.143?'Change the lane.':!r.palmPx?'The body hides the touch.':'Check recognition in motion.'):'Purple carries the gold hand. Teal guards with two blades. F28–30 is the test window.',out)
+}
+function stop(){serial++;playing=prefetch=false;el('play').textContent='Play'}
+function seek(n){stop();current=Math.max(0,Math.min(total()-1,n));say('');paint()}
+function resetCache(){cache.clear();seek(current)}
+function run(){
+ if(playing||prefetch){stop();paint();say('Paused');return}if(!total())return;
+ if(current>=total()-1)current=0;
+ const token=++serial,begin=current;skips=0;let speed=+el('speed').value;
+ function start(){if(token!==serial)return;playing=true;prefetch=false;el('play').textContent='Pause';say('');let startTime;
+ function tick(now){if(token!==serial)return;if(startTime===undefined)startTime=now;let i=begin+Math.floor((now-startTime)*fps*speed/1000);
+ let target=Math.min(total()-1,i);skips+=Math.max(0,target-current-1);
+ if(current!==target||i===begin){current=target;paint()}
+ if(i>=total()){stop();say(skips?'Preview skipped '+skips+' frames. Recheck timing on a faster device.':'Played to end · '+speed+'× · no frames skipped by player.');return}requestAnimationFrame(tick)}
+ requestAnimationFrame(tick)}
+ if(custom||cache.size===72){start();return}
+ prefetch=true;el('play').textContent='Cancel';let at=0,buf=document.createElement('canvas');buf.width=640;buf.height=360;let bc=buf.getContext('2d');
+ function batch(){if(token!==serial)return;let t=performance.now();
+ do{if(!cache.has(at)){let r=drawFrame(buf,at,modes.value,el('extra').checked?1.43:.98,el('fx').checked);cache.set(at,{rec:r,img:bc.getImageData(0,0,640,360)})}at++}while(at<72&&performance.now()-t<35);
+ say('Preparing preview · '+at+' / 72');el('play').textContent='Cancel '+Math.round(100*at/72)+'%';
+ if(at<72)requestAnimationFrame(batch);else start()}
+ requestAnimationFrame(batch)
+}
+el('play').onclick=()=>{run()};el('jump').onclick=()=>seek(28);el('next').onclick=()=>seek(current+1);el('back').onclick=()=>seek(current-1);
+el('speed').onchange=()=>seek(current);el('time').oninput=e=>seek(+e.target.value);
+for(let x of [modes,el('fx'),el('extra')])x.onchange=resetCache;
+function clean(v){stop();blind=v;document.body.classList.toggle('blind',v);el('return').hidden=!v;
+ if(v){window.scrollTo(0,0);current=0;el('speed').value='1';paint();run()}else paint()}
+el('clean').onclick=()=>clean(true);el('return').onclick=()=>clean(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&blind)clean(false)});
+function switchMode(toOwn){if(custom===toOwn)return;stop();if(custom){ownFrame=current;ownMode=modes.value}else{savedFrame=current;modeStored=modes.value}
+ custom=toOwn;current=custom?ownFrame:savedFrame;fps=custom?+el('fps').value:24;
+ el('own').setAttribute('aria-pressed',String(custom));el('demo').setAttribute('aria-pressed',String(!custom));el('title').textContent=custom?'Panel rehearsal':'The shoulder pass';
+ el('boards').hidden=el('boardFields').hidden=!custom;el('demoFields').hidden=el('jump').hidden=custom;
+ modes.options[0].textContent=custom?'Edit panels':'B · Proposed edit';modes.options[1].textContent=custom?'Neutral panels':'Neutral · No cuts';
+ for(let i of [2,3])modes.options[i].hidden=modes.options[i].disabled=custom;
+ modes.value=custom?ownMode:modeStored;say('');loadNotes();cache.clear();structure();editRows()}
+el('demo').onclick=()=>switchMode(false);el('own').onclick=()=>switchMode(true);
+function changed(){stop();el('projectStatus').textContent='Recheck any earlier notes against these timings.';structure();editRows()}
+el('fps').onchange=()=>{fps=+el('fps').value;changed()};
+async function readPic(src){
+ let im=new Image();im.src=src;await im.decode();let c=document.createElement('canvas'),z=Math.min(1,960/im.width,540/im.height);c.width=Math.max(1,Math.round(im.width*z));c.height=Math.max(1,Math.round(im.height*z));let g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);return c
+}
+async function fromFile(file){if(!/^image\/(png|jpeg|webp)$/.test(file.type))throw Error('Use PNG, JPG or WebP.');let u=URL.createObjectURL(file);try{return await readPic(u)}finally{URL.revokeObjectURL(u)}}
+function editRows(){
+ let root=el('rows');root.replaceChildren();boards.forEach((b,i)=>{
+ let row=tag('div','',root);row.className='tile';let im=tag('img','',row);im.alt='Edit '+(i+1);im.src=b.pic.toDataURL('image/jpeg',.5);im.onclick=()=>seek(starts[i]);
+ let name=tag('input','',row);name.value=b.name;name.setAttribute('aria-label','Panel '+(i+1)+' name');name.onchange=()=>{b.name=name.value;structure()};
+ let t=tag('input','',row);t.type='number';t.min=1;t.max=9999;t.value=b.frames;t.setAttribute('aria-label','Panel '+(i+1)+' frames');t.onchange=()=>{b.frames=Math.min(9999,Math.max(1,Math.round(+t.value)||1));changed()};
+ let bar=tag('div','',row);bar.className='row';let label=tag('label',b.wide?'Replace wide':'+ Wide',bar);label.className='file';let file=tag('input','',label);file.type='file';file.accept='image/png,image/jpeg,image/webp';
+ file.onchange=async()=>{if(file.files[0])try{b.wide=await fromFile(file.files[0]);changed()}catch(e){el('projectStatus').textContent=e.message}};
+ for(let d of [-1,1]){let a=btn(d<0?'↑':'↓',bar,()=>{[boards[i],boards[i+d]]=[boards[i+d],boards[i]];changed()});a.disabled=!boards[i+d];a.setAttribute('aria-label',d<0?'Move up':'Move down')}
+ btn('Remove',bar,()=>{boards.splice(i,1);changed()})
+ })
+}
+el('files').onchange=async e=>{let files=[...e.target.files].sort((a,b)=>a.name.localeCompare(b.name,'en',{numeric:true}));e.target.value='';try{let fresh=[];for(let f of files)fresh.push({pic:await fromFile(f),name:f.name,frames:Math.floor(fps/2)});boards.push(...fresh);changed()}catch(e){el('projectStatus').textContent='Could not add this batch. '+e.message}};
+function download(name,text,mime){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([text],{type:mime}));a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
+el('save').onclick=()=>download('Rehearsal.json',JSON.stringify({format:'rehearsal-1',fps,notes:notes[1],panels:boards.map(b=>({name:b.name,frames:b.frames,pic:b.pic.toDataURL('image/jpeg',.9),wide:b.wide?.toDataURL('image/jpeg',.9)}))}),'application/json');
+el('open').onchange=async e=>{
+ let file=e.target.files[0];e.target.value='';if(!file||((boards.length||notes[1].some(Boolean))&&!confirm('Replace current boards and notes with the saved project?')))return;
+ try{let data=JSON.parse(await file.text()),fresh=[];if(data.format!=='rehearsal-1'||![12,24,25,30,48,60].includes(data.fps)||!Array.isArray(data.panels)||!Array.isArray(data.notes)||data.notes.length!==labels.length||data.notes.some(a=>typeof a!=='string'))throw Error();
+ let pic=t=>{if(typeof t!=='string'||!t.startsWith('data:image/jpeg;base64,'))throw Error();return readPic(t)};
+ for(let b of data.panels){if(!Number.isInteger(b.frames)||b.frames<1||b.frames>9999||typeof b.name!=='string')throw Error();fresh.push({name:b.name,frames:b.frames,pic:await pic(b.pic),wide:b.wide?await pic(b.wide):null})}
+ if(!custom)return;boards=fresh;el('fps').value=fps=data.fps;notes[1]=data.notes;current=0;loadNotes();changed();el('projectStatus').textContent='Project restored.'}
+ catch{el('projectStatus').textContent='Cannot read this project. Choose a valid Rehearsal JSON file.'}
+};
+el('notes').onclick=()=>{let out=['# Director review',custom?'Own panels':'Shoulder pass / schematic exercise','View: '+modes.selectedOptions[0].textContent,custom?'Missing wide panels: '+boards.filter(x=>!x.wide).length:'Lane '+(el('extra').checked?'1.43':'0.98')+' m · cues '+(el('fx').checked?'on':'off'),fps+' fps · '+total()+' frames · inclusive F00 onward','No spend authorised.','## Timing',...rows().map(([a,b,t],i)=>'- '+pad(i+1)+' · F'+pad(a)+'–'+pad(b)+' · '+t+(custom&&!boards[i].wide?' · no wide':'')),...labels.map((l,i)=>'## '+l+'\n\n'+(notes[+custom][i].trim()||'UNKNOWN'))];download('Director-Review.md',out.join('\n\n'),'text/markdown')};
+structure();loadNotes();
+</script></html>

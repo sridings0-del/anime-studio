@@ -7,9 +7,17 @@ Begin with the output of the preceding step or a fresh brief. Use only the named
 | Task | Use |
 |---|---|
 | Prepare inputs | [Blank handoff](studio/Handoff.json) or the current brief in plain language |
+| Research a selected pair | [Character and canon research](studio/Character-Research.md) · [Blank study](studio/Canon-Study.json) |
 | Plan and test | [Pre-production](studio/Pre-Production.md) and the [rehearsal player](studio/Rehearsal.html) |
 | Record findings | [Decision record](studio/Decision-Record.md) |
 | Direct action, when specified | [Fight production](fight-production/README.md) |
 | Learn the reasoning | [Research notes](studio/Research-Notes.md) |
 
-Project folders and [earlier work](studio/Archive.md) are outside the default workflow. Open them only for an explicit, matching project request or a separate historical review.
+## Two-character fight workflow
+
+1. **Select the encounter.** Supply the pair, work and point in the story. Add any desired premise or outcome in plain language.
+2. **Research the characters and continuity.** Check each person at that moment. Deliver the story, two performance cards, matchup tests, storyboard direction, source evidence, a review sheet and the current studio input.
+3. **Plan and produce.** Test the proposed fight against the evidence, rehearse it, then follow the existing production and credit decisions.
+4. **Finish and review.** Confirm the cut preserves each clue, consequence and reveal. Check the exit against the next story event before [sound and finishing](fight-production/05-SOUND-AND-FINISHING.md).
+
+For other videos, select only the stages that apply. Project folders and [earlier work](studio/Archive.md) are outside the default workflow. Open them only for an explicit, matching project request or a separate historical review.

@@ -1,0 +1,23 @@
+{
+  "schema": "studio-input/v1",
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "next_step": "",
+  "intent": "",
+  "scope": [],
+  "audience": "",
+  "format": {"fps": null, "aspect": "", "target_frames": null, "offset_frames": null},
+  "story": "",
+  "subjects": [],
+  "locations": [],
+  "rules": [],
+  "visual_direction": "",
+  "audio_direction": "",
+  "continuity": {"mode": "unknown", "source_id": "", "entry": "", "exit": ""},
+  "references": [],
+  "constraints": [],
+  "unknowns": [],
+  "panels": []
+}

@@ -2,7 +2,7 @@
 
 [Pre-production process](Pre-Production.md) · [Studio index](README.md) · Research review, 27 December 2026
 
-**Scope.** Independent synthesis of public interviews, studio event reports and shot breakdowns. Read 01–16 as accounts of particular people and productions associated with MAPPA. Some describe work after storyboarding. We bring inexpensive versions of those checks forward. Items 17–20 are external craft references. The recommendations, timing, review decisions, software and numerical example belong to WhatIfWeMadeItLab. No claim of access to studio files, universal practice, guaranteed savings or endorsement.
+**Scope.** Independent synthesis of public interviews, studio event reports and shot breakdowns. Read 01–16 as accounts of particular people and productions associated with MAPPA. Some describe work after storyboarding. We bring inexpensive versions of those checks forward. Items 17–20 are external craft references. The recommendations and review procedure are independent studio adaptations. No claim of access to studio files, universal practice, guaranteed savings or endorsement.
 
 ## Four decisions these accounts change
 
@@ -137,6 +137,4 @@ White studies footage for shifts of weight, leverage and foot slippage before bl
 
 ## Limits and local evidence
 
-A serviceable board, legal access to assets, a viewer who understood it and a model that can execute it are four separate questions. Numbers from the rehearsal are measurements of a deliberately simple rig. Timing is not a universal threshold and geometry is not an audience trial. Log results from future shots in the project first. Only promote repeatable findings to the [production evidence log](../fight-production/06-LESSONS-AND-SOURCES.md).
-
-The original exercise follows the [project bible](../ren-vs-mara/BIBLE.md), the [previous timing exercise](Action-Direction-Workbook.md), the studio’s [choreography](../fight-production/01-CHOREOGRAPHY.md) and [camera](../fight-production/02-CINEMATOGRAPHY.md) guidance. These are project-specific sources. No footage, music, screen grabs or studio artwork from the researched productions is included.
+The sources above are research only. Keep them outside project intake. A serviceable board, permission to use assets, a viewer who understood it and a model that can execute it are separate questions. Keep observed results inside the current project. A previously successful parameter is never an automatic setting for a different production.

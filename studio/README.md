@@ -1,10 +1,10 @@
 # WhatIfWeMadeItLab video production framework
 
-Default for every new video and every revision, from shorts and dialogue to full action episodes. Scale the detail to the job. A single shot may need only a few lines. For an edit, start at the affected stage and check both joins. Keep the latest director decisions, story bible and approved material authoritative.
+**Start with the [handoff from the previous step](Handoff.md).** Use only this project, unit and revision. Map the current brief to the [blank input](Handoff.json) when useful. Clear prior state, flag gaps and select the relevant checks. On a revision, bring forward only the explicitly supplied material and check both joins.
 
 ## Before spending credits
 
-Use the [pre-production process](Pre-Production.md) and copy the [decision record](Decision-Record.md) into the project. Rehearse the story in timed panels, block difficult actions continuously, then compare the cut with the same movement. Use the [offline rehearsal player](Rehearsal.html) for the worked example or your own drawings. See the [research notes](Research-Notes.md) for the production accounts behind these choices.
+Use the [pre-production process](Pre-Production.md) and copy the [decision record](Decision-Record.md) into the project. Rehearse the story in timed panels, block difficult actions continuously, then compare the cut with the same movement. Use the [offline rehearsal player](Rehearsal.html) with the current project’s timing and panels.
 
 Report the first failure, evidence, smallest correction and unresolved questions. Fix story, movement, camera and continuity problems before requesting a paid pilot. A quote is appropriate when the remaining question needs the model. Only explicit approval authorises the quoted run. Reuse approved material when an edit will do.
 
@@ -28,10 +28,8 @@ Report the first failure, evidence, smallest correction and unresolved questions
 - Observed result, correction, protected material and recheck
 - Picture version, audio cues, export checks and director decision
 
-## Direction references
+## Pass to the next step
 
-- [Research guide](MAPPA-Action-Direction.pdf) covers production on pages 3–7, performance and camera on 8–14, fantasy and sound on 15–18, and exercises and sources on 19–27.
-- [AI direction workbook](Action-Direction-Workbook.md) contains reusable briefs, shot records, ability design and review sheets.
-- [Fight production](../fight-production/README.md) adds detailed action procedures. Use the [fight agent instructions](../fight-production/AGENTS.md) for combat work.
+Return the project ID, unit ID, source step, revision and destination. Include decisions, current-only assets and timing, review evidence, unknowns, proposed exit and next action. Keep the full review separate from the next unit’s blank intake. A new unit receives only the selected outputs named in its own handoff.
 
-The framework is our adaptation of published production accounts. REN and MARA, the eight-second timing exercise and its selected camera positions are examples. Use the current project’s own characters, physical rules and timing.
+For combat only, use the [action workbook](Action-Direction-Workbook.md) and [fight instructions](../fight-production/AGENTS.md). [Research notes](Research-Notes.md) and [archives](Archive.md) are optional reading outside the production path. Do not load them as project data.

@@ -1,3 +1,5 @@
+> **Start here for new fight productions:** [Studio-quality AI fight-production playbook](fight-production/README.md) and [AI agent instructions](fight-production/AGENTS.md). The reusable playbook reflects the latest approved choreography approach. The REN/MARA fixed left/right rule below is historical and superseded for new fight direction by the controlled 180-degree axis guideline: show side changes and preserve world-space continuity. Project notes below are an earlier checkpoint.
+
 # REN vs MARA
 
 A shonen anime short about two teenage fighters, REN and MARA, made in Higgsfield Anime Studio through the Higgsfield MCP. This repo holds the story bible, the scene prompts, the locked asset images, the draft takes and the finished edits.

@@ -1,3 +1,5 @@
+> Use only the [current handoff](../studio/Handoff.md). The [studio framework](../studio/README.md) governs every production step. Apply these action methods only where the current scope calls for them.
+
 # Reusable AI action-production templates
 
 Copy these into your planning agent or new project. Fill placeholders before handing off. Templates are not authority to generate, spend credits or publish.
@@ -6,7 +8,7 @@ Copy these into your planning agent or new project. Fill placeholders before han
 
 ```text
 Act as my anime action director. Design the physical fight before choosing
-camera angles. Use the supplied project rules; preserve locked prior footage,
+camera angles. Use only current inputs. Where supplied, preserve locked footage,
 existing injuries, power limits, planned reveals and exact final state. Plan only.
 
 BRIEF:
@@ -32,7 +34,7 @@ changes separately. Remove dead resets and clarify any crowded beat.
 5. Map world-space locations, design a neutral blocking pass, then cinematic
 camera/angle choices to reveal information. Maintain screen direction until
 intentional crossing shown; re-establish geography. Show contact and consequence.
-6. Deliver a complete timed scene plan plus 6–15s pilot for hardest exchange:
+6. Deliver a complete timed scene plan plus minimal pilot proposal for hardest exchange:
 local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
 ```
@@ -40,10 +42,9 @@ detail and a split plan if model skips it. Do not submit a render yet.
 ## B. Render prompt builder
 
 ```text
-LOOK: [hand-drawn 2D medium, preset, lighting, palette, film texture]
-DURATION: [local seconds]. Full-speed action; clear physical decisions.
-CAST: @[Image 1](image_1) [asset name / silhouette / face / outfit];
-@[Image 2](image_2) [other cast]. [Remaining references in exact order.]
+LOOK: [requested medium, preset, lighting, palette, film texture]
+DURATION: [requested local seconds and tempo].
+CAST: [current authorised references, identity and distinguishing features in exact order].
 STATE: [world start; hands, stance, damage, prior ability, terrain].
 RULES: [world map; existing props/weapon counts; power constraints].
 No unexplained mirroring. Movement or camera crosses the axis visibly.
@@ -56,8 +57,7 @@ Cut on [specific matching action].
 [Add intervals covering exact requested duration, no gaps/overlaps.]
 
 END: [last frame, body positions/direction, camera, weapon/damage/power].
-AUDIO: [wordless/no dialogue, contact material, environment, no music if
-post scoring; or approved actual dialogue/music constraints].
+AUDIO: [current dialogue, sound, music and silence instructions].
 AVOID: [unwanted extras, costume/prop drift, identity swap, idle resets,
 unmotivated slow motion, obscured contact, unwanted text/artefacts].
 ```
@@ -68,15 +68,17 @@ Notes: use actual provider attachment syntax instead of assuming it accepts this
 
 | Scene / local in/out | World position / axis & camera | Initiator, action & target | Response | Contact/miss & consequence | Next opportunity | Continuity out | Sound |
 |---|---|---|---|---|---|---|---|
-| 01 / 00–02 | North marker, low 3/4 | A commits high | B parries / moves outside | A overshoots, B gains flank | B counter on recovery | hands, feet, positions | whoosh + compact crack |
+| | | | | | | | |
 
 Repeat for every significant beat. Tag setups, repeats, reveals, payoffs, ability prerequisites and environmental state. Maintain separate runtime map from scene-local time to full edit.
 
 ## D. Render manifest and approval
 
 ```yaml
-project:
-scene:
+project_id:
+unit_id:
+source_step:
+next_step:
 revision:
 purpose: pilot | variant | continuation | final
 model_route:
@@ -122,7 +124,7 @@ Never infer authorisation from the template. If a tool changes/denies action, re
 
 ## F. Continuity ledger
 
-| Shot ending | A pose / location / hand | B pose / location / hand | Camera & motion direction | Damage / props / arena | Powers / HP (if applicable) | Audio tail |
+| Shot ending | A pose / location / hand | B pose / location / hand | Camera & motion direction | Damage / props / arena | Applicable state (if applicable) | Audio tail |
 |---|---|---|---|---|---|---|
 | exact source time | | | | | | |
 

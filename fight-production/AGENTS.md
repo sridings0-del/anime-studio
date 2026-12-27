@@ -1,8 +1,8 @@
-> **All video work** starts with the [studio production framework](../studio/README.md). Apply it to planning, generation, editing and review. Use the [direction workbook](../studio/Action-Direction-Workbook.md) for shot-level decisions and the [research guide](../studio/MAPPA-Action-Direction.pdf) for examples.
+> Use only the [current handoff](../studio/Handoff.md). The [studio framework](../studio/README.md) governs every production step. Apply these action methods only where the current scope calls for them.
 
 # Instructions for AI fight directors and production agents
 
-Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CHOREOGRAPHY.md), [02-CINEMATOGRAPHY.md](02-CINEMATOGRAPHY.md), [03-PROMPTING.md](03-PROMPTING.md) and the relevant project bible, current locked scene and latest explicit director decisions. Consult the other playbook modules as needed.
+Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CHOREOGRAPHY.md), [02-CINEMATOGRAPHY.md](02-CINEMATOGRAPHY.md), [03-PROMPTING.md](03-PROMPTING.md) and only the matching sources supplied in the handoff. Complete [pre-production](../studio/Pre-Production.md) before considering a paid run.
 
 ## Non-negotiable workflow
 
@@ -14,7 +14,7 @@ Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CH
 - Show readable contact and consequences. Mix camera heights and angles to reveal what matters, rather than using constant side-on or constant camera shake. Keep complex contact readable.
 - Use only assets and abilities that the production is authorised to use; original characters or rights-cleared inputs. Do not disguise protected content to bypass a provider's safeguards. Verify canon separately from invented staging.
 - Hold character identity, anatomy, weapon ownership, geometry, lighting and damage across all shots; begin each continuation at the verified previous final pose, not an opening reset.
-- Return a timed shot/beat list, an actual render prompt, parameters and reference mapping, continuity endpoints, success criteria, and risk/split plan. Distinguish full-film timecodes from local clip timecodes.
+- Return a timed shot/beat list and, when requested, an unsubmitted prompt, parameters and reference mapping, continuity endpoints, success criteria, and risk/split plan. Distinguish full-film timecodes from local clip timecodes.
 - Check current model capabilities and price before submission; never assume a previous render's approval authorises a new one. Request explicit approval for quoted credits and batch size. Do not submit extra variants without approval.
 - Use locked picture before final audio and graphics. Preserve the original version. Do not recreate protected music; use original/licensed audio or authorised source material.
 - Evaluate actual output, not prompt intention. Count distinct threats, clean hits, defences, initiative changes, pauses, angle variety and continuity errors. Watch at 1× muted first, then with sound. Report what could not be verified.
@@ -23,6 +23,4 @@ Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CH
 
 ## Priority and scope
 
-Latest director decisions and specific project rules govern that project's story, target runtime and aesthetic. This playbook provides defaults, not new permissions. The former REN/MARA left/right restriction was a temporary visual-control workaround, not a general rule. A historical scene prompt or budget is not automatically current. The project-specific HP overlay, Veil aesthetic and any named abilities belong only to the film where approved.
-
-When blocked by uncertain scene intent, proceed with reversible planning and state assumptions; ask only for the unresolved issue. For a paid render, stop at the approval gate. Record verified findings in [06-LESSONS-AND-SOURCES.md](06-LESSONS-AND-SOURCES.md) without overwriting earlier results.
+The present director’s instructions and the current handoff control story, cast, timing, visual language and scope. Omitted details remain open. Never use another job’s scenes, prices, settings, prior approvals or outcomes. Record observations and the outgoing decision in this unit’s [decision record](../studio/Decision-Record.md). The historical evidence log is not a required input.

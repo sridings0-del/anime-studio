@@ -1,3 +1,5 @@
+> Use only the [current handoff](../studio/Handoff.md). The [studio framework](../studio/README.md) governs every production step. Apply these action methods only where the current scope calls for them.
+
 # 02 — Anime action cinematography and spatial staging
 
 ## The 180-degree guideline, not the fixed-side rule
@@ -37,7 +39,7 @@ A camera change must reveal a new threat, direction, tactical cue, consequence, 
 
 ## Suggested shot block
 
-Specify local time range; shot size/height/angle; who is closer to lens and world location; camera movement only if meaningful; action chain with contact and reaction; end body/weapon positions and next cut. Example: low diagonal near Defender's shoulder; attacker cuts high then hooks low; defender drops wrist, parries with two blades, pivots and crosses in the same view; camera follows the pass and settles on the heel contact. Next shot establishes their new positions from the new axis.
+Specify local time range; shot size/height/angle; who is closer to lens and world location; camera movement only if meaningful; action chain with contact and reaction; end body/weapon positions and next cut. Check the projected path against the current layout at the intended camera height.
 
 For each shot ask “What would the viewer miss if I replaced this with a wide?” If nothing, spend the shot on something more important.
 

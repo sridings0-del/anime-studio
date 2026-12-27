@@ -1,8 +1,10 @@
+> Use only the [current handoff](../studio/Handoff.md). The [studio framework](../studio/README.md) governs every production step. Apply these action methods only where the current scope calls for them.
+
 # 05 — Sound, score and final assembly
 
 ## Start with the locked picture
 
-Impact sound is narration. When a hit registers visually but sounds like a non-event, the audience does not feel the contact. Spot the **first actual frame** of each important visual event on the current version. Keep a cue sheet with full-film time, scene-local time, frame number, attacker/receiver, action, material, sound job, priority, treatment and review notes. Recalculate if picture changes; never transfer old 1.5× cue times onto a 1× master.
+Impact sound is narration. When a hit registers visually but sounds like a non-event, the audience does not feel the contact. Spot the **first actual frame** of each important visual event on the current version. Keep a cue sheet with full-film time, scene-local time, frame number, attacker/receiver, action, material, sound job, priority, treatment and review notes. Recalculate all cue times if the picture changes.
 
 ### Three-part contact signature
 
@@ -14,12 +16,12 @@ Keep layers independently adjustable; choose the material and intensity for atta
 
 ### Environmental action as sound story
 
-Separate events, not one generic explosion: weapon collision → small crack/pressure → fracture → failure/drop → secondary rubble and environmental aftermath. A gate's tiny jet can build from narrow hiss into a wide water surge, then a distant roar as camera pulls back. A bridge's bright collision is not the same cue as the load-bearing span collapsing seconds later. Let bigger sounds occur when failure is visible. Carry ambience or rushing water across cuts when it maintains space.
+Distinguish initial contact, material response and any delayed consequence. Let scale and perspective affect sound. Continue ambience across cuts where the current space calls for it.
 
 ### Music and dynamics
 
-- One coherent original/authorised score across the locked cut (unless the film is intentionally silent). Build tension and motif through scenes, change energy with reversals and reveal rather than merely layer louder drums.
-- Give music and effects turns in the foreground. Keep score where it expresses approach or recovery; a very brief dip, selective pause or silence can isolate a decisive contact or dramatic power activation. Music can resume on consequence. A production experiment used dips up to 8 dB, but tailor in context, not as a global rule.
+- Use a score only where specified. Build tension and motif through scenes, change energy with reversals and reveal rather than merely layer louder drums.
+- Give music and effects turns in the foreground. Keep score where it expresses approach or recovery; a very brief dip, selective pause or silence can isolate a decisive contact or dramatic power activation. Music can resume on consequence.
 - Preserve room tone, breathing or cloth where it serves character and world. For a wordless film, check no stray dialogue.
 - Use original music, licensed material, or user-supplied/authorised audio within the permitted scope. Do not reconstruct a protected soundtrack, distinctive hook, or other existing music from references. Analyse timing/energy/production craft instead.
 - Keep dialogue, music, movement, contacts, surfaces/environment, power FX and room/ambience as separate tracks where available. De-clutter overlapping hits before simply increasing gain. Avoid clipping; listen at equal playback level. Check stereo and mono, headphones and phone speakers.
@@ -29,19 +31,14 @@ Separate events, not one generic explosion: weapon collision → small crack/pre
 
 | Time | Visible action | SFX | Priority |
 |---|---|---|---|
-| 00:04.125 | Foot plants on grit | short dry scrape + tap | medium |
-| 00:04.375 | Fist hits guard | short air lead, compact padded crack | high |
-| 00:04.625 | Defender slides into rail | scuff then brief metal ring | high |
-| 00:05.125 | Quiet counter load | shoes/cloth, score briefly leaves space | low |
+| | | | |
 
-Illustrative timecodes, not any particular film. Listen without picture: can you distinguish the plant, contact and collision? If they blur, shorten the first sound or remove detail rather than adding bass everywhere. Watch muted again to confirm force is in the movement, then with sound to confirm reinforcement.
+Listen without picture. Can you distinguish important actions from their consequences? Then verify the same events in the silent edit and in the mix.
 
 ## Final validation
 
 - Exact approved picture/version, no unwanted frame repetition, scene order, start/end, continuity and approved speed; check actual runtime/frame count and no unintended black frames.
 - Sync sound to image; validate A/V duration, peak/levels, intelligibility, no abrupt audio cuts, missing tails, stray speech or unlicensed music.
-- If adding HP/graphics, use post layers, exact event tracking and correct cumulative arithmetic; no obstruction to eye contact or strike.
+- If adding requested graphics, use post layers, exact event tracking and correct cumulative arithmetic; no obstruction to eye contact or strike.
 - Export to requested format and quality. Preserve master and edit/source IDs; keep a smaller review copy separate if useful. Verify playback before delivery.
-- For public sharing: obtain relevant rights/permission, disclose AI where required, correct audience category based on audience not feature availability, authorise publication separately. Keep promotional captions clear and emoji-free when that is the director's preference. Shorts links in descriptions are not clickable; if eligible, use related-video links, otherwise use visible channel CTA. No unauthorised paid promotion. These publishing notes never authorise posting.
-
-For the original studio sound workflow, see [06-LESSONS-AND-SOURCES.md](06-LESSONS-AND-SOURCES.md). The sound guidance derives from spotting, separate layers and environmental responses, not copying an existing soundtrack.
+- For public sharing: obtain relevant rights/permission, disclose AI where required, correct audience category based on audience not feature availability, authorise publication separately. Check the current delivery requirements and separate publication approval.

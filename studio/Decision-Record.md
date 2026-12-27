@@ -30,6 +30,16 @@ Copy the blank section into the project. Keep a version per review. Link to actu
 |---|---|---|---|---|---|
 | | | | | | |
 
+### Character continuity for researched fights
+
+Attach the completed copy of 07-Review.md from the [research pack](Character-Research.md). Record the study revision, story mode, both cutoffs, audience boundary, protected next event and any explicit departure. Keep citations in the working notes.
+
+| Board or cut / frame | Actor’s reason and ability IDs | Required setup and cost | Responder’s knowledge and earliest cue | Evidence, verdict and repair |
+|---|---|---|---|---|
+| | | | | |
+
+Recheck the exit and withheld information at rough boards, edited picture and final sound. Record unavailable evidence as HOLD and a demonstrated conflict as REWORK.
+
 ### 2. Physical plan where relevant
 
 - Scaled map and elevation, units, north, two landmarks, walls, slopes, clearances and current damage
@@ -59,6 +69,7 @@ Ask before showing any diagnosis. “Tell me what happened.” “What did each 
 
 | Test | Predicted observation | Actual observation and evidence | Pass / fail / unknown / N/A with reason | Fix, owner, version to retest |
 |---|---|---|---|---|
+| Story windows, legal skills, personal knowledge and exit where relevant | | | | |
 | Cause, choice, cost and payoff | | | | |
 | Continuous body mechanics and power rules | | | | |
 | Cut, contact, silhouette and screen direction | | | | |

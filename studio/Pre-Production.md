@@ -2,13 +2,15 @@
 
 [Studio](README.md) · [Copy the decision record](Decision-Record.md) · [Rehearsal player](Rehearsal.html) · [Research and sources](Research-Notes.md) · [Fight playbook](../fight-production/README.md)
 
-**House process • v2.0 • 27 December 2026.** Apply before any paid draft, test clip, variant, generated reference or final. The director can change the scope. Keep planning and rehearsal free of generation credits. Use plain drawings, existing authorised material, a local edit or simple digital models. Make a decision about the next expense only after the rehearsal. Never treat a filled form as permission to spend.
+**House process • v2.1 • 27 December 2026.** Apply before any paid draft, test clip, variant, generated reference or final. The director can change the scope. Keep planning and rehearsal free of generation credits. Use plain drawings, existing authorised material, a local edit or simple digital models. Make a decision about the next expense only after the rehearsal. Never treat a filled form as permission to spend.
 
 For a new fight, deliver a playable silent rehearsal of the whole story in rough panels, a continuous view of each difficult exchange, the proposed cut, the failed alternative most worth seeing, and a short evidence record. For a complex moving shot add an overhead plan and moving layout. For a simple revision preserve earlier work and replay the altered beat with both neighbours. For dialogue substitute listener reactions, eye traces and the spoken rhythm for combat mechanics. For an isolated insert, one timed panel and its joins can be enough.
 
 ## Receive the preceding step
 
 Use [Handoff.md](Handoff.md) to validate the current brief. Create a clean record for the named project, unit and revision. Include only the supplied references. Every omission stays unknown or outside scope. Reuse the procedure across videos and keep all specific creative decisions local.
+
+For a two-person fight, first verify the [character and canon research](Character-Research.md) pack. If the input is only a selection, run that stage first. Read the director’s brief, shared story, both performance cards, matchup tests and review form. Use the evidence file to resolve questions. Confirm the declared branch, independent cutoffs, available variants, personal knowledge, protected reveals and exit. An invented meeting stays labelled as such.
 
 Select only applicable passes. For performance or dialogue, trace intention, gaze, breath, response and cut timing. For demonstrations, follow the object, the operation and visible change. For transitions or montage, test the visual link and rhythm. For action, add the full mechanical review. For effects, use the rules supplied here. A quiet shot needs no opponent, weapons, reversal, ability, combat pacing or score.
 
@@ -39,6 +41,8 @@ A paid pilot may establish whether a service can preserve a tagged sleeve. It sh
 ## 2. Writer and director · Design the audience’s inference [01–04, 11, 15]
 
 Build the whole sequence before spending time on the best exchange. Give every scene an entry state, question, turn, consequence and exit image. Record what each participant knows separately from what the audience knows. For a non-character video identify the change visible to the audience. Work backwards from the resolving decision to its necessary earlier clue. Then read forward without revealing the answer.
+
+For a researched fight, make a copy of 07-Review.md. At each consequential beat, record the motive and skill IDs, the condition established, what the responder already knows, their first perceptible clue and the price that persists. Check whether the opponent has a better response and why that person would decline it. If either choice contradicts the card, revise the beat or return the question to research.
 
 **For a dramatic contest only**
 
@@ -109,6 +113,8 @@ For every material risk identify a reviewer, test, expected observation, actual 
 
 | First symptom | Return to | Recheck downstream |
 |---|---|---|
+| A skill, costume or belief belongs to a later point | Character research | Both windows, affected actions, reveals and exit |
+| The cut gives a fighter knowledge they never gained | Boards or edit | Restore the perceptible cue before the answer and recheck sound |
 | No reason to choose the winning tactic | Writing | Prior clue, rival’s best response, final meaning |
 | Body misses in every angle | Blocking | Path, affected frames, guards, cameras and joins |
 | Body reaches but touch vanishes | Layout | Overlap, eye trace, gap after release, cut boundary |
@@ -118,6 +124,8 @@ For every material risk identify a reviewer, test, expected observation, actual 
 | Proof works, model may drop it | Pilot design | Minimal continuous segment with a verifiable outcome |
 
 **Package for the director.** Provide versioned brief, map, reference list, rules, timed boards, neutral and edit replays, A/B evidence, viewer notes, exceptions, residual risk and a recommendation. If new material contradicts an earlier check, reopen the affected decision and its dependencies. Keep prior approvals intact. Store unpublished tests privately unless the director asks to share them.
+
+**Story review for researched fights.** Return the completed continuity review with the decision record. Compare the timed cut with the story window, including the final frame and any cues added in sound. An unsupported decisive action is REWORK. Missing decisive evidence is HOLD. Neither can advance to a paid pilot. Recheck on actual footage and again after final edits.
 
 **Package for generation.** Transfer only the visible action, input references, timing, constraints, acceptance evidence and required result into the downstream brief. For combat use the [render brief](../fight-production/03-PROMPTING.md) and [manifest](../fight-production/TEMPLATES.md). Include the exact incoming state, ordered authorised refs, shot intervals, must-survive moment, exclusions, end state, proposed split, sound policy and acceptance test. State what is held fixed and which one capability remains to test. Check handles and provider trimming before translating local frame numbers. Verify current route, length, attachments, resolution, batch, estimated total and maximum approved cost before spending. Do not assume a batch size. Any additional run needs the director’s approval.
 

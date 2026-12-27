@@ -1,0 +1,87 @@
+{
+  "schema": "canon-study/v1",
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "brief_sha256": "",
+  "story": {
+    "continuity": "",
+    "mode": "",
+    "after": "",
+    "before": "",
+    "audience_through": "",
+    "departure": "",
+    "preserve": "",
+    "outcome_constraint": ""
+  },
+  "fighters": {
+    "A": {"name": "", "version": "", "after": "", "before": ""},
+    "B": {"name": "", "version": "", "after": "", "before": ""}
+  },
+  "sources": [
+    {
+      "id": "",
+      "authority": "",
+      "work_edition": "",
+      "locator": "",
+      "checked": "",
+      "window": {"A": "", "B": "", "world": ""},
+      "observation": ""
+    }
+  ],
+  "findings": [
+    {
+      "id": "",
+      "who": "",
+      "topic": "",
+      "kind": "",
+      "evidence": [],
+      "claim": "",
+      "on_screen": ""
+    }
+  ],
+  "abilities": [
+    {
+      "id": "",
+      "who": "",
+      "name": "",
+      "state": "",
+      "evidence": [],
+      "condition": "",
+      "tell": "",
+      "effect": "",
+      "cost": "",
+      "limits": "",
+      "counter": "",
+      "reason": ""
+    }
+  ],
+  "matchups": [
+    {
+      "id": "",
+      "attack": "",
+      "answer": "",
+      "attacker_motive": "",
+      "responder_motive": "",
+      "knowledge": "",
+      "rule": "",
+      "opportunity": "",
+      "visible_cue": "",
+      "setup": "",
+      "consequence": "",
+      "knowledge_after": "",
+      "alternative": ""
+    }
+  ],
+  "direction": {
+    "dramatic_question": "",
+    "first_choices": "",
+    "required_image": "",
+    "reversal": "",
+    "hold_back": "",
+    "payoff": "",
+    "exit_check": ""
+  },
+  "issues": []
+}

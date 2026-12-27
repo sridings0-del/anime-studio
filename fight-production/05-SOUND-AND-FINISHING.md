@@ -2,6 +2,10 @@
 
 # 05 — Sound, score and final assembly
 
+## Protect the story through sound and editing
+
+For a researched fight, use the [character and canon brief](../studio/Character-Research.md) and current review sheet. For every sound that changes a decision, mark its source, who could hear it and the first plausible response. Keep audience-only music separate from sounds available to the participants. Check the edit, dialogue, graphics, captions and ability cues for premature reveals or details from another era. Recheck the protected exit after the last cut.
+
 ## Start with the locked picture
 
 Impact sound is narration. When a hit registers visually but sounds like a non-event, the audience does not feel the contact. Spot the **first actual frame** of each important visual event on the current version. Keep a cue sheet with full-film time, scene-local time, frame number, attacker/receiver, action, material, sound job, priority, treatment and review notes. Recalculate all cue times if the picture changes.

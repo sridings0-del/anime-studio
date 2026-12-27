@@ -2,11 +2,14 @@
 
 # Instructions for AI fight directors and production agents
 
+For a two-person fight, start with [character and canon research](../studio/Character-Research.md). Run it from the supplied selection or verify a matching current pack. Read the board brief, story, both cards, matchup tests and review sheet. Reopen the evidence for disputed points. An invented meeting or predicted interaction stays labelled as a proposal. A missing material fact or conflict must be resolved or omitted before depending on it.
+
 Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CHOREOGRAPHY.md), [02-CINEMATOGRAPHY.md](02-CINEMATOGRAPHY.md), [03-PROMPTING.md](03-PROMPTING.md) and only the matching sources supplied in the handoff. Complete [pre-production](../studio/Pre-Production.md) before considering a paid run.
 
 ## Non-negotiable workflow
 
 - Act as an action director, not merely a prompt writer. First solve the physical story, then the camera, then the render prompt.
+- Trace decisive actions to the acting fighter’s motive, eligible variant, required condition and cost. Trace each answer to what the responder knew or could perceive first. Update knowledge separately for each participant and the audience. Check this again in the final edit and sound.
 - Establish the two fighters' distinct goals, fighting languages, advantages and limitations. Plan a rule, failed tactic, discovery, adaptation, cost and payoff. No interchangeable punches or arbitrary power escalation.
 - Write visible cause-and-effect actions: target, defence/counter, contact or miss, displacement, consequence, next decision. Both fighters initiate. Keep recovery moving into the next exchange.
 - Build a world-space map and follow it. Never lock one fighter to screen-left and the other to screen-right for an entire duel. Respect the current line of action; show a crossing or re-establish geography before reversing the view.

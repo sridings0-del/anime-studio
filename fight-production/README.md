@@ -6,7 +6,7 @@ Use this supplementary workflow when the current task includes combat. Record th
 
 ## Start here (human or AI)
 
-Read [AGENTS.md](AGENTS.md) first, then use the relevant modules:
+Read [AGENTS.md](AGENTS.md) first. For an identified pair, complete [character and canon research](../studio/Character-Research.md) before planning the encounter. Then use the relevant modules:
 
 | File | Question it answers |
 |---|---|
@@ -25,13 +25,13 @@ The aim is not merely to make the screen move faster. The viewer must understand
 
 ## Workflow and gates
 
-1. **Development:** clarify emotional stakes, characters' tactics and era/canon constraints where authorised. Decide outcome, power limits and reveal schedule.
+1. **Selection and research.** Verify both versions at the requested moment. Hand the story card, two character cards, matchup tests, director’s brief, evidence, review sheet and scoped input to production. Use them to set the stakes, possible outcomes, repertoire and reveal order.
 2. **Visual pre-production:** lock original/authorised cast and location assets; map geography, weapon hands, silhouettes, lighting, damage and environmental states.
 3. **Choreography:** work backward from the decisive win, draft competing solutions, time the exchange on paper; identify setups, reversals and costs.
 4. **Blocking:** storyboard the hardest movement in a neutral view. Confirm side changes and match continuity; then design dramatic shots.
 5. **Pilot:** use the [pre-production decision](../studio/Pre-Production.md). If ready to quote, identify the smallest informative test and check current options. Get explicit approval for any credit spend. Evaluate what is actually visible at normal speed.
 6. **Production:** use the approved pilot as benchmark. Render one scene or tightly controlled segment at a time, compare takes, splice successful footage and lock. Each next segment starts where the locked preceding segment ended.
-7. **Post:** normal-speed picture lock, separately spot and mix impacts and original/authorised music. Add world-specific graphics only if requested. Validate final runtime, continuity, export and rights.
+7. **Post-production.** Repeat the knowledge, cost, reveal and exit checks against the actual edit and sound. Review the locked picture at normal speed. Spot and mix impacts and original or authorised music. Add world-specific graphics only if requested. Validate final runtime, continuity, export and rights.
 8. **Review:** show the director honest comparisons and a short list of decisions; document tests, changes, credit cost and locked outputs. Store the review only with this project and revision.
 
 ## Project scope

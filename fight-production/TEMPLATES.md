@@ -11,6 +11,14 @@ Act as my anime action director. Design the physical fight before choosing
 camera angles. Use only current inputs. Where supplied, preserve locked footage,
 existing injuries, power limits, planned reveals and exact final state. Plan only.
 
+Current research pack and revision for a two-person encounter:
+Controlling version, story mode, exact A and B cutoffs:
+Personal knowledge, audience boundary and protected later events:
+A and B card IDs, allowed variants and conditions:
+Invented premise or departure, protected exit and open decisions:
+Before committing to an answer, identify the first cue the defender can perceive.
+Do not rely on excluded variants, knowledge of the future or an unverified claim.
+
 BRIEF:
 Duration and desired ending:
 Fighter A wants / style / limits / habit:
@@ -70,6 +78,8 @@ Notes: use actual provider attachment syntax instead of assuming it accepts this
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
+For a researched fight, trace each critical beat on a copy of 07-Review.md from the [current research pack](../studio/Character-Research.md). Use motive, knowledge, skill and world-rule IDs. Identify the moment the observer can act, how beliefs change and what a later cut must preserve. Keep supporting IDs and evidence out of the render prompt.
+
 Repeat for every significant beat. Tag setups, repeats, reveals, payoffs, ability prerequisites and environmental state. Maintain separate runtime map from scene-local time to full edit.
 
 ## D. Render manifest and approval
@@ -80,6 +90,8 @@ unit_id:
 source_step:
 next_step:
 revision:
+research_pack_revision:
+research_review_reference:
 purpose: pilot | variant | continuation | final
 model_route:
 preset_direction:
@@ -113,6 +125,7 @@ Never infer authorisation from the template. If a tool changes/denies action, re
 ## E. Review sheet (actual playback)
 
 - Source/clip version: ______ ; actual runtime/fps/frame count: ______.
+- Where applicable, did the actual cut preserve every condition, revelation, response and protected next event from the research pack? ______.
 - First pass at 1× muted: Who has initiative? Why? What is the reversal? Is the intended consequence clear?
 - Time-stamped distinct attacks: ______ ; landed hits: ______ ; blocks/parries/dodges: ______ ; changes of initiative: ______.
 - Idle seconds/longest lock: ______ ; repeated angles: ______ ; deliberate pauses: ______.

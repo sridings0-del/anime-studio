@@ -2,6 +2,10 @@
 
 # 04 — Continuity and quality control
 
+## Verify each decision against the story
+
+For a researched fight, take a copy of 07-Review.md from the [current research pack](../studio/Character-Research.md). Check each change in tactics against the acting fighter’s motive, condition, equipment, ability variant and personal knowledge at that instant. Mark the first frame a new cue could reach the responder. If an edit removes the discovery, repair the cue or revise the response. Track what the audience knows separately. Check the proposed exit against the next protected event or authorised departure.
+
 ## Maintain a scene state ledger
 
 For an explicit continuation, record the verified same-project source, timecode, cut version and orientation. Otherwise start from the supplied opening. Record the end state after every shot:

@@ -1,9 +1,9 @@
-> **All video work** starts with the [studio production framework](studio/README.md). Apply it to planning, generation, editing and review. Use the [direction workbook](studio/Action-Direction-Workbook.md) for shot-level decisions and the [research guide](studio/MAPPA-Action-Direction.pdf) for examples.
+# Studio instructions
 
-# AI agent entry point
+Read [the input contract](studio/Handoff.md) and [studio workflow](studio/README.md) for every production task. Start from an empty state and the preceding step’s current handoff or the user’s fresh brief. Map plain language yourself. Keep project, unit, revision and source step on every output.
 
-For any anime fight planning, prompting, generation, editing, or review task in this repository, start by reading [fight-production/AGENTS.md](fight-production/AGENTS.md) and the [studio production playbook](fight-production/README.md). Open the relevant project bible and latest director-approved checkpoint before changing anything. Use the templates and evidence log to plan and verify actual results.
+Use only explicit facts and authorised references in that handoff, plus the director’s current corrections. Verify identity, scope and revision. Do not load old checkpoints, examples, research case studies, other project folders, memory, price quotes, take settings or approvals to fill missing values. A change of project, unit or input revision replaces the working set. Ask only about unresolved decisions that affect the requested outcome. Label proposed choices and unknowns.
 
-The old REN/MARA fixed-left/fixed-right restriction was a historical generation-control workaround. For new fight direction use the controlled 180-degree line of action, show intentional side changes, and preserve world-space continuity. Never overwrite approved footage or blindly inherit project-specific constraints. Quote and obtain approval for each new paid generation; do not bypass moderation or rights restrictions.
+Apply [pre-production](studio/Pre-Production.md) before paid work. When the current input calls for fight direction, also read [the action instructions](fight-production/AGENTS.md). Skip irrelevant modules. Preserve approved material. Return the scoped [decision record](studio/Decision-Record.md) to the named next step. Keep project-specific results in the matching project only.
 
-Keep shared video direction in `studio/`, combat guidance in `fight-production/` and specific story/asset rules in the individual project folders. Only record tested results as proven.
+A prior approval cannot authorise a new expense or release. Quote and obtain explicit approval for new paid work. Respect rights, platform safeguards and separate publication authority.

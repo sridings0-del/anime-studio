@@ -8,7 +8,13 @@
 
 Run [character and canon research](Character-Research.md) as soon as the pair is selected. Locate both characters in time and establish what the audience knows. Confirm their motives, behaviour, current capabilities, limits and the cause of the confrontation. State where an imagined encounter departs from the source. If the director requests research alone, return the pack and stop.
 
-Pass the scoped input and seven companion files to pre-production. Start with the board brief, then read the story, both cards, matchup options and review sheet. Consult the evidence for disputed facts. Verify any supplied pack against the exact selection, unit and revision. Return unresolved story conflicts for research before relying on them. Other videos skip this stage.
+Pass the scoped input and seven companion files to the fight director for combat review. Start with the board brief, then read the story, both cards, matchup options and review sheet. Consult the evidence for disputed facts. Verify any supplied pack against the exact selection, unit and revision. Return unresolved story conflicts for research before relying on them. Other videos skip this stage.
+
+## Before storyboarding any fight
+
+Complete the [Combat Design Review](Combat-Design-Review.md) on a timed written proposal. Assess action density, signature techniques, combat intelligence, power escalation, environmental consequences and character potential. Record evidence, a decision and a concrete next test for each. A research pass alone ends at combat review.
+
+Use [combat.py](combat.py) to create the review and verify the exact passing storyboard input. Carry forward only the current project’s evidence. Recheck at timed boards and after edits. Return a failure for revision and hold any unresolved evidence. Skip this stage for non-fights.
 
 ## Before spending credits
 
@@ -20,7 +26,7 @@ Report the first failure, evidence, smallest correction and unresolved questions
 
 1. **Define the change.** For researched fights, carry the character brief and protected story events into every pass. Record audience, format, duration, creative intent, constraints and the closing image. What should the viewer feel, know or want next? Allocate effort to the hardest moment.
 2. **Write and design.** Break the story into decisions and consequences. Set cast, props, wardrobe, world rules, lighting, colour, location views and sound motifs. Separate established facts, proposed staging and open questions.
-3. **Time the storyboard.** Give shots IDs, local timing, entry and exit poses, attention targets, camera paths, a reason to cut and provisional sound cues. Test the rhythm with rough panels before expensive work.
+3. **Time the storyboard.** For fights, first verify the reviewed design and then compare the timed action with its six findings. Give shots IDs, local timing, entry and exit poses, attention targets, camera paths, a reason to cut and provisional sound cues. Test the rhythm with rough panels before expensive work.
 4. **Check layout.** Stage the hardest beat from a neutral view. Trace eyelines, sightlines, scale, direction, occlusion and fixed landmarks. Compare dramatic angles by what they reveal. Use simple 3D blocking when depth or camera travel is difficult.
 5. **Direct performance.** Set key poses, expression, weight, anticipation, spacing, resistance and recovery. Give dialogue room for listening and reactions. Establish normal behaviour before showing an exception. For powers specify trigger, scope, visual and sonic signature, limits, unaffected reference and expiry.
 6. **Test and produce.** Turn the agreed plan into observable shot instructions. Match verified references and the incoming state. Pilot the riskiest passage when useful. Vary one decision per comparison. Check current costs and obtain authorisation before spending. Preserve approved versions.
@@ -29,6 +35,7 @@ Report the first failure, evidence, smallest correction and unresolved questions
 
 ## Copy into each production
 
+- Fight design version, reviewed storyboard input, six findings and observed changes where applicable
 - Research pack revision, actor knowledge and reveal boundaries where applicable
 - Brief, viewer belief before and after, final image
 - Approved source version and inherited state

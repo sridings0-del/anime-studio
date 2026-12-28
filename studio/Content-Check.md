@@ -11,6 +11,10 @@ python3 studio/canon.py build selection.json study.json pack
 python3 studio/canon.py check selection.json study.json pack
 ```
 
+## Combat design
+
+For fights, [combat.py](combat.py) automatically screens the current selection, study and completed combat review after structural checks. Group fights use the researched group input and the review. Include separate plan or group card files with `--text`. Record any exceptions against the screened input identity. Content exceptions never satisfy creative decisions. See [Combat Design Review](Combat-Design-Review.md).
+
 ## Boards, production, post and other videos
 
 After checking the handoff structure, use the command below with this step’s actual file names. Give the agent the ordinary brief and let it prepare the files. Include all newly authored material, including shot lists, dialogue, prompts, edit notes, sound cues, descriptions and subtitles as available. Repeat on corrections and on the unpacked delivery. Pass each extra file with its own `--text`. Use just the handoff when it contains all current text.

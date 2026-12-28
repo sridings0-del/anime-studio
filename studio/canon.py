@@ -73,7 +73,7 @@ def positive(value, low=1):
     return type(value) is int and low <= value <= MAX_INTEGER
 
 
-def intake(raw):
+def intake(raw, *, ensemble=False):
     """Accept the existing studio-input/v1 shape, including abbreviated handoffs."""
     base = read(HERE / "Handoff.json")
     require(isinstance(raw, dict) and raw.get("schema") == base["schema"], "Use studio-input/v1")
@@ -89,9 +89,15 @@ def intake(raw):
             require(all(filled(v) for v in value), f"Expected text items in {field}")
     for field in (*IDENTITY, "next_step", "intent"):
         require(filled(brief[field]), f"Supply {field}")
-    require(brief["source_step"] != "character-research", "Use the selection brief, not an exported pack")
-    require(len(brief["subjects"]) == 2 and len({s.strip().casefold() for s in brief["subjects"]}) == 2,
-            "Supply two distinct subject labels in A, B order")
+    count = len(brief["subjects"])
+    if ensemble:
+        require(brief["source_step"] == "ensemble-research" and count >= 3,
+                "Supply a researched group handoff for three or more fighters")
+    else:
+        require(brief["source_step"] not in ("character-research", "combat-design-review"),
+                "Use the selection brief, not an exported pack")
+        require(count == 2, "Supply two subject labels in A, B order")
+    require(len({s.strip().casefold() for s in brief["subjects"]}) == count, "Use distinct fighters")
     fmt = brief["format"]
     fps, aspect = fmt["fps"], fmt["aspect"]
     require(fps is None or (type(fps) in (float, int) and math.isfinite(fps) and fps > 0), "Invalid fps")
@@ -106,7 +112,8 @@ def intake(raw):
         details(row, "reference")
         require(row["project_id"] == brief["project_id"], "Foreign project reference")
         require(row["id"] not in refs and not row["id"].startswith("canon-")
-                and not row["role"].startswith("canon-"), "Duplicate or inherited research reference")
+                and not row["role"].startswith("canon-") and row["role"] != "combat-design-pass",
+                "Duplicate or inherited research or combat reference")
         refs[row["id"]] = row["role"]
     state = brief["continuity"]
     require(all(isinstance(x, str) for x in state.values())
@@ -266,7 +273,7 @@ def compile_pack(raw, study):
     pages = {}
     title = " / ".join(brief[k] for k in IDENTITY[:3])
     signature = fingerprint(study)
-    header = (f"{title}  \n{brief['source_step']} → character research → pre-production → {brief['next_step']}  \n"
+    header = (f"{title}  \n{brief['source_step']} → character research → Combat Design Review → pre-production → {brief['next_step']}  \n"
               f"Study {signature[:16]} · {story['mode']} · {story['continuity']}  \n"
               f"A · {fighters['A']['name']} / B · {fighters['B']['name']}")
     route = " · ".join(f"[{f[3:-3].replace('-', ' ')}]({f})" for f in FILES)
@@ -320,7 +327,7 @@ def compile_pack(raw, study):
 
     direction = study["direction"]
     board = ["**Planning only.** These are proposals within the source boundaries. "
-             "Check them against the story card and both performance cards. Do not infer a winner.",
+             "Complete the Combat Design Review before storyboarding. Do not infer a winner.",
              card(direction.items()), "## Protected continuity",
              card((k, story[k]) for k in ("after", "before", "audience_through", "departure", "preserve", "outcome_constraint"))]
     for side, fighter in fighters_ordered(fighters):
@@ -403,6 +410,12 @@ def fighters_ordered(fighters):
     return [(s, fighters[s]) for s in SIDES]
 
 
+def check_pack(folder, pages):
+    for filename, expected in pages.items():
+        require((folder / filename).read_bytes() == expected.encode("utf-8"),
+                f"{filename} differs from the current study")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -444,9 +457,7 @@ def main():
     study = read(args.study)
     pages = compile_pack(raw, study)
     if args.command == "check":
-        for filename, expected in pages.items():
-            require((args.folder / filename).read_bytes() == expected.encode("utf-8"),
-                    f"{filename} differs from the current study")
+        check_pack(args.folder, pages)
     # All authored content in the eight generated outputs comes from these two inputs.
     with guard.screen(raw, study, args.text, args.review, read):
         if args.command == "build":
@@ -454,7 +465,7 @@ def main():
             for filename, value in pages.items():
                 (args.folder / filename).write_bytes(value.encode("utf-8"))
     print("Research pack prepared." if args.command == "build" else "Current brief, research and delivery files match.")
-    print("Source accuracy and creative continuity still require review.")
+    print("Verify the sources. Complete the Combat Design Review before storyboarding.")
 
 
 if __name__ == "__main__":

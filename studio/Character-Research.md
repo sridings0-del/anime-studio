@@ -1,6 +1,6 @@
 # Character and canon research
 
-[Studio workflow](README.md) · [Input rules](Handoff.md) · [Study template](Canon-Study.json) · [Compiler](canon.py) · [Pre-production](Pre-Production.md)
+[Studio workflow](README.md) · [Input rules](Handoff.md) · [Study template](Canon-Study.json) · [Compiler](canon.py) · [Combat Design Review](Combat-Design-Review.md) · [Pre-production](Pre-Production.md)
 
 **Run after matchup selection and before storyboards, choreography or shot prompts.** The story editor answers one question. Given these two people, at precisely these points in their lives, what would each one actually do when their goals collide?
 
@@ -12,7 +12,7 @@ Accept a short request in ordinary language. Extract the two identities, the wor
 
 Map the request to the current [studio input](Handoff.json). Keep the project, unit, revision, source step, intended next step and incoming continuity. Put the two distinct labels in `subjects` in A, B order. Use `story` and `constraints` for the supplied time, versions, premise and boundaries. The agent prepares the files. The director need not write JSON.
 
-## What production receives
+## What the combat reviewer receives
 
 Open the director’s brief first. Keep all seven documents with the generated `Handoff.json`. File names below describe outputs in this project's private folder. No completed character file belongs in the shared workflow.
 
@@ -25,7 +25,7 @@ Open the director’s brief first. Keep all seven documents with the generated `
 | 05-Board-Brief.md | Storyboard lead, director | What is the dramatic question, essential image, turn, withheld information and exit test? |
 | 06-Evidence.md | Researcher, continuity reviewer | Where did each claim come from? What is uncertain, excluded or a later spoiler? |
 | 07-Review.md | Board, animation and picture reviewers | Can each important decision be defended, frame by frame, through the final cut? |
-| Handoff.json | Pre-production and offline rehearsal | Current brief, scoped references, usable limits, intent and guardrails in the existing studio format. |
+| Handoff.json | Combat design reviewer | Current brief, scoped references, usable limits, intent and guardrails in the existing studio format. |
 
 ## 1. Pin the story moment
 
@@ -120,17 +120,17 @@ Write the dramatic question, first choices, required image, reversal, what must 
 
 **At the picture and sound reviews**, repeat the same checks on what was actually made. A cut can remove an essential clue. A line, effect, title or music cue can reveal something too early. Check the last frame against the next protected story event. Record the first discrepancy and return to the earliest step that can correct it.
 
-- **PASS for boards** when both windows, motives, permitted options, credible responses, protected reveals and exits are supported. Explain which parts remain invented. Pass only after inspecting evidence.
+- **PASS for combat review** when both windows, motives, permitted options, credible responses, protected reveals and exits are supported. Explain which parts remain invented. Pass only after inspecting evidence.
 - **HOLD** for missing material evidence or a consequential choice. Keep provisional work separate. State the gap and continue independent research.
 - **REWORK** for a contradiction. Correct the scope, finding, ability or proposed interaction, then recheck affected beats. A compiler success alone cannot prove a story fact.
 
-No research decision authorises generation, spending, picture lock or publication.
+Only the [Combat Design Review](Combat-Design-Review.md) can clear a fight for storyboarding. Supply an appropriate comparison for pacing within the current source policy. Label observation windows and counting methods. When only summaries exist, distinguish grouped attacks from individual strikes. No research decision authorises generation, spending, picture lock or publication.
 
 ## Files and automation
 
 [Canon-Study.json](Canon-Study.json) is a blank research structure. [canon.py](canon.py) prepares rows, checks the labelled evidence and writes the pack. It runs offline with Python 3.9+ and the standard library. A researcher or an agent with access to sources does the searching, reading, judgement and writing. With no Python runtime, follow the same seven sections manually, format the [handoff](Handoff.md) exactly and record that automatic checks were unavailable.
 
-Start from the current selection brief in `studio-input/v1`. In this route, `source_step` names the actual selection or writing step. The pre-production stage receives the compiled file and `next_step` names where its review should go. Keep all project data outside the shared repository unless the director explicitly requests otherwise. From the repository root, use paths to the current job only.
+Start from the current selection brief in `studio-input/v1`. In this route, `source_step` names the actual selection or writing step. Combat review receives the compiled file. Preserve `next_step` as the destination for the later pre-production decision. Keep all project data outside the shared repository unless the director explicitly requests otherwise. From the repository root, use paths to the current job only.
 
 ```sh
 python3 studio/canon.py new selection.json study.json
@@ -147,7 +147,7 @@ Both build and check run the [content screen](Content-Check.md) after structural
 - **Abilities.** Use one row per variant. Include evidence IDs even for exclusions. An unresolved entry may lack evidence. Record the reason for the classification. An unavailable move cannot be used as either side of an exchange.
 - **Matchups.** Link `attack` and `answer` to ability IDs, `attacker_motive` and `responder_motive` to each side’s own motive ID, `knowledge` to the responding fighter’s knowledge finding and `rule` to a world rule finding. Write the opportunity, cue, setup, consequence and viable alternative in full. In `knowledge_after`, track what changes for A, B and the audience separately. Direction fields describe proposed staging.
 - **Issues.** Add objects with `question`, `decision` and `instruction`. Use `hold` for blockers. Use `omit` only when the entire uncertain detail can stay out. Keep omission instructions free of future spoilers. Resolve material unknowns in the selection brief with a revised input when necessary.
-- **Delivery.** The build requires a fresh folder. The checker compares all eight outputs with the current inputs. Supply the pack together. The player reads `Handoff.json` and never automatically follows file references. The production agent reads the Markdown. Keep citations, private findings and excluded variants out of render prompts. Never use study files as model reference images.
+- **Delivery.** The build requires a fresh folder. The checker compares all eight outputs with the current inputs. Supply the pack together. Supply the reviewed `Storyboard-Input.json` to the player after combat review. It never opens file references automatically. The production agent reads the Markdown. Keep citations, private findings and excluded variants out of render prompts. Never use study files as model reference images.
 - **Revisions.** If the brief, evidence, era, costume, winner or interpretation changes, increment the revision, initialise a fresh study, verify any explicitly resupplied observations and rebuild into a new folder. Preserve locked picture separately. Never merge a pack into a different project or use a previous study as the selection brief.
 
 Test with `python3 -B -m unittest discover -s studio -p 'test_canon.py'`. The fixtures are synthetic and never used as production inputs.

@@ -32,6 +32,21 @@ Copy the blank section into the project. Keep a version per review. Link to actu
 |---|---|---|---|---|---|
 | | | | | | |
 
+### Combat Design Review for every fight
+
+Record the [design review](Combat-Design-Review.md) version, input revision, research decision, verified board handoff, reviewer and comparison basis. Keep the proposal separate from observed results. Repeat this table for timed boards, revised cuts and picture or sound decisions. Skip it for non-fights.
+
+| Criterion | Planned evidence / beat | Actual shot, frame or gap | PASS / REWORK / HOLD | Smallest repair and retest |
+|---|---|---|---|---|
+| Action density | Window, time to first threat, attacks, strikes, hits, guards, special uses | | | |
+| Signature techniques | Each fighter’s signature, setup and effect | | | |
+| Combat intelligence | What each noticed and changed | | | |
+| Power escalation | Pressure, increased commitment, price | | | |
+| Environmental consequences | Changed space and next decision | | | |
+| Character potential | Each credible limit and reason for restraint | | | |
+
+All six findings must pass before boards. A missing, stale or failed review blocks a quote. Confirm what remains protected, who owns the earliest repair and which adjacent beats need another check. A pass never grants spending authority.
+
 ### Character continuity for researched fights
 
 Attach the completed copy of 07-Review.md from the [research pack](Character-Research.md). Record the study revision, story mode, both cutoffs, audience boundary, protected next event and any explicit departure. Keep citations in the working notes.

@@ -14,6 +14,8 @@ Use only for action specified by the [current handoff](Handoff.md). Select the r
 >
 > Write the exchange from a fixed, neutral viewpoint. For each beat identify the active threat, the opponent’s answer, what physically changes and what opportunity that creates. Include where weight is borne, the weapon hand, the contact or miss, the response in the other body, the effect on the environment and the transition into the next movement. Compare two solutions to the hardest reversal.
 >
+> Before turning the physical plan into shots, complete the [Combat Design Review](Combat-Design-Review.md) on the current research. Release the plan only when every criterion passes. Recheck the six findings against the timed result.
+>
 > Map fixed landmarks, light direction, entrances, travel, shadows and the camera side. Plan the decisive shot around what must be visible. Show the ordinary rule before the exception. If an ability affects one object or person, identify a simultaneous unaffected reference.
 >
 > Return a short numbered shot list with local timing, the reason for each cut, the camera’s starting position and path, the visible evidence, the intended sound and the end state. Mark any side change. Give me one shot I can remove without losing the story and explain why, or explain why each remaining shot is essential.

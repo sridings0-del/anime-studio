@@ -2,7 +2,7 @@
 
 [Studio](README.md) · [Copy the decision record](Decision-Record.md) · [Rehearsal player](Rehearsal.html) · [Research and sources](Research-Notes.md) · [Fight playbook](../fight-production/README.md)
 
-**House process • v2.1 • 27 December 2026.** Apply before any paid draft, test clip, variant, generated reference or final. The director can change the scope. Keep planning and rehearsal free of generation credits. Use plain drawings, existing authorised material, a local edit or simple digital models. Make a decision about the next expense only after the rehearsal. Never treat a filled form as permission to spend.
+**House process • v2.2 • 28 December 2026.** Apply before any paid draft, test clip, variant, generated reference or final. The director can change the scope. Keep planning and rehearsal free of generation credits. Use plain drawings, existing authorised material, a local edit or simple digital models. Make a decision about the next expense only after the rehearsal. Never treat a filled form as permission to spend.
 
 For a new fight, deliver a playable silent rehearsal of the whole story in rough panels, a continuous view of each difficult exchange, the proposed cut, the failed alternative most worth seeing, and a short evidence record. For a complex moving shot add an overhead plan and moving layout. For a simple revision preserve earlier work and replay the altered beat with both neighbours. For dialogue substitute listener reactions, eye traces and the spoken rhythm for combat mechanics. For an isolated insert, one timed panel and its joins can be enough.
 
@@ -13,6 +13,8 @@ After structural validation, run the [content screen](Content-Check.md) on intak
 Use [Handoff.md](Handoff.md) to validate the current brief. Create a clean record for the named project, unit and revision. Include only the supplied references. Every omission stays unknown or outside scope. Reuse the procedure across videos and keep all specific creative decisions local.
 
 For a two-person fight, first verify the [character and canon research](Character-Research.md) pack. If the input is only a selection, run that stage first. Read the director’s brief, shared story, both performance cards, matchup tests and review form. Use the evidence file to resolve questions. Confirm the declared branch, independent cutoffs, available variants, personal knowledge, protected reveals and exit. An invented meeting stays labelled as such.
+
+**Before boards for any fight**, verify the passing [Combat Design Review](Combat-Design-Review.md) and its storyboard input. Review a timed written plan before drawing panels. Return missing evidence as HOLD and a failed criterion as REWORK. An existing board can be examined for repairs while held. Do not commission new shots, recommend a quote or spend against an unverified design.
 
 Select only applicable passes. For performance or dialogue, trace intention, gaze, breath, response and cut timing. For demonstrations, follow the object, the operation and visible change. For transitions or montage, test the visual link and rhythm. For action, add the full mechanical review. For effects, use the rules supplied here. A quiet shot needs no opponent, weapons, reversal, ability, combat pacing or score.
 
@@ -115,6 +117,7 @@ For every material risk identify a reviewer, test, expected observation, actual 
 
 | First symptom | Return to | Recheck downstream |
 |---|---|---|
+| Any combat criterion fails in the cut | Combat design | Earliest changed choice, both responses, consequence and new timing |
 | A skill, costume or belief belongs to a later point | Character research | Both windows, affected actions, reveals and exit |
 | The cut gives a fighter knowledge they never gained | Boards or edit | Restore the perceptible cue before the answer and recheck sound |
 | No reason to choose the winning tactic | Writing | Prior clue, rival’s best response, final meaning |
@@ -126,6 +129,8 @@ For every material risk identify a reviewer, test, expected observation, actual 
 | Proof works, model may drop it | Pilot design | Minimal continuous segment with a verifiable outcome |
 
 **Package for the director.** Provide versioned brief, map, reference list, rules, timed boards, neutral and edit replays, A/B evidence, viewer notes, exceptions, residual risk and a recommendation. If new material contradicts an earlier check, reopen the affected decision and its dependencies. Keep prior approvals intact. Store unpublished tests privately unless the director asks to share them.
+
+**Fight review.** Compare each of the six findings with the timed panels, then with the actual picture and sound. Recount attempts, contacts, special uses and setup time on the same window. Verify the current review with `combat.py check` and `--verify` before confirming the player’s combat check. It checks the reference and asks for confirmation. It cannot open the evidence itself. Reconfirm after panel, timing or session changes.
 
 **Story review for researched fights.** Return the completed continuity review with the decision record. Compare the timed cut with the story window, including the final frame and any cues added in sound. An unsupported decisive action is REWORK. Missing decisive evidence is HOLD. Neither can advance to a paid pilot. Recheck on actual footage and again after final edits.
 

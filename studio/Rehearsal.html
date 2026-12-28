@@ -37,6 +37,11 @@ body.blind #intake,body.blind #review, body.blind header,body.blind h1,body.blin
 <div id="rows"></div><p id="problems" class="fine"></p></section>
 <section class="box" id="record"><h2>Director’s review</h2><p>Use observed evidence. Write N/A with a reason for checks outside scope. Changing timings or pictures returns the recommendation to HOLD.</p>
 <div class="answers" id="answers"></div>
+<div id="combat" hidden>
+<h3>Combat Design Review</h3>
+<p>Check the reviewed storyboard input against the current research and design. Recheck action density, signature techniques, combat intelligence, power escalation, environmental consequences and character potential against the timed boards.</p>
+<label><input type="checkbox" id="combatChecked" autocomplete="off"> I verified the current pass and recorded evidence for all six tests on this version.</label>
+</div>
 <div class="rule"><label>Recommendation <select id="status"><option>HOLD</option><option>REWORK</option><option>REUSE / EDIT</option><option>READY TO QUOTE</option></select></label>
 <p id="check" role="status"></p><div class="row"><button id="save">Save session</button><button class="go" id="out">Export review JSON</button><button id="notes">Export notes</button></div>
 <p class="fine">Sessions include resized images. Review files include the supplied brief, timings and notes only. Keep exports with the current project. No export grants payment, publication or picture approval.</p></div></section></div></main>
@@ -101,7 +106,18 @@ function checkRows(rows,h,session=false){
 }
 const identity=h=>Object.fromEntries(idkeys.map(k=>[k,h[k]])),name=h=>idkeys.map(k=>h[k]).join(' / '),total=()=>panels.reduce((t,p)=>t+p.frames,0);
 function stop(){serial++;playing=false;el('play').textContent='Play'}
+function fight(h){
+ return ['character-research','ensemble-research','combat-design-review'].includes(h.source_step) ||
+   h.scope.some(s=>/\b(fights?|combat|duel)\b/i.test(s)) ||
+   h.references.some(r=>r.role.startsWith('canon-')||r.role==='combat-design-pass')
+}
+function hasCombatPass(h){
+ const refs=h.references.filter(r=>r.role==='combat-design-pass');
+ return h.source_step==='combat-design-review'&&refs.length===1&&refs[0].revision===h.revision&&
+   /^combat-pass-[a-f0-9]{64}$/.test(refs[0].id)
+}
 function clear(){
+ el('combat').hidden=true;el('combatChecked').checked=false;
  stop();epoch++;loading=false;dirty=false;active=null;panels=[];current=0;review=cleanNotes();
  document.body.classList.remove('blind');el('return').hidden=true;el('work').hidden=true;
  el('scope').textContent='No active handoff';el('brief').value=JSON.stringify(blank,null,2);el('pasteBox').open=true;
@@ -132,7 +148,7 @@ async function loadInput(read,session=false){
    rows=[];for(let p of raw.panels){let pic=await restoreImage(p.pic),wide=await restoreImage(p.wide);if(ticket!==epoch)return;rows.push({...p,pic,wide})}
   }
   if(ticket!==epoch)return;
-  active=h;panels=rows;review=notes;el('scope').textContent=name(h);el('notice').textContent='';el('pasteBox').open=false;el('brief').value=JSON.stringify(h,null,2);
+  active=h;el('combat').hidden=!fight(h);el('combatChecked').disabled=!hasCombatPass(h);panels=rows;review=notes;el('scope').textContent=name(h);el('notice').textContent='';el('pasteBox').open=false;el('brief').value=JSON.stringify(h,null,2);
   el('work').hidden=false;el('format').textContent=h.source_step+' → Pre-production → '+h.next_step+'   ·   '+(h.format.aspect||'Aspect open')+'   ·   '+(h.format.fps||'Unknown')+' fps';
   el('briefView').textContent=[h.intent,h.story,...h.constraints,...h.unknowns.map(s=>'Open · '+s)].filter(Boolean).join('\n\n');
   for(let [k,a] of Object.entries(fields))a.value=review[k];
@@ -146,6 +162,10 @@ el('reset').onclick=()=>{if(confirmClear())clear()};
 el('adopt').onclick=()=>{let source=el('brief').value;loadInput(()=>source)};
 function gaps(){
  const a=[],u=active.continuity,f=active.format;
+ if(fight(active)){
+  if(!hasCombatPass(active))a.push('Combat Design Review required before boards. Load the verified storyboard input');
+  else if(!el('combatChecked').checked)a.push('recheck all six combat findings on the current panels')
+ }
  if(!filled(active.intent))a.push('intent open');if(!f.fps)a.push('frame rate unknown');if(!f.aspect)a.push('aspect unknown');
  if(u.mode==='unknown')a.push('continuity mode unknown');if(u.mode==='continuation'&&(!u.source_id||!filled(u.entry)))a.push('missing continuation evidence');
  if(!total()||panels.some(p=>!p.pic))a.push('edit panels missing');
@@ -158,6 +178,7 @@ function decision(){
  if(why.length&&d==='READY TO QUOTE'){el('status').value='HOLD';d='HOLD'}
  el('check').textContent=d+' · '+(why.length?why.join(' · '):'Confirm the evidence separately. No spend authorised.');return d
 }
+el('combatChecked').onchange=()=>{dirty=true;el('status').value='HOLD';decision()};
 el('status').onchange=()=>{dirty=true;decision()};
 function ranges(){let t=0;return panels.map(({id,label,frames})=>{let first=t;t+=frames;return {id,label,frames,first,last:t-1}})}
 function paint(){
@@ -170,7 +191,7 @@ function paint(){
  let z=Math.min(cv.width/im.width,cv.height/im.height);ctx.drawImage(im,(cv.width-im.width*z)/2,(cv.height-im.height*z)/2,im.width*z,im.height*z)
 }
 function seek(f){stop();current=Math.max(0,Math.min(total()-1,f));paint()}
-function change(){dirty=true;el('status').value='HOLD';el('info').textContent='Board changed. Recheck evidence before selecting a decision.';build()}
+function change(){dirty=true;el('combatChecked').checked=false;el('status').value='HOLD';el('info').textContent='Board changed. Recheck evidence before selecting a decision.';build()}
 async function fromFile(file){
  ensure(/^image\/(png|jpeg|webp)$/.test(file.type),'Use PNG, JPG or WebP images.');let u=URL.createObjectURL(file);try{return await picture(u)}finally{URL.revokeObjectURL(u)}
 }
@@ -216,10 +237,10 @@ el('clean').onclick=()=>blind(true);el('return').onclick=()=>blind(false);docume
 function file(name,data,type='application/json'){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([text(data)?data:JSON.stringify(data,null,2)],{type}));a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
 function prefix(){return name(active).replace(/[^a-z0-9_-]+/gi,'-').slice(0,120)}
 function session(){return {schema:'studio-session/v1',input:active,review,panels:panels.map(p=>({...p,pic:p.pic?p.pic.toDataURL('image/jpeg',.92):null,wide:p.wide?p.wide.toDataURL('image/jpeg',.92):null}))}}
-function result(){let decisionValue=decision();return {schema:'studio-review/v1',...identity(active),source_step:active.source_step,stage:'pre-production',next_step:active.next_step,input:active,timing:ranges().map((p,i)=>({...p,edit_attached:!!panels[i].pic,wide_attached:!!panels[i].wide})),total_frames:total(),review,decision:decisionValue,gaps:gaps(),spend_authorised:false,locked:false}}
+function result(){let decisionValue=decision();return {...(fight(active)?{combat_rechecked:hasCombatPass(active)&&el('combatChecked').checked}:{}),schema:'studio-review/v1',...identity(active),source_step:active.source_step,stage:'pre-production',next_step:active.next_step,input:active,timing:ranges().map((p,i)=>({...p,edit_attached:!!panels[i].pic,wide_attached:!!panels[i].wide})),total_frames:total(),review,decision:decisionValue,gaps:gaps(),spend_authorised:false,locked:false}}
 el('template').onclick=()=>file('Handoff.json',blank);
 el('save').onclick=()=>{if(active&&!loading){file(prefix()+'-session.json',session())}};
 el('out').onclick=()=>{if(active&&!loading)file(prefix()+'-review.json',result())};
-el('notes').onclick=()=>{if(!active||loading)return;let a=result();file(prefix()+'-review.md',['# '+name(active),active.source_step+' → Pre-production → '+active.next_step,a.decision+' · No spend authorised.',active.intent,'Open checks: '+a.gaps.join(', '),...a.timing.map(p=>p.id+' · F'+p.first+'–'+p.last+' · '+p.label),...Object.keys(labels).map(k=>'## '+labels[k]+'\n\n'+(review[k]||'Unknown'))].join('\n\n'),'text/markdown')};
+el('notes').onclick=()=>{if(!active||loading)return;let a=result();file(prefix()+'-review.md',['# '+name(active),active.source_step+' → Pre-production → '+active.next_step,a.decision+' · No spend authorised.',...(fight(active)?['Combat Design Review · '+(a.combat_rechecked?'rechecked':'unverified')]:[]),active.intent,'Open checks: '+a.gaps.join(', '),...a.timing.map(p=>p.id+' · F'+p.first+'–'+p.last+' · '+p.label),...Object.keys(labels).map(k=>'## '+labels[k]+'\n\n'+(review[k]||'Unknown'))].join('\n\n'),'text/markdown')};
 clear();window.addEventListener('pageshow',e=>{if(e.persisted)clear()});
 </script></html>

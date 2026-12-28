@@ -7,6 +7,7 @@ Begin with the output of the preceding step or a fresh brief. Use only the named
 | Task | Use |
 |---|---|
 | Prepare inputs | [Blank handoff](studio/Handoff.json) or the current brief in plain language |
+| Check each transfer | [Structural and content checks](studio/Content-Check.md) |
 | Research a selected pair | [Character and canon research](studio/Character-Research.md) · [Blank study](studio/Canon-Study.json) |
 | Plan and test | [Pre-production](studio/Pre-Production.md) and the [rehearsal player](studio/Rehearsal.html) |
 | Record findings | [Decision record](studio/Decision-Record.md) |

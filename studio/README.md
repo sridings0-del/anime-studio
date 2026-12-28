@@ -2,6 +2,8 @@
 
 **Start with the [handoff from the previous step](Handoff.md).** Use only this project, unit and revision. Map the current brief to the [blank input](Handoff.json) when useful. Clear prior state, flag gaps and select the relevant checks. On a revision, bring forward only the explicitly supplied material and check both joins.
 
+**Before each handoff**, verify structure and run the [carryover check](Content-Check.md) on current text. Hold unexplained matches and check the actual creative decisions against this brief. Report when comparison history is absent.
+
 ## Before planning a two-person fight
 
 Run [character and canon research](Character-Research.md) as soon as the pair is selected. Locate both characters in time and establish what the audience knows. Confirm their motives, behaviour, current capabilities, limits and the cause of the confrontation. State where an imagined encounter departs from the source. If the director requests research alone, return the pack and stop.

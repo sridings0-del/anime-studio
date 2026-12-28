@@ -1,5 +1,6 @@
 """Synthetic isolation tests for the research compiler. No project material."""
 import copy
+import os
 import json
 import subprocess
 import sys
@@ -149,7 +150,8 @@ class StudyTests(unittest.TestCase):
                 args = [sys.executable, "-B", str(canon.HERE/"canon.py"), cmd, str(source), str(study)]
                 if cmd != "new":
                     args.append(str(output))
-                p = subprocess.run(args, capture_output=True, text=True)
+                p = subprocess.run(args, capture_output=True, text=True,
+                                   env=dict(os.environ, ANIME_STUDIO_INDEX=str(folder/"test.sqlite3")))
                 self.assertEqual(p.returncode == 0, success, p.stderr)
                 if not success:
                     self.assertIn("HOLD", p.stderr)

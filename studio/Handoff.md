@@ -12,6 +12,7 @@ The previous step supplies one current brief. For a two-character fight, [charac
 4. Rebuild the working state on **every** input, including revisions. Replace lists in full. Omitted values mean unknown or absent. Never merge with the last conversation, folder, player session, saved review, provider settings, cached prompt, chosen take or approval. Mark each working fact as supplied, observed, proposed or unknown. Record corrections in a revised handoff.
 5. The research step may discover and inspect relevant public sources for the selected work under the current source policy. Record each observation in this project’s evidence file. For original projects and for downstream production, load only the listed, authorised sources needed for this step. An asset locator is not evidence of access, ownership or a match. Check content and version. Never infer project identity from a filename or use an external example as a reference asset.
 6. Return a conditional plan where possible. Missing plot, camera or timing details may be proposed visibly. A missing critical fact prevents a ready decision. Avoid inventing a rule, performance requirement, art style, outcome, duration, vendor, budget or permission.
+7. After structural validation, run the [content check](Content-Check.md) on the current handoff and authored files before accepting or passing them on. Recheck edits. Record baseline-only runs and reviewed exceptions explicitly. Never load an old project into the working set to run this check.
 
 ## Input contract
 

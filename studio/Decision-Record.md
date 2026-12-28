@@ -19,6 +19,8 @@ Copy the blank section into the project. Keep a version per review. Link to actu
 
 ### 1. Brief and evidence
 
+- Structural result, [content check](Content-Check.md) coverage, files screened, matches and reasons, manual review and retest result
+
 - Audience, aspect, crop, fps, runtime, destination, deadline, rights, priority image
 - Bible version, latest decision, verified incoming and outgoing clip/frame references
 - What must stay, what may change, open decisions, who resolves them

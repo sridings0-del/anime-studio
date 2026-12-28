@@ -8,6 +8,8 @@ For a new fight, deliver a playable silent rehearsal of the whole story in rough
 
 ## Receive the preceding step
 
+After structural validation, run the [content screen](Content-Check.md) on intake and again with the new shot list, dialogue and edit notes at delivery. Record any comparison gap and check visuals independently.
+
 Use [Handoff.md](Handoff.md) to validate the current brief. Create a clean record for the named project, unit and revision. Include only the supplied references. Every omission stays unknown or outside scope. Reuse the procedure across videos and keep all specific creative decisions local.
 
 For a two-person fight, first verify the [character and canon research](Character-Research.md) pack. If the input is only a selection, run that stage first. Read the director’s brief, shared story, both performance cards, matchup tests and review form. Use the evidence file to resolve questions. Confirm the declared branch, independent cutoffs, available variants, personal knowledge, protected reveals and exit. An invented meeting stays labelled as such.

@@ -5,10 +5,12 @@ tool checks scope, references and declared restrictions. It never browses or ren
 """
 import argparse
 import copy
+import csv
 import hashlib
 import json
 import math
 import re
+import sqlite3
 import sys
 from datetime import date
 from pathlib import Path
@@ -404,12 +406,17 @@ def fighters_ordered(fighters):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("new", "build", "check"):
+    for name in ("new", "build", "check", "scan"):
         cmd = commands.add_parser(name)
         cmd.add_argument("brief", type=Path)
-        cmd.add_argument("study", type=Path)
-        if name != "new":
+        if name != "scan":
+            cmd.add_argument("study", type=Path)
+        if name in ("check", "build"):
             cmd.add_argument("folder", type=Path)
+        if name != "new":
+            cmd.add_argument("--text", type=Path, action="append", default=[],
+                             help="Additional current JSON, CSV, Markdown or text file")
+            cmd.add_argument("--review", type=Path, help="Scoped, reasoned content exceptions")
     args = parser.parse_args()
     raw = read(args.brief)
     if args.command == "new":
@@ -418,21 +425,40 @@ def main():
             f.write(dump(study))
         print("Blank study created. Research and check the evidence before building.")
         return
-    pages = compile_pack(raw, read(args.study))
-    if args.command == "build":
-        args.folder.mkdir(mode=0o700)
-        for filename, value in pages.items():
-            (args.folder / filename).write_bytes(value.encode("utf-8"))
-        print("Prepared seven research documents and Handoff.json. Review the evidence before boarding.")
-    else:
+    # Isolated Python (-I) omits the script directory. Load only its sibling module.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("studio_carryover", HERE / "carryover.py")
+    guard = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(guard)
+    if args.command == "scan":
+        if not isinstance(raw, dict) or raw.get("schema") != "studio-input/v1":
+            raise ValueError("Supply the current studio input for content screening")
+        for key in (*IDENTITY, "next_step", "intent"):
+            require(filled(raw.get(key)), f"Supply {key}")
+        require(isinstance(raw.get("subjects", []), list) and
+                all(filled(v) for v in raw.get("subjects", [])), "Invalid subjects")
+        with guard.screen(raw, None, args.text, args.review, read):
+            pass
+        print("Text screened. Verify structure and visual continuity separately.")
+        return
+    study = read(args.study)
+    pages = compile_pack(raw, study)
+    if args.command == "check":
         for filename, expected in pages.items():
             require((args.folder / filename).read_bytes() == expected.encode("utf-8"),
                     f"{filename} differs from the current study")
-        print("Current brief, research and delivery files match. Source accuracy still requires review.")
+    # All authored content in the eight generated outputs comes from these two inputs.
+    with guard.screen(raw, study, args.text, args.review, read):
+        if args.command == "build":
+            args.folder.mkdir(mode=0o700)
+            for filename, value in pages.items():
+                (args.folder / filename).write_bytes(value.encode("utf-8"))
+    print("Research pack prepared." if args.command == "build" else "Current brief, research and delivery files match.")
+    print("Source accuracy and creative continuity still require review.")
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, OSError, TypeError, OverflowError) as error:
+    except (ValueError, OSError, TypeError, OverflowError, sqlite3.Error, csv.Error) as error:
         sys.exit(f"HOLD — {error}")

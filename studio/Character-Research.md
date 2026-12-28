@@ -139,6 +139,8 @@ python3 studio/canon.py build selection.json study.json pack
 python3 studio/canon.py check selection.json study.json pack
 ```
 
+Both build and check run the [content screen](Content-Check.md) after structural validation. A copied claim can retain valid labels. Resolve flagged text, report comparison coverage and check the meaning against current sources.
+
 - **Scope.** The new file binds the full input with a checksum, subject order and identifiers. Keep those values intact. Write the controlling work and edition in `story.continuity`. Set `mode`, both boundaries, viewer cutoff, departure or absence of one, protected state and ending constraint. Complete both fighter windows independently.
 - **Sources.** Copy rows as needed. Use a unique ID across all lists, made of letters, digits, underscores or hyphens. Use `primary`, `official`, `project` or `secondary` for authority. Reserve `project` for current authorised original material. Use `YYYY-MM-DD` for the date checked. Set each window to `in`, `later`, `other`, `unclear` or `unused`. In-window material can support an observation about the character. Knowledge still requires a separate check.
 - **Findings.** Complete all prepared topics. Add rows for additional claims. Set `who` to `A`, `B` or `world`. Use `fact`, `reading` or `proposal`. Each `evidence` list contains source IDs. Every active entry needs direct or authoritative in-window support. For a new meeting the trigger is a proposal. For a documented one it is a fact. Keep the timeline, baseline rule, history, physical state and design factual. A proposed modification must be separately identified.

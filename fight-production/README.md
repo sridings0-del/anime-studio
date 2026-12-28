@@ -25,14 +25,15 @@ The aim is not merely to make the screen move faster. The viewer must understand
 
 ## Workflow and gates
 
-1. **Selection and research.** Verify both versions at the requested moment. Hand the story card, two character cards, matchup tests, director’s brief, evidence, review sheet and scoped input to production. Use them to set the stakes, possible outcomes, repertoire and reveal order.
-2. **Visual pre-production:** lock original/authorised cast and location assets; map geography, weapon hands, silhouettes, lighting, damage and environmental states.
-3. **Choreography:** work backward from the decisive win, draft competing solutions, time the exchange on paper; identify setups, reversals and costs.
-4. **Blocking:** storyboard the hardest movement in a neutral view. Confirm side changes and match continuity; then design dramatic shots.
-5. **Pilot:** use the [pre-production decision](../studio/Pre-Production.md). If ready to quote, identify the smallest informative test and check current options. Get explicit approval for any credit spend. Evaluate what is actually visible at normal speed.
-6. **Production:** use the approved pilot as benchmark. Render one scene or tightly controlled segment at a time, compare takes, splice successful footage and lock. Each next segment starts where the locked preceding segment ended.
-7. **Post-production.** Repeat the knowledge, cost, reveal and exit checks against the actual edit and sound. Review the locked picture at normal speed. Spot and mix impacts and original or authorised music. Add world-specific graphics only if requested. Validate final runtime, continuity, export and rights.
-8. **Review:** show the director honest comparisons and a short list of decisions; document tests, changes, credit cost and locked outputs. Store the review only with this project and revision.
+1. **Selection and research.** Verify both versions at the requested moment. Hand the story card, two character cards, matchup tests, director’s brief, evidence, review sheet and scoped input to combat review. Use them to set the stakes, possible outcomes, repertoire and reveal order.
+2. **[Combat Design Review](../studio/Combat-Design-Review.md).** Write a timed proposal. Verify six supported passes before boarding. Check the same findings again against timed panels and actual footage.
+3. **Visual pre-production:** lock original/authorised cast and location assets; map geography, weapon hands, silhouettes, lighting, damage and environmental states.
+4. **Choreography:** work backward from the decisive win, draft competing solutions, time the exchange on paper; identify setups, reversals and costs.
+5. **Blocking:** storyboard the hardest movement in a neutral view. Confirm side changes and match continuity; then design dramatic shots.
+6. **Pilot:** use the [pre-production decision](../studio/Pre-Production.md). If ready to quote, identify the smallest informative test and check current options. Get explicit approval for any credit spend. Evaluate what is actually visible at normal speed.
+7. **Production:** use the approved pilot as benchmark. Render one scene or tightly controlled segment at a time, compare takes, splice successful footage and lock. Each next segment starts where the locked preceding segment ended.
+8. **Post-production.** Repeat the knowledge, cost, reveal and exit checks against the actual edit and sound. Review the locked picture at normal speed. Spot and mix impacts and original or authorised music. Add world-specific graphics only if requested. Validate final runtime, continuity, export and rights.
+9. **Review:** show the director honest comparisons and a short list of decisions; document tests, changes, credit cost and locked outputs. Store the review only with this project and revision.
 
 ## Project scope
 

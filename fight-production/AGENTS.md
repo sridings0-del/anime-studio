@@ -6,6 +6,10 @@ For a two-person fight, start with [character and canon research](../studio/Char
 
 Before planning a fight, read [README.md](README.md), [01-CHOREOGRAPHY.md](01-CHOREOGRAPHY.md), [02-CINEMATOGRAPHY.md](02-CINEMATOGRAPHY.md), [03-PROMPTING.md](03-PROMPTING.md) and only the matching sources supplied in the handoff. Complete [pre-production](../studio/Pre-Production.md) before considering a paid run.
 
+## Before drawing boards
+
+Complete the [Combat Design Review](../studio/Combat-Design-Review.md) on the physical proposal after current character research. Cover every fighter and all six findings. Verify the reviewed storyboard input. A missing pass, failed criterion or changed design holds boarding and paid work. Recheck actual timing, consequences and choices at boards and on the cut.
+
 ## Non-negotiable workflow
 
 - Act as an action director, not merely a prompt writer. First solve the physical story, then the camera, then the render prompt.

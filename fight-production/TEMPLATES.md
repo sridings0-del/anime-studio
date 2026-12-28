@@ -11,6 +11,13 @@ Act as my anime action director. Design the physical fight before choosing
 camera angles. Use only current inputs. Where supplied, preserve locked footage,
 existing injuries, power limits, planned reveals and exact final state. Plan only.
 
+First check the current character research. Complete the Combat Design Review
+on a timed proposal before choosing shots. For action density, signature
+techniques, combat intelligence, power escalation, environmental consequences
+and character potential, give the beat evidence, verdict and next test.
+Stop before boards if any finding is open or fails. Preserve the exact
+reviewed version and compare the cut against it.
+
 Current research pack and revision for a two-person encounter:
 Controlling version, story mode, exact A and B cutoffs:
 Personal knowledge, audience boundary and protected later events:

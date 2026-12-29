@@ -1,8 +1,8 @@
 """Check one credit ledger: quotes, approvals, spend, refunds and balances. No network or writes.
 
-Every paid run needs an approved quote before it starts. Spend can't exceed what was
-approved, refunds can't exceed what was spent, and each observed balance must match the
-entries since the previous one.
+Every paid run needs an approved quote before it starts. Net spend against an approval
+(spend less its refunds) can't exceed what was approved, refunds can't exceed what was
+spent, and each observed balance must match the entries since the previous one.
 """
 import argparse
 import csv
@@ -91,6 +91,8 @@ def check(path, expect=None, tracker=None):
                 fail({"approval": "approvals exceed the quote", "spend": "spend exceeds the approval",
                       "refund": "refunds exceed the spend"}[kind])
             used[row["ref"]] = total
+            if kind == "refund":  # a refunded job gives its credits back to the approval it spent
+                used[source["ref"]] -= credits
         elif row["ref"]:
             fail(f"{kind} entries take no ref")
         if kind == "quote":

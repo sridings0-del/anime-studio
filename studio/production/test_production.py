@@ -190,6 +190,13 @@ class LedgerTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.fails(rows, text)
 
+    def test_refunds_restore_approval_capacity(self):
+        rerun = entry("L8", "spend", "40", ref="L3", job_id="a5", by="Kiro", date="2026-12-26")
+        result = self.run_check(self.rows + [rerun])
+        self.assertEqual(result["units"], {"scene-1": Decimal(160)})
+        self.fails(self.rows + [dict(rerun, credits="40.01")], "spend exceeds the approval")
+        self.fails(self.rows[:5] + [dict(self.rows[4], entry_id="L8", credits="120.01")], "refunds exceed the spend")
+
     def test_spent_jobs_must_be_tracked(self):
         tracker = write(self.root / "Tracker.csv", check_tracker.FIELDS,
                         [task("scene-1", "", "generate", "review", job_id="a1;a2;a3")])

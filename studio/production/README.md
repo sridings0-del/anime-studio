@@ -69,8 +69,8 @@ Every selected shot passes four checks, in order. Stop at the first failure and 
 |---|---|---|
 | `quote` | The estimate for a unit's paid work | Give the unit and the basis in `notes`, for example takes × seconds × the provider's current rate |
 | `approval` | The director's approval of a quote | `ref` names the quote. Approvals can't exceed it. Name who approved and where (`by`, `evidence`). |
-| `spend` | A paid run | `ref` names the approval. List the job IDs. Spend can't exceed the approval. |
-| `refund` | Credits returned for a run | `ref` names the spend, with the reason. Refunds can't exceed the spend. |
+| `spend` | A paid run | `ref` names the approval. List the job IDs. Net spend (spend less its refunds) can't exceed the approval. |
+| `refund` | Credits returned for a run | `ref` names the spend, with the reason. Refunds can't exceed the spend, and they give their credits back to that spend's approval. |
 | `top-up` | Credits bought or granted | Name who added them and the evidence |
 | `balance` | A balance seen at the provider | The evidence is where it was seen. Each balance must match the previous one plus the entries since. |
 

@@ -1,6 +1,6 @@
 # WhatIfWeMadeItLab video production framework
 
-**Start with the [handoff from the previous step](Handoff.md).** [Roles and approvals](Roles-and-Approvals.md) say who prepares, checks and approves each stage. Use only this project, unit and revision. Map the current brief to the [blank input](Handoff.json) when useful. Clear prior state, flag gaps and select the relevant checks. On a revision, bring forward only the explicitly supplied material and check both joins.
+**Start with the [handoff from the previous step](Handoff.md).** [Roles and approvals](Roles-and-Approvals.md) say who prepares, checks and approves each stage. Each department gets its [briefing](Briefings.md). [AI and rights](AI-and-Rights.md) governs tool use and publication. Use only this project, unit and revision. Map the current brief to the [blank input](Handoff.json) when useful. Clear prior state, flag gaps and select the relevant checks. On a revision, bring forward only the explicitly supplied material and check both joins.
 
 **Before each handoff**, verify structure and run the [carryover check](Content-Check.md) on current text. Hold unexplained matches and check the actual creative decisions against this brief. Report when comparison history is absent.
 

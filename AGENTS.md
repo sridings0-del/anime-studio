@@ -22,4 +22,4 @@ Follow the [roles and approvals](studio/Roles-and-Approvals.md). Change another 
 
 Keep each project's [tracker and credit ledger](studio/production/README.md) current. Put every stage, check sign-off and retake in the tracker, and every quote, approval, spend, refund and observed balance in the ledger.
 
-A prior approval cannot authorise a new expense or release. Quote and obtain explicit approval for new paid work. Respect rights, platform safeguards and separate publication authority.
+A prior approval cannot authorise a new expense or release. Quote and obtain explicit approval for new paid work. Respect rights, platform safeguards and separate publication authority. Follow [AI and rights](studio/AI-and-Rights.md) for tool inputs, outputs, disclosure and the rights review before publishing.

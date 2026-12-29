@@ -16,7 +16,7 @@ One row per unit or shot and stage. Leave `shot_id` empty for a row about the wh
 | `research`, `combat-review` | Two-person fights only: [character research](../Character-Research.md) and [Combat Design Review](../Combat-Design-Review.md) |
 | `design` | [Design pack and colour design](../design/README.md) |
 | `boards`, `layout` | Timed storyboard and layout check, in [pre-production](../Pre-Production.md) |
-| `pilot`, `generate` | Paid runs. Give the job IDs, separated by semicolons, once they run. |
+| `pilot`, `generate` | Paid runs. Give the job IDs, separated by semicolons, once they run. Keep every job the row has used, oldest first, so each one still matches its ledger spend. |
 | `select` | Choose takes and ranges |
 | `check-direction`, `check-model`, `check-motion`, `check-technical` | The check chain, below |
 | `effects`, `edit`, `sound`, `colour` | Effects and compositing, the cut, sound and the [colour check](../design/README.md#colour-check) |

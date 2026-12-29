@@ -33,6 +33,8 @@ Use a continuous neutral view before cutting it into angles. Test an untextured 
 4. **Carry one clock through every angle.** A brief impulse has one rise, crest and decay. Dissipate by breaking broad sheets into smaller drops, or a dense puff into drifting wisps. A newly exposed flow may continue until its supply changes. A fresh burst needs a fresh cause. Overlapping waves, gusts or oscillations need their own trajectories. Never restart them merely because the camera cuts.
 5. **Integrate the image.** Hold the correct foreground mattes over debris, match texture, depth, shadows, reflections and exposure to the plate, then restore local rain or haze. Test for an old fragment, a duplicate tip or a frozen edge behind a moving object. Keep any light tied to its emitter.
 
+If a piece can hit, screen or redirect a performer, follow the [material and debris pass](Debris.md). Track the piece independently of the surface that released it. Check the new exclusion zone as well as the original damage.
+
 ## Hand off the exact state
 
 Record the last visible frame, first returning frame and first frame that proves the consequence. For an uninterrupted cut inspect both sides and a few frames either way. For elapsed time, occlusion or a skipped view, advance the motion over the gap and check the first reappearance. Use the world map to reproject the same damage, including its negative space. A reverse angle can swap screen sides.

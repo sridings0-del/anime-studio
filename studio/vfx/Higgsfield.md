@@ -38,6 +38,16 @@ Prepare the [support map and response timing](Continuity.md) before writing. Use
 
 If the generator repeatedly changes geometry, stage a clearer continuous view or use the same selected performance with a tracked local repair. Verify the first and last frames around the cut, the return after any occlusion and the next loaded step. Keep identifiers, numeric tests and review notes outside the generation prompt.
 
+## When debris changes the move
+
+Use the [material guide](Debris.md) to select one consequence per beat. State the construction, visible force, distinct failure shape, path relative to the performer, contact or clearance and resting landmark. Put a fighter’s visible cue before the dodge. For a block describe both the change of direction and the give in the guard. Keep small secondary grit and grading adjustable in finishing where possible.
+
+**First view** — [Cause] reaches [specific construction]. [Named piece] separates from [edge] and crosses [depth plane]. [Fighter] sees [cue], then [contacts or clears it]. [Piece] lands by [landmark], closing [option].
+
+**Return** — Start on [surviving shape and support]. [Piece] is already at [verified location and orientation]. [Performer] changes [step, sightline or reach] and uses [available path]. [Transient effect] is at [current phase].
+
+For a mid-flight cut, replace the resting position with the measured trajectory and rotation at the join. Use an approved damaged reference when the selected route accepts one. Check the resulting take before assigning observed frames. Keep solver numbers and private ledgers outside the prompt.
+
 ## When a comparison is useful
 
 Test the least expensive unresolved question first. Compare two boards or two finishes of one existing take. For a new generation compare only one planned variable at a time, recognising that generated takes may also vary. Record what actually differed. Check the live quote and obtain explicit authorisation before any spending. A request for a plan or test design stops at the plan.

@@ -13,6 +13,8 @@ Use the current [decision record](../Decision-Record.md). Log project, unit, rev
 
 For material changes, compare the [support map and response phases](Continuity.md) against the selected picture and the encoded output. A cut can be perfectly timed while the opening moves or the water rises again. Mark the last intact frame, first failure, subsequent contact, both sides of the join and first use of the altered space. Carry damage to the last return.
 
+For consequential [debris](Debris.md), compare the last gap, meeting or clear pass, first response, landing, settle and first return. Check the next foot plant against newly occupied ground. Use the optional [fragment check](Debris-Record.md) on the named pieces. A miss can remove a route without landing a body hit.
+
 ## Diagnose the first failure
 
 | Symptom | Earliest repair | What to preserve |

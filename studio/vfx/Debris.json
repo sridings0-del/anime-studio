@@ -1,0 +1,51 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "pieces": [
+    {
+      "piece_id": "",
+      "event_id": "",
+      "material": "",
+      "construction": "",
+      "release": null,
+      "drive": "",
+      "encounters": [
+        {
+          "frame": null,
+          "kind": "guard",
+          "target": "",
+          "outcome": "",
+          "evidence": "",
+          "actor": "",
+          "read_frame": null,
+          "response_frame": null,
+          "response": ""
+        },
+        {
+          "frame": null,
+          "kind": "ground",
+          "target": "",
+          "outcome": "",
+          "evidence": ""
+        }
+      ],
+      "rest": null,
+      "zone": "",
+      "excludes": [],
+      "next_move": "",
+      "returns": [
+        {
+          "cue_id": "",
+          "zone": "",
+          "excludes": [],
+          "evidence": ""
+        }
+      ]
+    }
+  ]
+}

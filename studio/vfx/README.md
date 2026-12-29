@@ -24,6 +24,8 @@ For a fight, keep the six existing criteria and verification sequence. A changed
 
 Use [destruction physics and environmental continuity](Continuity.md) at layout and again on the selected edit. Fix the material, supports and available routes on a map. Show the first failure and the next collision. Carry the same damage and response into each returning angle. Check the next loaded foot or hand against what is still supported. The optional [state check](check_continuity.py) reads the current cues and [continuity record](Continuity.json).
 
+For a moving fragment or altered route, use [debris and material response](Debris.md). Choose the construction before designing the break. Follow the important piece through contact or clearance to its final position. Give the next layout both the lost support and any new obstruction. The optional [fragment record](Debris-Record.md) checks these against the current cues.
+
 ## Choose where to make the effect
 
 1. If removing it changes support, motion, reach, collision, a character’s knowledge or the next shot, include that behaviour in the boards and generated action.

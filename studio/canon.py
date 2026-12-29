@@ -12,6 +12,7 @@ import math
 import re
 import sqlite3
 import sys
+import urllib.parse
 from datetime import date
 from pathlib import Path
 
@@ -25,6 +26,19 @@ USABLE = {"available", "conditional"}
 FILES = ("01-Story.md", "02-Fighter-A.md", "03-Fighter-B.md", "04-Matchup.md",
          "05-Board-Brief.md", "06-Evidence.md", "07-Review.md")
 MAX_INTEGER = 2**53 - 1
+# A director may put this exact line in a selection brief's constraints. It applies to that brief only.
+WAIVER = ("Director waiver: two agreeing secondary sources from different sites may stand in "
+          "for an official or primary source in this project.")
+
+
+def site(locator):
+    """The host a source comes from, used to tell independent sites apart."""
+    host = urllib.parse.urlparse(locator.strip()).hostname or ""
+    return host[4:] if host.startswith("www.") else host
+
+
+def waived(brief):
+    return WAIVER in brief["constraints"]
 
 
 def require(ok, message):
@@ -205,8 +219,14 @@ def verify(raw, study):
         if active:
             require(ids and all(sources[v]["window"][who] == "in" for v in ids),
                     f"{uid} needs evidence inside {who}'s story window")
-            require(any(sources[v]["authority"] != "secondary" for v in ids),
-                    f"{uid} relies on secondary evidence alone")
+            if waived(brief):
+                hosts = {site(sources[v]["locator"]) for v in ids} - {""}
+                require(any(sources[v]["authority"] != "secondary" for v in ids) or len(hosts) >= 2,
+                        f"{uid} needs an official or primary source, or under the director's waiver "
+                        "two agreeing secondary sources from different sites")
+            else:
+                require(any(sources[v]["authority"] != "secondary" for v in ids),
+                        f"{uid} relies on secondary evidence alone")
 
     findings = index("findings")
     coverage = set()
@@ -276,6 +296,12 @@ def compile_pack(raw, study):
     header = (f"{title}  \n{brief['source_step']} → character research → Combat Design Review → pre-production → {brief['next_step']}  \n"
               f"Study {signature[:16]} · {story['mode']} · {story['continuity']}  \n"
               f"A · {fighters['A']['name']} / B · {fighters['B']['name']}")
+    authority = {s["id"]: s["authority"] for s in study["sources"]}
+    resting = [r["id"] for r in [*claims.values(), *moves.values()]
+               if r["evidence"] and all(authority[v] == "secondary" for v in r["evidence"])]
+    if waived(brief):
+        header += ("  \n**Evidence waiver.** The director accepted agreeing secondary sources from different "
+                   f"sites in place of official or primary ones. {len(resting)} entries rest on it, listed in 06-Evidence.md.")
     route = " · ".join(f"[{f[3:-3].replace('-', ' ')}]({f})" for f in FILES)
 
     def page(i, heading, lines):
@@ -352,6 +378,10 @@ def compile_pack(raw, study):
         log += [f"## {s['id']} · {s['authority']} · {s['work_edition']}",
                 f"{s['locator']}  \nChecked {s['checked']} · {window}  \nSupports {used or 'context only'}",
                 s["observation"]]
+    if waived(brief):
+        log += ["## Resting on the waiver",
+                "These entries have no official or primary source. Confirm them against the work when it can be viewed.",
+                ", ".join(resting) or "None."]
     log += ["## Excluded and unresolved abilities"]
     log.extend(f"- {chip(m)} ({m['state']}) — {m['reason']} ({', '.join(m['evidence']) or 'unverified'})"
                for m in moves.values() if m["state"] not in USABLE)

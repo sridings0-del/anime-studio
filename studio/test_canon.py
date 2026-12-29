@@ -91,6 +91,38 @@ class StudyTests(unittest.TestCase):
         self.data["sources"][0]["authority"] = "secondary"
         self.rejects()
 
+    def test_director_waiver_for_secondary_sources(self):
+        second = copy.deepcopy(self.data["sources"][0])
+        for row, sid, url in ((self.data["sources"][0], "S1", "https://wiki-one.example/a"),
+                              (second, "S2", "https://www.wiki-two.example/b")):
+            row.update(id=sid, authority="secondary", locator=url)
+        self.data["sources"].append(second)
+        for r in [*self.data["findings"], *self.data["abilities"]]:
+            r["evidence"] = ["S1", "S2"]
+        self.rejects()
+
+        def under(constraints, data):
+            brief = {**self.brief, "constraints": constraints}
+            data = copy.deepcopy(data)
+            data["brief_sha256"] = canon.fingerprint(brief)
+            return brief, data
+        brief, data = under([canon.WAIVER], self.data)
+        pages = canon.compile_pack(brief, data)
+        self.assertTrue(all("Evidence waiver" in pages[f] for f in canon.FILES))
+        self.assertIn("## Resting on the waiver", pages["06-Evidence.md"])
+        self.assertIn(canon.WAIVER, json.loads(pages["Handoff.json"])["constraints"])
+        same_site = copy.deepcopy(data)
+        same_site["sources"][1]["locator"] = "https://wiki-one.example/c"
+        single = copy.deepcopy(data)
+        for r in [*single["findings"], *single["abilities"]]:
+            r["evidence"] = ["S1"]
+        for case in (same_site, single):
+            with self.subTest(case=case["sources"][1]["locator"]), self.assertRaises(ValueError):
+                canon.compile_pack(brief, case)
+        with self.assertRaises(ValueError):
+            canon.compile_pack(*under(["Director waiver: anything goes"], self.data))
+        self.assertNotIn("Evidence waiver", canon.compile_pack(*sample())["01-Story.md"])
+
     def test_exclusion_and_spoiler_isolation(self):
         future = copy.deepcopy(self.data["sources"][0])
         future.update(id="S2", observation="private-future", window=dict(A="later", B="unused", world="later"))

@@ -80,6 +80,14 @@ Recheck the exit and withheld information at rough boards, edited picture and fi
 |---|---|---|---|---|---|
 | | | | | | |
 
+### Effects when applicable
+
+Use the [behaviour card](vfx/Design.md) and [cue sheet](vfx/Timing.md) for significant changes. Record which creative decisions need another check if the effect changes. Keep unverified outcomes open.
+
+| Effect and cut | Protected detail | In action / in post | Plan / observed evidence | State out and next join | Decision or repair |
+|---|---|---|---|---|---|
+| | | | | | |
+
 ### 4. Review in order
 
 Ask before showing any diagnosis. “Tell me what happened.” “What did each want?” “When did you change your mind?” “What do you think happens next?” After the ending, “What made that possible?” Record exact words and display, version, playback speed and whether the viewer was briefed. Keep a cold response separate from self-review.

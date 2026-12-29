@@ -8,6 +8,8 @@ For a researched fight, use the [character and canon brief](../studio/Character-
 
 ## Start with the locked picture
 
+When [visual cue IDs](../studio/vfx/Timing.md) exist, use the observed picture version. Spot sound against the actual event, including when a visual peak follows contact. Multiple layers or angles can describe one physical event.
+
 Impact sound is narration. When a hit registers visually but sounds like a non-event, the audience does not feel the contact. Spot the **first actual frame** of each important visual event on the current version. Keep a cue sheet with full-film time, scene-local time, frame number, attacker/receiver, action, material, sound job, priority, treatment and review notes. Recalculate all cue times if the picture changes.
 
 ### Three-part contact signature

@@ -89,6 +89,8 @@ For a researched fight, trace each critical beat on a copy of 07-Review.md from 
 
 Repeat for every significant beat. Tag setups, repeats, reveals, payoffs, ability prerequisites and environmental state. Maintain separate runtime map from scene-local time to full edit.
 
+For a consequential effect, attach the current [design card](../studio/vfx/Design.md) or [cue rows](../studio/vfx/Timing.md). Keep observed timing separate. Link the event to sound using its ID.
+
 ## D. Render manifest and approval
 
 ```yaml

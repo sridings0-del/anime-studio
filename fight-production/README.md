@@ -23,6 +23,8 @@ Read [AGENTS.md](AGENTS.md) first. For an identified pair, complete [character a
 
 The aim is not merely to make the screen move faster. The viewer must understand who's threatening whom, how the response changes the situation, and why the eventual breakthrough works. Give both fighters agency; build cause and effect, contrast and consequence.
 
+For relevant shots, use [effects animation and compositing](../studio/vfx/README.md) during visual design, blocking, pilot preparation and selected-take review. Complete the visual review before picture lock and pass actual event times to sound.
+
 ## Workflow and gates
 
 1. **Selection and research.** Verify both versions at the requested moment. Hand the story card, two character cards, matchup tests, director’s brief, evidence, review sheet and scoped input to combat review. Use them to set the stakes, possible outcomes, repertoire and reveal order.

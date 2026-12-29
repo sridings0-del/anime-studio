@@ -66,6 +66,8 @@ For every recurring figure collect approved silhouette, proportions, relative he
 
 Only where a rule or ability is supplied, record **ordinary baseline → tell → trigger → propagation → contact → residue → expiry**. Specify affected object, excluded witness, origin, range, direction, duration, limits, cost or explicit absence of strain, counterplay, visual shape, sound and when information becomes public. Establish scale with a familiar object. Show an ordinary response beside the exception. Check that the effect reads locally or globally as intended.
 
+For recurring or consequential effects, select the relevant [FX roles](vfx/Roles.md). Give the design owner a [behaviour card](vfx/Design.md). Distinguish physical forces, visible information and purely illustrative marks. Use the current project’s evidence.
+
 Design three value sketches for a changing shot. Where is the light, where is the darkest mass, what does the eye find first? Map foreground, near limb, contact, far limb, effect and background. Compare normal, peak and aftermath. Protect hands, eyes and the cause of damage from bloom, particles, overlays and camera blur. Reserve the strongest accent for the intended turn. Check greyscale and thumbnail size.
 
 **Exit** — The team can identify the same location from two angles, tell a hit from a miss without decorative effects and distinguish activation, cost and expiry.
@@ -101,6 +103,8 @@ A board is the ordered plan of shots, action, cuts, durations and sound. A layou
 
 **Exit** — The edit adds tension or information, preserves geography and lets a viewer see the decisive instant and its consequence. If the neutral movement works but the edited read fails, fix the view or the cut first.
 
+Mark consequential effects on the [cue sheet](vfx/Timing.md) with local frame ranges and a common event ID for dependent changes. Test rough volumes and sightlines before detail. Reserve a separate observed version for the edited take.
+
 ## 6. Editorial and sound · Rehearse a whole film [01, 04, 06, 15, 17]
 
 1. Make a silent version with the start and end of each scene and every decision in between. Use rough stills and economical poses in settled sections. Use denser boards or moving stand-ins at high-risk passages. Keep joins, intended pauses and the final reveal. Label local frames and full-film offsets in the work copy only.
@@ -133,6 +137,8 @@ For every material risk identify a reviewer, test, expected observation, actual 
 **Fight review.** Compare each of the six findings with the timed panels, then with the actual picture and sound. Recount attempts, contacts, special uses and setup time on the same window. Verify the current review with `combat.py check` and `--verify` before confirming the player’s combat check. It checks the reference and asks for confirmation. It cannot open the evidence itself. Reconfirm after panel, timing or session changes.
 
 **Story review for researched fights.** Return the completed continuity review with the decision record. Compare the timed cut with the story window, including the final frame and any cues added in sound. An unsupported decisive action is REWORK. Missing decisive evidence is HOLD. Neither can advance to a paid pilot. Recheck on actual footage and again after final edits.
+
+For effects, include only what needs to happen in the action. Keep separate finishing notes out of model text. Use the [Higgsfield guide](vfx/Higgsfield.md) where relevant and [review the selected composite](vfx/Review.md) before picture lock.
 
 **Package for generation.** Transfer only the visible action, input references, timing, constraints, acceptance evidence and required result into the downstream brief. For combat use the [render brief](../fight-production/03-PROMPTING.md) and [manifest](../fight-production/TEMPLATES.md). Include the exact incoming state, ordered authorised refs, shot intervals, must-survive moment, exclusions, end state, proposed split, sound policy and acceptance test. State what is held fixed and which one capability remains to test. Check handles and provider trimming before translating local frame numbers. Verify current route, length, attachments, resolution, batch, estimated total and maximum approved cost before spending. Do not assume a batch size. Any additional run needs the director’s approval.
 

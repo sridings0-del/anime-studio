@@ -12,4 +12,6 @@ In the research stage, inspect relevant public sources for published work within
 
 Apply [pre-production](studio/Pre-Production.md) before paid work. When the current input calls for fight direction, also read [the action instructions](fight-production/AGENTS.md). Skip irrelevant modules. Preserve approved material. Recheck canon at boards, picture and sound whenever the research stage applies. Return the scoped [decision record](studio/Decision-Record.md) to the named next step. Keep project-specific results in the matching project only.
 
+For material effects, use [effects animation and compositing](studio/vfx/README.md). After applicable design review, plan recurring behaviour before boards, mark cues at layout and verify the selected result before picture lock. Keep observed timings separate from plans. Use only relevant roles. Keep source studies outside creative inputs.
+
 A prior approval cannot authorise a new expense or release. Quote and obtain explicit approval for new paid work. Respect rights, platform safeguards and separate publication authority.

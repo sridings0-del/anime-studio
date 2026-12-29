@@ -11,6 +11,7 @@ Begin with the output of the preceding step or a fresh brief. Use only the named
 | Research a selected pair | [Character and canon research](studio/Character-Research.md) · [Blank study](studio/Canon-Study.json) |
 | Review every fight before boards | [Combat Design Review](studio/Combat-Design-Review.md) · [Review tool](studio/combat.py) |
 | Plan and test | [Pre-production](studio/Pre-Production.md) and the [rehearsal player](studio/Rehearsal.html) |
+| Design, time and finish effects | [Effects animation and compositing](studio/vfx/README.md) · [Cue sheet](studio/vfx/VFX-Cues.csv) |
 | Record findings | [Decision record](studio/Decision-Record.md) |
 | Direct action, when specified | [Fight production](fight-production/README.md) |
 | Learn the reasoning | [Research notes](studio/Research-Notes.md) |

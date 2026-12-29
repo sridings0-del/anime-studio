@@ -72,6 +72,7 @@ Pose C / changed path or balance     ____
 Pose D / next threat already moving  ____
 Layers from near to far              foreground, bodies, interaction, set, distance
 Camera                               height, distance, aim, travel, reason to settle
+FX if relevant                       cue ID, protected detail, primary change, finish, persistence
 Where eyes should land               entry, decision, exit
 Sound and silence                    approach, contact, consequence, carry-over
 What must remain ordinary            ____

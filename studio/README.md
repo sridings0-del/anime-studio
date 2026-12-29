@@ -16,6 +16,10 @@ Complete the [Combat Design Review](Combat-Design-Review.md) on a timed written 
 
 Use [combat.py](combat.py) to create the review and verify the exact passing storyboard input. Carry forward only the current project’s evidence. Recheck at timed boards and after edits. Return a failure for revision and hold any unresolved evidence. Skip this stage for non-fights.
 
+## Effects through the cut
+
+For a visible effect that carries information, use [effects animation and compositing](vfx/README.md). After any required design review, define behaviour before boards. At layout, place the main shapes and mark the protected action. Before generation, decide what must happen with the performers and what can be refined separately. After selection, check actual frames, complete the composite and verify both joins before picture lock. Share observed cue IDs with sound.
+
 ## Before spending credits
 
 Use the [pre-production process](Pre-Production.md) and copy the [decision record](Decision-Record.md) into the project. Rehearse the story in timed panels, block difficult actions continuously, then compare the cut with the same movement. Use the [offline rehearsal player](Rehearsal.html) with the current project’s timing and panels.
@@ -42,6 +46,7 @@ Report the first failure, evidence, smallest correction and unresolved questions
 - Shot ID, timing, visible action, camera purpose and exit
 - Highest risk, proposed test and acceptance criterion
 - Observed result, correction, protected material and recheck
+- Relevant effect IDs, planned and observed timing, surviving changes and composite version
 - Picture version, audio cues, export checks and director decision
 
 ## Pass to the next step

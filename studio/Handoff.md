@@ -45,6 +45,7 @@ The portable player uses **studio-input/v1**. Download [Handoff.json](Handoff.js
 
 - **Director / writer** identifies the intended change, observable evidence, protected facts and open decisions.
 - **Layout / action / performance** builds the relevant timed tests. Use the [procedure](Pre-Production.md). Follow only the sections called for by this input. If a shot has no combat, skip the combat workbook entirely.
+- **Effects / compositing** uses [the relevant roles](vfx/README.md) for affected shots. Include current behaviour, visibility, damage, cue IDs and timing basis in the selected notes or references. Preserve observed source and composite versions separately.
 - **Editor / reviewer** compares normal-speed playback against the intended read and confirms the in/out states. A fresh viewer’s result must be observed. Record evidence per decision in [Decision-Record.md](Decision-Record.md).
 - **Handoff owner** sends only this unit’s plan and relevant evidence. Include stable IDs, input revision, selected panel ranges, timing basis, proposed exit state, references actually used, observed issues, unknowns, next action and decision. Never mark a proposed exit as a locked frame. Never carry a paid approval.
 

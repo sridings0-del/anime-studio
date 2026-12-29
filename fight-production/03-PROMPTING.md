@@ -15,6 +15,8 @@ A director brief, beat sheet and continuity map are source of truth. The render 
 5. **Sound and restrictions:** wordless if specified; contact effects and surface reactions, no music if scoring later, no accidental speech; no unnecessary background extras, logos, extra limbs, costume or weapon drift. Add project-specific restrictions only.
 6. **Endpoint:** final image/pose, relative location, damage and power state; the next scene continues directly from it. Name one indispensable beat and where to split if missed.
 
+For [Higgsfield effects](../studio/vfx/Higgsfield.md) write the visible source, direction, response and changed state in the affected shot. Keep editorial frame targets, review evidence and separate compositing work outside the prompt.
+
 Use [TEMPLATES.md](TEMPLATES.md) for copy-ready worksheets.
 
 ### Adapt to tool capabilities (verify live)

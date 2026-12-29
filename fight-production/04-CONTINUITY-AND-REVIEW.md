@@ -27,6 +27,8 @@ Build one arena from multiple viewpoints, not unrelated backgrounds. Reuse consi
 5. Inspect continuity: correct character identity, weapon count/hands, feet, limbs, silhouette, costume/colour, damage, world landmarks, unshown side flips, opposing eyelines, pose/trajectory mismatch, unwanted extras, text/artefacts, flash frames. Reject impossible jumps as appropriate. Check no fabricated attack/regenerated terrain overrides the story.
 6. Watch with sound. Does the contact sound match the first actual frame of impact? Does the reaction follow it? Can the important cue be heard on phone speakers? Audio should reinforce the fight, not conceal weak animation.
 
+Use the [FX review](../studio/vfx/Review.md) on relevant cuts before picture lock. Match planned cues to actual contacts, compare both joins and preserve the selected source.
+
 ### Triage
 
 | Evidence in output | First adjustment |

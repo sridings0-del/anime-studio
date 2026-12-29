@@ -18,6 +18,8 @@ Keep each project's [design pack and colour design](studio/design/README.md). Be
 
 Before any upload or publication, run the [delivery check](studio/Delivery.md) on the actual export. A named reviewer signs off what needs eyes and ears. A delivery pass covers that exact file only and grants no publishing authority.
 
+Follow the [roles and approvals](studio/Roles-and-Approvals.md). Change another owner's module only through its owner or the director.
+
 Keep each project's [tracker and credit ledger](studio/production/README.md) current. Put every stage, check sign-off and retake in the tracker, and every quote, approval, spend, refund and observed balance in the ledger.
 
 A prior approval cannot authorise a new expense or release. Quote and obtain explicit approval for new paid work. Respect rights, platform safeguards and separate publication authority.

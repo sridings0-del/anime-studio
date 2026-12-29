@@ -16,6 +16,8 @@ Use this method when a fighter learns, deceives, exploits a limitation or change
 | Prompt and edit | Translate reasoning into visible performance. Compare the chosen take, adjacent shots and sound against the clues. Use the [review sheet](TEMPLATES.md) to log the earliest break. |
 | [Next unit](../studio/Handoff.md) | Pass only selected facts from the current approved source. Include what each fighter still believes, what has been disproved, the active cost and what the audience knows. Keep the next answer open. |
 
+Before choosing the best response, test it against [the responder’s current condition](Condition.md). A fighter can read a pattern correctly and still lack the grip, step or recovery time to counter. Give the opponent a visible failed use or delay to read before they act on that limitation.
+
 ## 1. Keep the fighter recognisable
 
 Take one **signature** from the current card that will survive a change, such as a quick retreat, an exact guard, a favoured rhythm or a refusal to risk a bystander. Name the **limit** that makes it expensive. Then vary one readable part of the performance and show what it costs.

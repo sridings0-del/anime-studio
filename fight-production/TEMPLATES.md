@@ -54,6 +54,22 @@ local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
 ```
 
+### Fighter condition
+
+Use [physical continuity](Condition.md) for each affected fighter. Record the baseline once, then changes. Keep planned and observed versions separate.
+
+```text
+Project / unit / revision / source step / picture / basis / frame rate / fighter
+Incoming breath / support and free hands / reserve / active restrictions / wait
+Earlier comparable action / world rule / trigger, cost and frame / affected side
+First visible sign / what is slower, weaker or unavailable / terrain constraint
+Private feeling / impulse / affordable choice and decision ID / what it sacrifices
+First clue accessible to the rival / their own limits / response or refusal
+Rest interval and price / function regained / limits still in force
+Exit frame / breath phase / support, injury and output / frames still owed
+Next entry to verify / actual observation / uncertainty / smallest repair
+```
+
 ### Emotional turn
 
 Use [combat psychology](Psychology.md) where pressure changes a choice. Repeat for the other fighter. Keep a separate observation card for the actual cut.

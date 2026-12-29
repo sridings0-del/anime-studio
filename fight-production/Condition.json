@@ -1,0 +1,44 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "total_frames": 0,
+  "design_ref": "",
+  "fighters": [
+    {
+      "fighter": "",
+      "rules": {
+        "power": [],
+        "frames_per_point": null,
+        "moves": {
+          "MOVE_ID": {"cost": null, "minimum": null, "reset": null}
+        }
+      },
+      "entry": {"reserve": null, "breath": "", "support": "", "wait": 0, "injuries": {}},
+      "events": [
+        {
+          "kind": "act", "frame": null, "decision": "", "move": "", "output": null,
+          "adjustment": "", "breath": "", "support": "", "evidence": ""
+        },
+        {
+          "kind": "injury", "frame": null, "clue": "", "id": "",
+          "limit": {"site": "", "sign": "", "blocks": [], "cap": null, "delay": null},
+          "breath": "", "support": "", "evidence": ""
+        },
+        {
+          "kind": "rest", "frame": null, "start": null, "gain": null, "price": "",
+          "breath": "", "support": "", "evidence": ""
+        },
+        {
+          "kind": "relief", "frame": null, "clue": "", "id": "", "rule": "",
+          "breath": "", "support": "", "evidence": ""
+        }
+      ],
+      "exit": {"reserve": null, "breath": "", "support": "", "wait": 0, "injuries": {}}
+    }
+  ]
+}

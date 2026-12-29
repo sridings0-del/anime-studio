@@ -17,6 +17,8 @@ A great duel is a visible argument between two fighting styles, not an exchange 
 
 Build the number and length of scenes from this handoff. Each scene changes the conditions of the next one.
 
+For [progressive fatigue and injury](Condition.md), stage one familiar action early and repeat it under pressure. Preserve its identity while changing the preparation, usable range or recovery. Show the alternative the fighter can still perform and what they must give up to do it.
+
 For [an emotional turn](Psychology.md), stage the ordinary response first. Change one decision under pressure. Show the impulse in the face or posture, the new choice in the weight transfer and its cost in the recovery. Give the opponent a credible refusal.
 
 Use [combat intelligence and adaptive styles](Adaptation.md) for a learning exchange. Compare the rival accepting the bait with their best alternative from the same entry. Keep the evidence, changed choice and active cost for each fighter in the combat intelligence finding.

@@ -20,6 +20,10 @@ Write what a viewer should be able to say after one silent viewing. Identify the
 
 For a fight, keep the six existing criteria and verification sequence. A changed ability, outcome or route goes back through the affected research and design review. A local cosmetic adjustment needs the affected visual and timing checks. For a non-fight, omit combat fields and review only the relevant world, performance and image changes.
 
+## When damage or an environmental reaction matters
+
+Use [destruction physics and environmental continuity](Continuity.md) at layout and again on the selected edit. Fix the material, supports and available routes on a map. Show the first failure and the next collision. Carry the same damage and response into each returning angle. Check the next loaded foot or hand against what is still supported. The optional [state check](check_continuity.py) reads the current cues and [continuity record](Continuity.json).
+
 ## Choose where to make the effect
 
 1. If removing it changes support, motion, reach, collision, a character’s knowledge or the next shot, include that behaviour in the boards and generated action.

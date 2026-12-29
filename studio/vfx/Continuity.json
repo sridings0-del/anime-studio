@@ -1,0 +1,54 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "total_frames": 0,
+  "cuts": [],
+  "tracks": [
+    {
+      "kind": "damage",
+      "event_id": "",
+      "anchor": "",
+      "cause": "",
+      "cause_frame": null,
+      "after": "",
+      "fracture": "",
+      "attachment": "",
+      "blocked": [],
+      "states": [
+        {
+          "cue_id": "",
+          "anchor": "",
+          "entry": "",
+          "peak": "",
+          "exit": "",
+          "fracture": "",
+          "attachment": "",
+          "blocked": [],
+          "plants": []
+        }
+      ]
+    },
+    {
+      "kind": "impulse",
+      "event_id": "",
+      "anchor": "",
+      "cause": "",
+      "cause_frame": null,
+      "after": "",
+      "states": [
+        {
+          "cue_id": "",
+          "anchor": "",
+          "entry": "",
+          "peak": "",
+          "exit": ""
+        }
+      ]
+    }
+  ]
+}

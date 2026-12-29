@@ -11,6 +11,8 @@ Use the current [decision record](../Decision-Record.md). Log project, unit, rev
 5. Check the encoded sequence for repeated flashes, contrast reversals, sharp regular patterns and unintended blank frames. Simplify risky accents. Use the applicable technical assessment for the delivery destination. Ordinary viewing cannot certify flash safety.
 6. At picture lock, align the first audible event with the actual visible cause under the current sound plan. A second angle on one collision gets one contact sound. Review subsequent skids and debris as distinct events. Recheck picture and sound after every retime.
 
+For material changes, compare the [support map and response phases](Continuity.md) against the selected picture and the encoded output. A cut can be perfectly timed while the opening moves or the water rises again. Mark the last intact frame, first failure, subsequent contact, both sides of the join and first use of the altered space. Carry damage to the last return.
+
 ## Diagnose the first failure
 
 | Symptom | Earliest repair | What to preserve |

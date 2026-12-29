@@ -30,6 +30,14 @@ For a timed shot, name the view and movement, then the driver and object, visibl
 
 **After selection** | Align source and effect at the first observed change. Use an occlusion mask when an object crosses the effect. Match perspective, movement, edge quality, depth, light direction and grain. Fade a light with its source. Archive a clean version if available.
 
+## When a surface or route changes
+
+Prepare the [support map and response timing](Continuity.md) before writing. Use a stable landmark, a specific material verb and the consequence for the next movement. Describe each action once. In a continuation, open on the inherited state. Use this pattern only for the parts that apply.
+
+> [View and fixed landmark]. [Moving object] meets [surface] at [contact]. [Which part fails and in what direction]. [What remains attached and what moves]. [Response at the next collision]. [Returning view with surviving shape and current phase]. [Performer uses intact support].
+
+If the generator repeatedly changes geometry, stage a clearer continuous view or use the same selected performance with a tracked local repair. Verify the first and last frames around the cut, the return after any occlusion and the next loaded step. Keep identifiers, numeric tests and review notes outside the generation prompt.
+
 ## When a comparison is useful
 
 Test the least expensive unresolved question first. Compare two boards or two finishes of one existing take. For a new generation compare only one planned variable at a time, recognising that generated takes may also vary. Record what actually differed. Check the live quote and obtain explicit authorisation before any spending. A request for a plan or test design stops at the plan.

@@ -73,7 +73,7 @@ The exit holds: both Pokémon can still fly, Ash still leaves for Vermilion City
 | Cut, contact, silhouette and direction | The trainers' axis holds; the reverses are motivated | v1 failed (beam towards Lance), v2 passes | Pass | Check on the drafts |
 | Identity, inherited states, joins | Join 8 → 9 is independent | Planned only | Unknown | Check on the drafts |
 | Light, effects, crop, small screen | "No flash frames" written into every cue | Planned only | Unknown | Delivery check on the drafts |
-| Unbriefed 1× read | — | No fresh viewer available | Unknown | The director could watch the animatic cold |
+| Unbriefed 1× read | The bait and the two recharges read without labels | The director watched animatic v2 cold on 2026-12-29: "looks good in concept" | Pass (concept) | Repeat on the drafts |
 | Render feasibility, rights, inputs | The service may refuse protected characters | Untested | Unknown | The draft pass answers it |
 
 **Not done:** a moving layout of the bait exchange, and boards of the strongest rejected alternative (Lance firing early). Both are recorded as gaps.

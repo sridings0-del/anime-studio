@@ -2,7 +2,7 @@
 
 [Studio index](README.md) · [Tracker and ledger](production/README.md)
 
-Every stage has someone who prepares it, someone who checks it and someone who approves it. Each module of this repo has one owner. Only the director makes the decisions listed below. A studio works the same way. MAPPA's production lines own the budget, schedule, requests and collection of finished work [1]. Each department's work is checked by a different role before it moves on: the director checks the layouts and the animation director checks the key animation [2][3].
+Every stage has someone who prepares it, someone who checks it and someone who approves it. These are roles, not people. Any agent can take any role, and every agent works on every part of the studio over time. Only the director makes the decisions listed below. A studio works the same way. MAPPA's production lines own the budget, schedule, requests and collection of finished work [1]. Each department's work is checked by a different role before it moves on: the director checks the layouts and the animation director checks the key animation [2][3].
 
 ## Decisions only the director makes
 
@@ -12,7 +12,7 @@ Every stage has someone who prepares it, someone who checks it and someone who a
 - **House rules:** delivery thresholds, required design items and colour tolerances.
 - **Deviations:** accepting a warning or a difference instead of fixing it.
 - **Priorities:** which retakes to fix, and in what order.
-- **Assignments:** module owners, and which agent covers which role.
+- **Assignments:** who works on what for now, so agents don't duplicate each other's work.
 
 The director's name goes in `signed_by` in the tracker, `approved_by` in the design pack and colour design, `by` on ledger approvals, and the delivery sign-off.
 
@@ -37,27 +37,19 @@ The director's name goes in `signed_by` in the tracker, `approved_by` in the des
 
 **Independent checks (proposed).** The direction, on-model and motion checks need judgement, so someone other than the preparer signs them: another agent or the director. A preparer may sign the technical check and the measured colour and delivery results, because the tools produce the evidence.
 
-## Module owners
+## Current assignments
 
-Change a module only through its owner or the director. Leave a note for the owner instead.
+No agent owns a section of the repo. The director hands out temporary assignments only so that two agents don't work on the same files at once.
 
-| Module | Owner | Status |
-|---|---|---|
-| `studio/vfx/` (effects and compositing) | Astra | Stated by the director |
-| `studio/Delivery.md` and `delivery.py`, `studio/design/`, `studio/production/`, `studio/sound/`, and the roles, briefings and AI and rights pages | Kiro | Built by Kiro on 2026-12-29. Owner proposed. |
-| Studio core: handoff, research, combat review, carryover, pre-production, rehearsal | Not assigned | Director to assign |
-| `fight-production/` | Not assigned | Director to assign |
-| `ren-vs-mara/` | Not assigned | Director to assign |
+- **Before you start,** fetch the latest repo and check the table below.
+- **If another agent is on a section,** leave the files alone. Leave a note for that agent or the director instead.
+- **When you finish,** the assignment ends once your work is merged. Remove your row.
 
-## Agent assignments (proposed)
+| Section | Agent | Work | Since |
+|---|---|---|---|
+| `studio/vfx/` | Astra | Upgrading the effects workflow | 2026-12-29 |
 
-| Agent | Roles |
-|---|---|
-| Kiro | Preparing agent, editor, design librarian, colour designer, and checker for the technical, colour and delivery checks |
-| Astra | Compositing and effects |
-| ChatGPT-Luna | Not assigned |
-
-The director confirms or changes these. Until then, they describe current work only.
+Any section not listed is open to any agent.
 
 ## Sources
 

@@ -1,19 +1,20 @@
 project_id,asset_id,kind,item,version,status,file,sha256,model_ref,approved_by,approved_on,notes
-charizard-vs-dragonite,ash,character,turnaround,1,draft,,,,,,Refused twice by the provider's safety system on 2026-12-29 (text only and with the director's reference). Anime Cast sheet: front and back full body. The platform sheet has no side view
-charizard-vs-dragonite,ash,character,face,1,draft,,,,,,Anime Cast sheet three-quarter portrait. Journeys outfit
-charizard-vs-dragonite,ash,character,hands,1,draft,,,,,,Proposed waiver: no held props; only the handshake in shot 15
+charizard-vs-dragonite,ash,character,turnaround,1,draft,references/director_2f08b7fb-5921-4d46-8d7c-414fe7567058.jpg,,2f08b7fb-5921-4d46-8d7c-414fe7567058,,,Supplied by the director (made in Gemini) after two refusals; assigned to the Ash Element. Anime Cast sheet: front and back full body. The platform sheet has no side view
+charizard-vs-dragonite,ash,character,face,1,draft,references/director_2f08b7fb-5921-4d46-8d7c-414fe7567058.jpg,,2f08b7fb-5921-4d46-8d7c-414fe7567058,,,Front face close-up on the director's sheet
+charizard-vs-dragonite,ash,character,hands,1,draft,references/director_2f08b7fb-5921-4d46-8d7c-414fe7567058.jpg,,2f08b7fb-5921-4d46-8d7c-414fe7567058,,,Hands relaxed at his sides in both views
 charizard-vs-dragonite,lance,character,turnaround,1,draft,sheets/lance_v1_3f0f3d96.png,,3f0f3d96-bd6f-4c7e-8709-722f7f4790a2,,,Anime Cast sheet. His HeartGold and SoulSilver attire with the cape (S14)
 charizard-vs-dragonite,lance,character,face,1,draft,sheets/lance_v1_3f0f3d96.png,,3f0f3d96-bd6f-4c7e-8709-722f7f4790a2,,,Anime Cast sheet three-quarter portrait
 charizard-vs-dragonite,lance,character,hands,1,draft,sheets/lance_v1_3f0f3d96.png,,3f0f3d96-bd6f-4c7e-8709-722f7f4790a2,,,Both hands open with five fingers in the front view; no waiver needed if the director accepts this
 charizard-vs-dragonite,charizard,character,turnaround,1,draft,sheets/charizard_v1_4ee4577b.png,,4ee4577b-196d-4217-bcec-cce070accfc3,,,From the director's references (first text-only attempt refused). Anime Cast sheet. 1.7 m; tail flame always lit
 charizard-vs-dragonite,charizard,character,face,1,draft,sheets/charizard_v1_4ee4577b.png,,4ee4577b-196d-4217-bcec-cce070accfc3,,,Three-quarter portrait
 charizard-vs-dragonite,charizard,character,hands,1,draft,sheets/charizard_v1_4ee4577b.png,,4ee4577b-196d-4217-bcec-cce070accfc3,,,Three white claws on each hand in the front view
-charizard-vs-dragonite,dragonite,character,turnaround,1,draft,,,,,,Refused twice by the provider's safety system on 2026-12-29 (text only and with the director's reference). Anime Cast sheet. 2.2 m; a head taller than Charizard
-charizard-vs-dragonite,dragonite,character,face,1,draft,,,,,,Anime Cast sheet three-quarter portrait
-charizard-vs-dragonite,dragonite,character,hands,1,draft,,,,,,Proposed waiver: no held props; guards with the forearm in shot 6
+charizard-vs-dragonite,dragonite,character,turnaround,1,draft,references/director_165d847f-3be5-4ea4-8de2-23c4abbf0cb1.jpg,,165d847f-3be5-4ea4-8de2-23c4abbf0cb1,,,Supplied by the director (made in Gemini) after two refusals; assigned to the Dragonite Element. Anime Cast sheet. 2.2 m; a head taller than Charizard
+charizard-vs-dragonite,dragonite,character,face,1,draft,references/director_165d847f-3be5-4ea4-8de2-23c4abbf0cb1.jpg,,165d847f-3be5-4ea4-8de2-23c4abbf0cb1,,,Face close-up on the director's sheet
+charizard-vs-dragonite,dragonite,character,hands,1,draft,references/director_165d847f-3be5-4ea4-8de2-23c4abbf0cb1.jpg,,165d847f-3be5-4ea4-8de2-23c4abbf0cb1,,,Three claws on each hand in the front view
 charizard-vs-dragonite,ranch,location,board,1,draft,sheets/ranch_v1_a49a6ced.png,,a49a6ced-e708-43e5-93ee-1cdbcaee134c,,,Anime Locations: empty ranch behind the lab; lab and windmill west and the far field north
 charizard-vs-dragonite,ranch,location,plan,1,draft,boards/location-plan-v2.png,,,,,Drawn locally by draw_boards.py; ready for the director to lock
 charizard-vs-dragonite,lance,character,turnaround,2,draft,sheets/lance_v2_9f363a34.png,,9f363a34-f1c5-4063-b457-9bc3fb770d14,,,From the director's reference: Lance's Let's Go concept art
 charizard-vs-dragonite,lance,character,face,2,draft,sheets/lance_v2_9f363a34.png,,9f363a34-f1c5-4063-b457-9bc3fb770d14,,,Three-quarter portrait
 charizard-vs-dragonite,lance,character,hands,2,draft,sheets/lance_v2_9f363a34.png,,9f363a34-f1c5-4063-b457-9bc3fb770d14,,,Both hands open with five fingers in the front and back views
 charizard-vs-dragonite,ranch,location,board,2,draft,sheets/ranch_v2_8668353d.png,,8668353d-85bd-4d72-bca2-f5a6a04e33f4,,,From the director's references: lab and windmill tower; stream with a footbridge; fences; barn
+charizard-vs-dragonite,charizard,character,turnaround,2,draft,references/director_5d854896-7e84-4a8d-bc69-a6e71bf4337e.jpg,,5d854896-7e84-4a8d-bc69-a6e71bf4337e,,,The director's own Charizard sheet (made in Gemini); the director added it as a second Charizard look

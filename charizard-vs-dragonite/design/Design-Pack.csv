@@ -1,0 +1,15 @@
+project_id,asset_id,kind,item,version,status,file,sha256,model_ref,approved_by,approved_on,notes
+charizard-vs-dragonite,ash,character,turnaround,1,draft,,,,,,Anime Cast sheet: front and back full body. The platform sheet has no side view
+charizard-vs-dragonite,ash,character,face,1,draft,,,,,,Anime Cast sheet three-quarter portrait. Journeys outfit
+charizard-vs-dragonite,ash,character,hands,1,draft,,,,,,Proposed waiver: no held props; only the handshake in shot 15
+charizard-vs-dragonite,lance,character,turnaround,1,draft,,,,,,Anime Cast sheet. His HeartGold and SoulSilver attire with the cape (S14)
+charizard-vs-dragonite,lance,character,face,1,draft,,,,,,Anime Cast sheet three-quarter portrait
+charizard-vs-dragonite,lance,character,hands,1,draft,,,,,,Proposed waiver: no held props; only the handshake in shot 15
+charizard-vs-dragonite,charizard,character,turnaround,1,draft,,,,,,Anime Cast sheet. 1.7 m; tail flame always lit
+charizard-vs-dragonite,charizard,character,face,1,draft,,,,,,Anime Cast sheet three-quarter portrait
+charizard-vs-dragonite,charizard,character,hands,1,draft,,,,,,Proposed waiver: claws only; Slash in shot 6
+charizard-vs-dragonite,dragonite,character,turnaround,1,draft,,,,,,Anime Cast sheet. 2.2 m; a head taller than Charizard
+charizard-vs-dragonite,dragonite,character,face,1,draft,,,,,,Anime Cast sheet three-quarter portrait
+charizard-vs-dragonite,dragonite,character,hands,1,draft,,,,,,Proposed waiver: no held props; guards with the forearm in shot 6
+charizard-vs-dragonite,ranch,location,board,1,draft,,,,,,Anime Locations: empty ranch behind the lab; lab and windmill west and the far field north
+charizard-vs-dragonite,ranch,location,plan,1,draft,boards/location-plan-v2.png,,,,,Drawn locally by draw_boards.py; ready for the director to lock

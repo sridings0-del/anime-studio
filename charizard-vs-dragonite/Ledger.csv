@@ -1,0 +1,4 @@
+project_id,entry_id,date,kind,credits,unit_id,shot_id,job_id,ref,by,evidence,notes
+charizard-vs-dragonite,L1,2026-12-29,balance,2343.51,,,,,,Higgsfield balance tool on 2026-12-29,Director's ceiling for the project is 3000 credits
+charizard-vs-dragonite,L2,2026-12-29,quote,74.25,battle,,,,Kiro,,Draft pass: 5 look designs at 1.75 (4 animation_studio_image and 1 animation_studio_location) plus 2 opening sheets at 1.75 (gpt_image_2_6) plus 2 drafts of 31 s at 480p at 1 credit a second (kling_4_5_preview); prices from the estimate tools on 2026-12-29
+charizard-vs-dragonite,L3,2026-12-29,quote,155,battle,,,,Kiro,,Finalise both drafts at 1080p: 2 x 31 s at 2.5 credits a second (kling_4_5_preview with draft_job_id); quote only and needs its own approval after the drafts

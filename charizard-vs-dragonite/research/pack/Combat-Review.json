@@ -1,0 +1,70 @@
+{
+  "schema": "combat-design/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "character-research",
+  "input_sha256": "f49df366d3f348cc8a60508c7544bd4a2790931890abfec07e47573cc739d46a",
+  "design_version": "beat-plan-v1 (design/Beat-Plan.md, proposed timings, nothing boarded or rendered)",
+  "reviewer": "Kiro, as fight director and reviewer in one pass. Proposed evidence only. The director reviews the final cut.",
+  "scope_and_intent": "The whole duel, 0-60 s. The viewer should end understanding that Ash beat a Champion's ace by forcing the weakness Lance tried to hide, and that both sides respect each other.",
+  "research_check": "PASS",
+  "pace": {
+    "seconds": 60,
+    "first_threat_s": 5.0,
+    "attacks": 11,
+    "strikes": 6,
+    "landed": 5,
+    "guarded": 1,
+    "offensive_specials": 11,
+    "comparison": "BW116, The Fires of a Red-Hot Reunion! (S3, S2): four documented attack groups, each with a visible result, before N stops the fight. Summaries only, so no rate is derived. The plan's 11 attacks in 60 s give a planned rate of 0.18 a second over the full window."
+  },
+  "fighters": [
+    {
+      "subject": "Ash's Charizard",
+      "signature_id": "A4",
+      "use_and_response": "B7 and B10: Dragon Tail lands only inside a Hyper Beam recharge that Charizard forced. Lance answers the first one by withholding the beam and herding Charizard low (B8).",
+      "adjustment": "B2: Flamethrower barely marks Dragonite, so Ash switches to closing in. B4: Body Press punishes the grab, so Charizard switches to baiting the beam (B6).",
+      "limit_and_cost": "He must commit to a spin within tail reach. B4 and B8 show what close range costs him: two Body Press hits and a guttering tail flame."
+    },
+    {
+      "subject": "Lance's Dragonite",
+      "signature_id": "B1",
+      "use_and_response": "B6 and B9: Hyper Beam is held until Charizard commits. Each miss freezes Dragonite, and Charizard answers with Dragon Tail.",
+      "adjustment": "B5: Lance sees Charizard hanging back, guesses Ash is waiting for the recharge and withholds the beam. B8: he herds Charizard into the trench so the held beam can't miss.",
+      "limit_and_cost": "Every Hyper Beam leaves Dragonite immobile while it recharges (S7, S8). Missing twice costs it the battle."
+    }
+  ],
+  "criteria": {
+    "action_density": {
+      "decision": "PASS",
+      "evidence": "First threat at 5.0 s, after the 5 s set-up of place and stakes in B1. Bursts: B2-B4 (5 attacks in 15 s), B6-B7 and B8-B10. Pauses: B5 (8 s held) and B11. Momentum turns at B6 (the recharge forced) and B8 (Lance's herding). The comparison, BW116, is summary-only, so no rate is claimed.",
+      "next_test": "At timed boards, count attacks in the same 0-60 s window and compare with this plan. Check B5 holds attention when muted."
+    },
+    "signature_techniques": {
+      "decision": "PASS",
+      "evidence": "Charizard's Dragon Tail (A4) wins only inside a recharge he forced (B7, B10). Dragonite's Hyper Beam (B1) is held, then fired on commitment (B6, B9). Lance's take-the-hit style shows in B2. Each signature changes the next exchange.",
+      "next_test": "At boards, check the glowing tail and the gathering light read in one frame each, with sound off."
+    },
+    "combat_intelligence": {
+      "decision": "PASS",
+      "evidence": "Ash: Flamethrower barely marks Dragonite (B2), so he closes in; Body Press punishes that (B4), so he baits the beam (B6). Lance: he reads Charizard hanging back (B5) and withholds the beam, then herds him low with Twister so the held beam can't miss (B8-B9). Both read only what they have seen: Ash and Lance both know Ash watched the Diantha match.",
+      "next_test": "At boards, make the clue for each change visible on screen: Lance's smile in B5, the trench in B8."
+    },
+    "power_escalation": {
+      "decision": "PASS",
+      "evidence": "Fire, then Wing Attack passes, then close-range Slash, then baiting a beam that could end the fight. Lance moves from taking hits, to Body Press, to withholding Hyper Beam, to a point-blank held beam. Each step risks more: B9 risks Charizard's defeat and B6 risks Dragonite's.",
+      "next_test": "At boards, check each escalation is caused by the previous failure and costs something visible."
+    },
+    "environmental_consequences": {
+      "decision": "PASS",
+      "evidence": "Before: open ranch, pond and far field. B4 tears up the turf at the pond's edge. B6's missed beam ploughs a trench across the far field. B8 uses that trench to pin Charizard low, so the B6 miss shapes B9. The lab is never in the line of fire.",
+      "next_test": "At layout, place the trench consistently in every later shot and check the lab sightline stays clear."
+    },
+    "character_potential": {
+      "decision": "PASS",
+      "evidence": "Charizard uses his strongest answer to a Dragon type (A4) and his main ranged move (A1). Seismic Toss is omitted as unresolved. Dragonite uses Hyper Beam, Body Press and Twister, which it showed in the Masters Eight. Dynamax is excluded because Pallet Town has no Power Spot. Restraint: neither side fights to injure (A-restraint, B-restraint).",
+      "next_test": "At boards, check no excluded or unresolved move appears, and that Lance never fires towards the lab or Ash."
+    }
+  }
+}

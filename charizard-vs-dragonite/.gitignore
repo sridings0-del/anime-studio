@@ -1,0 +1,10 @@
+# Director's decision (2026-12-29): generated and drawn Pokémon images and video stay out of the public repo.
+# The board script rebuilds the boards, plan and animatic locally.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.wav
+*.mp3

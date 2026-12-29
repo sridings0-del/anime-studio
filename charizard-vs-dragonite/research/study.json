@@ -1,0 +1,910 @@
+{
+  "schema": "canon-study/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "selection",
+  "brief_sha256": "2ea92f4ac1ba25f690ac0c0259c2acc4434b7253ba9d8c7bda741daeba72d2dc",
+  "story": {
+    "continuity": "Pokémon the Series anime, Pokémon Journeys: The Series, English dub names. Films, games, manga, Origins and Generations are excluded.",
+    "mode": "insertion",
+    "after": "Heroes Unite! (JN135), opening: Ash home at Professor Oak's Laboratory after winning the Masters Eight.",
+    "before": "Heroes Unite! (JN135), later the same day: Ash meets Goh and Chloe in Vermilion City.",
+    "audience_through": "Ash's homecoming at the lab in JN135. Nothing later is assumed.",
+    "departure": "None to established events. The meeting itself is invented and never presented as official.",
+    "preserve": "Ash stays Monarch. No title or Pokémon changes hands. Both Pokémon end fit for their later appearances, and Ash still leaves to meet Goh that day.",
+    "outcome_constraint": "Open. No winner is supplied, so each side has a route to win."
+  },
+  "fighters": {
+    "A": {
+      "name": "Ash's Charizard",
+      "version": "Journeys, the Charicific Valley veteran living at Oak's lab",
+      "after": "Welcomes Ash home at Oak's Laboratory (JN135).",
+      "before": "Goes with Ash to see Squirtle (A Squad's Worth of Passion!)."
+    },
+    "B": {
+      "name": "Lance's Dragonite",
+      "version": "Journeys, Lance's ace after the Masters Eight",
+      "after": "Watches Ash's final against Leon with Lance (A Flood of Torrential Gains!).",
+      "before": "No later appearance in the checked sources."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: Ash's Charizard",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Ash's_Charizard",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "in"
+      },
+      "observation": "Life history from Damian's abandonment to Journeys: disobedient after evolving, loyal after Charizard Chills, left at the Charicific Valley, rejoins in Black & White, then at Oak's lab in Journeys watching the Masters Eight."
+    },
+    {
+      "id": "S2",
+      "authority": "secondary",
+      "work_edition": "WikiDex: Charizard de Ash",
+      "locator": "https://www.wikidex.net/wiki/Charizard_de_Ash",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "in"
+      },
+      "observation": "Independent account of the same history. Lost to Drake's Dragonite after a Dragon Rage collision. Instant rivalry with Iris's Dragonite, ended by a Dragon Tail that hurt its arm. In Journeys trains on Oak's ranch and cheers the Masters Eight broadcast."
+    },
+    {
+      "id": "S3",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: BW116 The Fires of a Red-Hot Reunion!",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/The_Fires_of_a_Red-Hot_Reunion",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "in"
+      },
+      "observation": "Charizard and Iris's Dragonite clash on sight. Flamethrower meets Flamethrower, Wing Attack blocks Thunder Punch, Slash meets Dragon Rush, Dragon Tail sends Dragonite down. Iris is surprised Dragon Rush is not super effective on Charizard. Recalls the freeze that nearly put out his tail flame."
+    },
+    {
+      "id": "S4",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: EP112 Enter The Dragonite",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Enter_The_Dragonite",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "in"
+      },
+      "observation": "Orange League final. Drake's Dragonite reverses Charizard's Seismic Toss by grabbing his neck, slams him and knocks him out after a Dragon Rage collision. Ash's Pikachu later beats it while it recharges after Hyper Beam, the anime's first Hyper Beam recharge."
+    },
+    {
+      "id": "S5",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: Lance's Dragonite",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Lance's_Dragonite",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "unused",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Lance's ace since Johto. Thunder Wave, Whirlwind, Twister, Hyper Beam, Wing Attack, Dragon Claw and Body Press, with first episodes. Durable. Carries Lance in flight. Dynamaxes in Wyndon Stadium in JN116."
+    },
+    {
+      "id": "S6",
+      "authority": "secondary",
+      "work_edition": "WikiDex: Dragonite de Lance",
+      "locator": "https://www.wikidex.net/wiki/Dragonite_de_Lance",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "unused",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Independent account: calm but strong, usually carries Lance on its back, beats two Fearow at once, leads against Aurorus in the Masters Eight and loses as Dynamax Dragonite to Mega Gardevoir."
+    },
+    {
+      "id": "S7",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: JN116 Pride of a Champion!",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/JN116",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Ash watches from the stands. Hyper Beam leaves Dragonite immobile to recharge; it endures a super-effective Blizzard, lands Body Press and finishes Aurorus with Twister. Later it loses while immobile after a Hyper Beam. Lance takes the loss well and tells Ash to hang in there."
+    },
+    {
+      "id": "S8",
+      "authority": "secondary",
+      "work_edition": "WikiDex: EP1205 ¡Orgullo de un campeón!",
+      "locator": "https://www.wikidex.net/wiki/EP1205",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Independent episode summary of JN116 with the same moves, the recharge after Hyper Beam, and Ash speaking with Lance after the match."
+    },
+    {
+      "id": "S9",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: Lance (anime)",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Lance_(anime)",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Heavy offence with almost no defence; lets attacks land when his Pokémon can take them. Regards his Pokémon as friends. Went home to Johto after losing. The only Masters Eight member Ash has never battled."
+    },
+    {
+      "id": "S10",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: JN135 Heroes Unite!",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Heroes_Unite!",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "in"
+      },
+      "observation": "After beating Leon, Ash returns to Professor Oak's Laboratory in Pallet Town, meets all his Pokémon there and thanks them, then meets Goh in Vermilion City the same day."
+    },
+    {
+      "id": "S11",
+      "authority": "official",
+      "work_edition": "pokemon.com: Heroes Unite! episode page",
+      "locator": "https://www.pokemon.com/us/animation/seasons/25/episode-41-heroes-unite",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "in"
+      },
+      "observation": "Official synopsis, read as a search excerpt because the page body could not be fetched: Ash has won his battle against Leon and the heroes reunite."
+    },
+    {
+      "id": "S12",
+      "authority": "official",
+      "work_edition": "pokemon.com: Pride of a Champion! episode page",
+      "locator": "https://www.pokemon.com/us/pokemon-episodes/25_26-pride-of-a-champion/",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "unused",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Official synopsis, read as a search excerpt: the Masters Eight first round between Lance, Champion of Kanto and Johto, and Diantha."
+    },
+    {
+      "id": "S13",
+      "authority": "official",
+      "work_edition": "TV Tokyo: JN116 programme page",
+      "locator": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202207/25680_202207081855.html",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "unused",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Broadcaster synopsis: an evenly matched, back-and-forth battle of two Champions' trained power and moves."
+    },
+    {
+      "id": "S14",
+      "authority": "official",
+      "work_edition": "pokemon.com Pokédex: Charizard",
+      "locator": "https://www.pokemon.com/us/pokedex/charizard/",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "unused"
+      },
+      "observation": "Official Pokédex, read as a search excerpt: height 5 ft 7 in (1.7 m)."
+    },
+    {
+      "id": "S15",
+      "authority": "official",
+      "work_edition": "pokemon.com Pokédex: Dragonite",
+      "locator": "https://www.pokemon.com/us/pokedex/dragonite",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "unused",
+        "B": "in",
+        "world": "unused"
+      },
+      "observation": "Official Pokédex, read as a search excerpt: height 7 ft 3 in (2.2 m)."
+    },
+    {
+      "id": "S16",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: Dynamax",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Dynamax",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "unused",
+        "B": "in",
+        "world": "in"
+      },
+      "observation": "Dynamax works only at Power Spots such as Galar's stadiums."
+    },
+    {
+      "id": "S17",
+      "authority": "secondary",
+      "work_edition": "Bulbapedia: EP134 Charizard's Burning Ambitions",
+      "locator": "https://bulbapedia.bulbagarden.net/wiki/Charizard's_Burning_Ambition",
+      "checked": "2026-12-29",
+      "window": {
+        "A": "in",
+        "B": "unused",
+        "world": "unused"
+      },
+      "observation": "Outclassed by the valley's Charizard, he keeps getting up and waits all night at the gate until he is let in to train."
+    }
+  ],
+  "findings": [
+    {
+      "id": "A-history",
+      "who": "A",
+      "topic": "history",
+      "kind": "fact",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S17"
+      ],
+      "claim": "Abandoned as a Charmander, disobedient after evolving, loyal to Ash since the Orange Islands. Lost to Drake's Dragonite when it turned his Seismic Toss around. Trained at the Charicific Valley, then fought Iris's Dragonite to a stop with Dragon Tail.",
+      "on_screen": "A Dragonite grabbing him at close range is the one situation he remembers losing. He hesitates for a beat before committing to a grab."
+    },
+    {
+      "id": "A-motive",
+      "who": "A",
+      "topic": "motive",
+      "kind": "reading",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "claim": "He watched the Masters Eight from the lab without fighting. The sight of a Dragonite sets off an instant rivalry. He wants to prove the valley training against a Champion's ace.",
+      "on_screen": "His glare locks onto Dragonite before Ash says a word, and he steps forward to claim the battle."
+    },
+    {
+      "id": "A-relationship",
+      "who": "A",
+      "topic": "relationship",
+      "kind": "reading",
+      "evidence": [
+        "S1",
+        "S2",
+        "S9"
+      ],
+      "claim": "Fully trusts Ash and greets him with a Flamethrower to the face. Ash has met Lance in Johto and Hoenn but never battled him.",
+      "on_screen": "A scorched greeting for Ash. Nothing for Lance but a stare."
+    },
+    {
+      "id": "A-temperament",
+      "who": "A",
+      "topic": "temperament",
+      "kind": "reading",
+      "evidence": [
+        "S2",
+        "S17",
+        "S1"
+      ],
+      "claim": "Proud, hot-tempered and stubborn. Gets back up when outclassed and seeks the strongest opponent.",
+      "on_screen": "He takes a hit and comes straight back in, roaring rather than retreating."
+    },
+    {
+      "id": "A-restraint",
+      "who": "A",
+      "topic": "restraint",
+      "kind": "reading",
+      "evidence": [
+        "S3",
+        "S2"
+      ],
+      "claim": "Fights to Ash's calls and respects an opponent once tested. The fight with Iris's Dragonite ended in mutual respect.",
+      "on_screen": "When the battle is decided he lowers his flame and holds his ground instead of pressing a beaten opponent."
+    },
+    {
+      "id": "A-condition",
+      "who": "A",
+      "topic": "condition",
+      "kind": "fact",
+      "evidence": [
+        "S1",
+        "S2",
+        "S10",
+        "S11"
+      ],
+      "claim": "Healthy and rested at Oak's lab. He trained with Ash's other Fire types and has not battled in the tournament.",
+      "on_screen": "He starts fresh, with a full tail flame and no injuries."
+    },
+    {
+      "id": "A-design",
+      "who": "A",
+      "topic": "design",
+      "kind": "fact",
+      "evidence": [
+        "S14",
+        "S1",
+        "S3"
+      ],
+      "claim": "Ash's male Charizard: a standard Charizard 1.7 m tall, a head shorter than Dragonite. His tail flame is his life signal; it nearly went out when he was frozen in the Orange Islands.",
+      "on_screen": "Keep him a head shorter than Dragonite in every two-shot. The tail flame flares with effort and gutters when he is hurt."
+    },
+    {
+      "id": "A-movement",
+      "who": "A",
+      "topic": "movement",
+      "kind": "reading",
+      "evidence": [
+        "S3",
+        "S2",
+        "S4"
+      ],
+      "claim": "Fights in the air and at close range with grabs, Wing Attack passes, Slash and Dragon Tail. Uses Flamethrower at range.",
+      "on_screen": "He wins exchanges by closing the distance and loses them when he is held at range."
+    },
+    {
+      "id": "A-knowledge",
+      "who": "A",
+      "topic": "knowledge",
+      "kind": "fact",
+      "evidence": [
+        "S7",
+        "S8",
+        "S4"
+      ],
+      "claim": "Ash watched Lance's match against Diantha from the stands, including Hyper Beam leaving Dragonite immobile. His Pikachu once beat Drake's Dragonite during the same recharge.",
+      "on_screen": "Ash's eyes narrow at Lance's first Hyper Beam call. He waits for the recharge."
+    },
+    {
+      "id": "A-adaptation",
+      "who": "A",
+      "topic": "adaptation",
+      "kind": "reading",
+      "evidence": [
+        "S3",
+        "S2",
+        "S1"
+      ],
+      "claim": "Changes approach when one fails. Against Iris's Dragonite he turned from fire to Dragon Tail. At the valley he kept trying until he was accepted.",
+      "on_screen": "After his first Flamethrower barely marks Dragonite, he switches to closing in."
+    },
+    {
+      "id": "B-history",
+      "who": "B",
+      "topic": "history",
+      "kind": "fact",
+      "evidence": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S12"
+      ],
+      "claim": "Lance's ace since Johto. Saved Ash's group at the Lake of Rage and beat two Fearow at once. In the Masters Eight it beat Aurorus despite the type disadvantage, then lost to Mega Gardevoir while immobile after a Hyper Beam.",
+      "on_screen": "Lance's hand drifts to the ace he always leads with."
+    },
+    {
+      "id": "B-motive",
+      "who": "B",
+      "topic": "motive",
+      "kind": "reading",
+      "evidence": [
+        "S9",
+        "S7",
+        "S8",
+        "S12"
+      ],
+      "claim": "Lance wants the battle he has never had with Ash, the only Masters Eight member Ash has not battled. He wants to test the new Monarch's oldest powerhouse.",
+      "on_screen": "Lance lands on Dragonite, congratulates the new Monarch and asks for one Pokémon each."
+    },
+    {
+      "id": "B-relationship",
+      "who": "B",
+      "topic": "relationship",
+      "kind": "reading",
+      "evidence": [
+        "S9",
+        "S7",
+        "S8"
+      ],
+      "claim": "Treats his Pokémon as friends. He met Ash in Johto and Hoenn and encouraged him after losing to Diantha.",
+      "on_screen": "Warm with Ash, all business once the battle starts."
+    },
+    {
+      "id": "B-temperament",
+      "who": "B",
+      "topic": "temperament",
+      "kind": "reading",
+      "evidence": [
+        "S9",
+        "S6",
+        "S7"
+      ],
+      "claim": "Calm and confident. Heavy offence with almost no defence; lets attacks land when Dragonite can take them.",
+      "on_screen": "Dragonite stands still and takes the first Flamethrower on purpose."
+    },
+    {
+      "id": "B-restraint",
+      "who": "B",
+      "topic": "restraint",
+      "kind": "reading",
+      "evidence": [
+        "S9",
+        "S8"
+      ],
+      "claim": "A gracious Champion who regards his Pokémon as friends. After losing to Diantha he thanked her and encouraged Ash, so he battles for respect, not to hurt.",
+      "on_screen": "Lance calls the last attack only while Charizard can still answer it, and ends the fight himself once the result is clear."
+    },
+    {
+      "id": "B-condition",
+      "who": "B",
+      "topic": "condition",
+      "kind": "fact",
+      "evidence": [
+        "S5",
+        "S9",
+        "S8",
+        "S12"
+      ],
+      "claim": "Recovered from the Masters Eight loss and later watched Ash's final with Lance. Dynamax needs a Galar Power Spot, so it is unavailable here.",
+      "on_screen": "He starts unhurt and confident, at normal size throughout."
+    },
+    {
+      "id": "B-design",
+      "who": "B",
+      "topic": "design",
+      "kind": "fact",
+      "evidence": [
+        "S15",
+        "S5",
+        "S6"
+      ],
+      "claim": "Lance's Dragonite: a standard Dragonite 2.2 m tall, larger and heavier than Charizard, with small wings, yet it carries Lance in flight.",
+      "on_screen": "Lance arrives riding on Dragonite's back. On the ground Dragonite towers over Charizard."
+    },
+    {
+      "id": "B-movement",
+      "who": "B",
+      "topic": "movement",
+      "kind": "reading",
+      "evidence": [
+        "S7",
+        "S8",
+        "S5",
+        "S6"
+      ],
+      "claim": "Holds the middle distance with Hyper Beam and Twister. Closes in only to slam with Body Press.",
+      "on_screen": "Dragonite holds the centre of the field and fires. It only closes in to slam."
+    },
+    {
+      "id": "B-knowledge",
+      "who": "B",
+      "topic": "knowledge",
+      "kind": "reading",
+      "evidence": [
+        "S7",
+        "S8"
+      ],
+      "claim": "Lance knows Ash watched his match: Ash spoke to him straight afterwards. So Lance expects Ash to wait for the recharge. No source shows him seeing Ash's Charizard battle.",
+      "on_screen": "Lance smiles when Charizard hangs back after the first exchange. He knows what Ash is waiting for."
+    },
+    {
+      "id": "B-adaptation",
+      "who": "B",
+      "topic": "adaptation",
+      "kind": "reading",
+      "evidence": [
+        "S7",
+        "S8"
+      ],
+      "claim": "Times power around his opponent. Against Diantha he kept Dragonite standing to attack the moment Dynamax ended.",
+      "on_screen": "Lance holds back Hyper Beam until Charizard is committed. He meets a grab with Body Press."
+    },
+    {
+      "id": "world-timeline",
+      "who": "world",
+      "topic": "timeline",
+      "kind": "fact",
+      "evidence": [
+        "S10",
+        "S11",
+        "S1"
+      ],
+      "claim": "Ash beat Leon to become Monarch, returned to Professor Oak's Laboratory and met all his Pokémon there. Later that day he meets Goh in Vermilion City.",
+      "on_screen": "Open on the lab the morning after the homecoming, with the Masters trophy visible."
+    },
+    {
+      "id": "world-trigger",
+      "who": "world",
+      "topic": "trigger",
+      "kind": "proposal",
+      "evidence": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "claim": "That morning Lance flies to Oak's Laboratory and asks the new Monarch for the one battle they have never had, one Pokémon each. Charizard claims it.",
+      "on_screen": "Dragonite's shadow crosses the ranch before Lance lands."
+    },
+    {
+      "id": "world-stakes",
+      "who": "world",
+      "topic": "stakes",
+      "kind": "reading",
+      "evidence": [
+        "S9",
+        "S3",
+        "S11"
+      ],
+      "claim": "No title or prize. Pride and respect only: Charizard tests his training against a Champion's ace, and Lance tests the Monarch.",
+      "on_screen": "No referee or crowd, only Ash's Pokémon watching from the ranch."
+    },
+    {
+      "id": "world-rule",
+      "who": "world",
+      "topic": "rule",
+      "kind": "fact",
+      "evidence": [
+        "S7",
+        "S8",
+        "S3",
+        "S2",
+        "S4"
+      ],
+      "claim": "Type matchups decide damage, and Dragon moves hit Dragonite super-effectively. Hyper Beam leaves its user immobile while it recharges.",
+      "on_screen": "Show the recharge as a visible freeze after every Hyper Beam."
+    },
+    {
+      "id": "world-ground",
+      "who": "world",
+      "topic": "ground",
+      "kind": "proposal",
+      "evidence": [
+        "S10",
+        "S2",
+        "S11"
+      ],
+      "claim": "The open ranch behind Professor Oak's Laboratory in Pallet Town, with grass, a pond, the lab on its hill, and room to fly.",
+      "on_screen": "Establish the lab on the hill, the pond and the open sky before the first move."
+    },
+    {
+      "id": "world-audience",
+      "who": "world",
+      "topic": "audience",
+      "kind": "reading",
+      "evidence": [
+        "S7",
+        "S8",
+        "S1",
+        "S2"
+      ],
+      "claim": "The audience has seen Lance lose to Diantha after a Hyper Beam recharge, Ash beat Leon, and Charizard cheering from the lab.",
+      "on_screen": "The first Hyper Beam call should make the viewer expect the recharge."
+    },
+    {
+      "id": "world-aftermath",
+      "who": "world",
+      "topic": "aftermath",
+      "kind": "proposal",
+      "evidence": [
+        "S10",
+        "S11",
+        "S9"
+      ],
+      "claim": "Both Pokémon can still fly afterwards. Lance heads back to Johto. Ash still leaves to meet Goh that day. No titles or Pokémon change hands.",
+      "on_screen": "End on a handshake and Lance flying off on Dragonite."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "A1",
+      "who": "A",
+      "name": "Flamethrower",
+      "state": "available",
+      "evidence": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "condition": "A clear line of sight, on the ground or in the air.",
+      "tell": "His chest swells and flame gathers at his jaws.",
+      "effect": "A sustained stream of fire.",
+      "cost": "It holds him in a straight line while he fires.",
+      "limits": "No measured range. Dragonite can take it head-on.",
+      "counter": "A turn in flight, Twister breaking the stream, or taking the hit.",
+      "reason": "His signature move in every era, used against Iris's Dragonite."
+    },
+    {
+      "id": "A2",
+      "who": "A",
+      "name": "Wing Attack",
+      "state": "available",
+      "evidence": [
+        "S3",
+        "S2"
+      ],
+      "condition": "A fast pass at close range.",
+      "tell": "His wings glow as he dives in.",
+      "effect": "A striking blow with the wings.",
+      "cost": "He has to come close.",
+      "limits": "It blocked Thunder Punch from Iris's Dragonite.",
+      "counter": "Body Press or a dodge.",
+      "reason": "Shown in Black & White."
+    },
+    {
+      "id": "A3",
+      "who": "A",
+      "name": "Slash",
+      "state": "available",
+      "evidence": [
+        "S3",
+        "S2"
+      ],
+      "condition": "Within claw reach.",
+      "tell": "His claws glow white.",
+      "effect": "A raking claw strike.",
+      "cost": "Close range.",
+      "limits": "It collided with Dragon Rush and left both standing.",
+      "counter": "Body Press at the same range.",
+      "reason": "Shown in Black & White."
+    },
+    {
+      "id": "A4",
+      "who": "A",
+      "name": "Dragon Tail",
+      "state": "available",
+      "evidence": [
+        "S3",
+        "S2"
+      ],
+      "condition": "A spin at close range.",
+      "tell": "His tail glows as he turns.",
+      "effect": "A heavy tail strike that hits Dragon types super-effectively.",
+      "cost": "He has to be within tail reach and commit to the spin.",
+      "limits": "It sent Iris's Dragonite into the ground and hurt its arm.",
+      "counter": "Keep him at range or slam him first.",
+      "reason": "His strongest answer to a Dragon type."
+    },
+    {
+      "id": "A5",
+      "who": "A",
+      "name": "Seismic Toss",
+      "state": "unresolved",
+      "evidence": [
+        "S4",
+        "S1"
+      ],
+      "condition": "",
+      "tell": "",
+      "effect": "",
+      "cost": "",
+      "limits": "",
+      "counter": "",
+      "reason": "Last seen in the Hoenn era. No source shows it after Black & White. Drake's Dragonite once turned it around."
+    },
+    {
+      "id": "A6",
+      "who": "A",
+      "name": "Overheat",
+      "state": "unresolved",
+      "evidence": [
+        "S1"
+      ],
+      "condition": "",
+      "tell": "",
+      "effect": "",
+      "cost": "",
+      "limits": "",
+      "counter": "",
+      "reason": "Seen only once, against Articuno in the Battle Frontier."
+    },
+    {
+      "id": "B1",
+      "who": "B",
+      "name": "Hyper Beam",
+      "state": "available",
+      "evidence": [
+        "S7",
+        "S8",
+        "S5",
+        "S6"
+      ],
+      "condition": "Lance calls it with a clear shot.",
+      "tell": "Light gathers at Dragonite's mouth before the beam.",
+      "effect": "A powerful beam.",
+      "cost": "Dragonite cannot move while it recharges afterwards, even after a miss.",
+      "limits": "A screen weakened it against Aurorus.",
+      "counter": "Dodge at the last moment and strike during the recharge.",
+      "reason": "Its signature move, used in the Masters Eight."
+    },
+    {
+      "id": "B2",
+      "who": "B",
+      "name": "Body Press",
+      "state": "available",
+      "evidence": [
+        "S7",
+        "S8",
+        "S5",
+        "S6"
+      ],
+      "condition": "Close range.",
+      "tell": "Dragonite braces, then throws its whole body forward.",
+      "effect": "A crushing full-body slam.",
+      "cost": "It has to close in.",
+      "limits": "It hit Aurorus super-effectively.",
+      "counter": "Stay out of reach or strike first.",
+      "reason": "Used against Aurorus in the Masters Eight."
+    },
+    {
+      "id": "B3",
+      "who": "B",
+      "name": "Twister",
+      "state": "available",
+      "evidence": [
+        "S7",
+        "S8",
+        "S5",
+        "S6"
+      ],
+      "condition": "Mid-range, in the open.",
+      "tell": "Dragonite's wings beat and wind starts to spin.",
+      "effect": "A vortex of wind.",
+      "cost": "Dragonite stays in place while it builds.",
+      "limits": "It finished Aurorus and beat two Fearow at once.",
+      "counter": "Fly around it or through its edge.",
+      "reason": "Used from Johto to the Masters Eight."
+    },
+    {
+      "id": "B4",
+      "who": "B",
+      "name": "Dynamax",
+      "state": "excluded",
+      "evidence": [
+        "S16",
+        "S5"
+      ],
+      "condition": "",
+      "tell": "",
+      "effect": "",
+      "cost": "",
+      "limits": "",
+      "counter": "",
+      "reason": "Dynamax needs a Galar Power Spot, and Pallet Town has none."
+    },
+    {
+      "id": "B5",
+      "who": "B",
+      "name": "Thunder Wave",
+      "state": "unresolved",
+      "evidence": [
+        "S5",
+        "S6"
+      ],
+      "condition": "",
+      "tell": "",
+      "effect": "",
+      "cost": "",
+      "limits": "",
+      "counter": "",
+      "reason": "Seen only in Johto. Not shown in Journeys."
+    },
+    {
+      "id": "B6",
+      "who": "B",
+      "name": "Dragon Claw",
+      "state": "unresolved",
+      "evidence": [
+        "S5",
+        "S6"
+      ],
+      "condition": "",
+      "tell": "",
+      "effect": "",
+      "cost": "",
+      "limits": "",
+      "counter": "",
+      "reason": "Seen only in Hoenn. Not shown in Journeys."
+    }
+  ],
+  "matchups": [
+    {
+      "id": "X1",
+      "attack": "A1",
+      "answer": "B3",
+      "attacker_motive": "A-motive",
+      "responder_motive": "B-motive",
+      "knowledge": "B-knowledge",
+      "rule": "world-rule",
+      "opportunity": "The opening exchange, both airborne at mid-range.",
+      "visible_cue": "Charizard's chest swells and fire gathers.",
+      "setup": "Lance lets the first Flamethrower land to show Dragonite can take it.",
+      "consequence": "The stream barely marks Dragonite. Twister throws Charizard off balance, and Ash sees fire won't decide this.",
+      "knowledge_after": "A: fire alone will not work. B: Charizard recovers fast. Audience: Lance's style is to take the hit.",
+      "alternative": "Dragonite takes the fire and fires Hyper Beam at once, which is exactly what Ash wants."
+    },
+    {
+      "id": "X2",
+      "attack": "B1",
+      "answer": "A4",
+      "attacker_motive": "B-motive",
+      "responder_motive": "A-motive",
+      "knowledge": "A-knowledge",
+      "rule": "world-rule",
+      "opportunity": "Charizard commits to a straight dive.",
+      "visible_cue": "Light gathers at Dragonite's mouth.",
+      "setup": "Charizard baits a straight line, then breaks away at the last moment.",
+      "consequence": "The beam misses, Dragonite freezes in the recharge and Dragon Tail lands.",
+      "knowledge_after": "A: Dragon Tail hurts. B: Ash is fishing for the recharge. Audience: the lesson of Lance's loss to Diantha pays off.",
+      "alternative": "Lance holds the beam until Charizard can't turn, or answers the dive with Body Press."
+    },
+    {
+      "id": "X3",
+      "attack": "A3",
+      "answer": "B2",
+      "attacker_motive": "A-motive",
+      "responder_motive": "B-motive",
+      "knowledge": "B-knowledge",
+      "rule": "world-rule",
+      "opportunity": "Charizard closes in for a grab and Slash.",
+      "visible_cue": "Charizard's claws glow white as he closes.",
+      "setup": "Dragonite lets him come.",
+      "consequence": "Body Press slams Charizard into the field, echoing his loss to Drake's Dragonite.",
+      "knowledge_after": "A: Dragonite punishes close range too. B: Charizard is tough. Audience: Charizard's old wound.",
+      "alternative": "Wing Attack on the pass instead of a grab, which avoids the slam."
+    },
+    {
+      "id": "X4",
+      "attack": "B3",
+      "answer": "A2",
+      "attacker_motive": "B-motive",
+      "responder_motive": "A-motive",
+      "knowledge": "A-knowledge",
+      "rule": "world-rule",
+      "opportunity": "Lance tries to pin Charizard at range.",
+      "visible_cue": "Dragonite's wings beat and the wind starts to spin.",
+      "setup": "Charizard rides the edge of the vortex.",
+      "consequence": "Wing Attack lands on the way out, and Charizard is back in close.",
+      "knowledge_after": "A: the vortex can be ridden. B: range alone won't hold him.",
+      "alternative": "Dragonite fires Hyper Beam into the vortex's exit."
+    }
+  ],
+  "direction": {
+    "dramatic_question": "Can Ash's Charizard, who missed the Masters, beat a Champion's Dragonite whose trainer knows Ash is waiting for its one weakness?",
+    "first_choices": "Charizard claims the battle with a glare. Lance has Dragonite take the first Flamethrower to prove it can.",
+    "required_image": "Dragonite frozen in a Hyper Beam recharge as Charizard's glowing tail comes down.",
+    "reversal": "Lance stops firing Hyper Beam on cue. When Charizard closes for a grab, Body Press slams him into the field.",
+    "hold_back": "Keep the winner unclear until the last exchange. Ash names the recharge plan only when he calls the bait.",
+    "payoff": "Either Charizard lands the last Dragon Tail in a recharge he forced, or Lance's held beam lands. Both routes stay open. End on mutual respect.",
+    "exit_check": "Both can still fly. Ash still leaves to meet Goh that day. No title or Pokémon changes hands."
+  },
+  "issues": [
+    {
+      "question": "Does Charizard still know Seismic Toss in Journeys?",
+      "decision": "omit",
+      "instruction": "Leave Seismic Toss out of this version."
+    },
+    {
+      "question": "Which Ice-type move does Lance's Dragonite know?",
+      "decision": "omit",
+      "instruction": "Leave any Ice-type move out of this version."
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "boards",
+  "picture_id": "boards-v2",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 1440,
+  "design_ref": "combat-pass-d2ffd933b6e83180535d5cd2e855d06ab9ee99781e64720e24f71661b7fa3617",
+  "fighters": [
+    {
+      "name": "Ash's Charizard",
+      "signature": "Dragon Tail at close range",
+      "limit": "Has to come within tail reach",
+      "entry": {
+        "belief": "Dragonite will dodge or answer fire",
+        "tactic": "Open with Flamethrower at range"
+      },
+      "exit": {
+        "belief": "The plan held and Dragonite is beaten",
+        "tactic": "Stand down and salute the rival"
+      }
+    },
+    {
+      "name": "Lance's Dragonite",
+      "signature": "Hyper Beam held until the line is certain",
+      "limit": "Immobile while it recharges",
+      "entry": {
+        "belief": "Ash will wait for the Hyper Beam recharge",
+        "tactic": "Take the first hit to show Dragonite's strength"
+      },
+      "exit": {
+        "belief": "Ash's Charizard earned the win",
+        "tactic": "Concede and thank Dragonite"
+      }
+    }
+  ],
+  "clues": [
+    {
+      "id": "C0",
+      "exchange": "X1",
+      "source": "Ash's Charizard",
+      "signal": "flamethrower-windup",
+      "frame": 170,
+      "seen_by": {
+        "Lance's Dragonite": 170
+      },
+      "viewer_frame": 170,
+      "evidence": "Shot 3: Charizard's chest swells"
+    },
+    {
+      "id": "C1",
+      "exchange": "X1",
+      "source": "Lance's Dragonite",
+      "signal": "takes-fire-unmarked",
+      "frame": 200,
+      "seen_by": {
+        "Ash's Charizard": 200,
+        "Lance's Dragonite": 200
+      },
+      "viewer_frame": 200,
+      "evidence": "Shot 3: the fire lands and Dragonite stands"
+    },
+    {
+      "id": "C2",
+      "exchange": "X4",
+      "source": "Ash's Charizard",
+      "signal": "rides-vortex-then-wing-attack",
+      "frame": 380,
+      "seen_by": {
+        "Ash's Charizard": 380,
+        "Lance's Dragonite": 380
+      },
+      "viewer_frame": 380,
+      "evidence": "Shots 4-5"
+    },
+    {
+      "id": "C3",
+      "exchange": "X3",
+      "source": "Lance's Dragonite",
+      "signal": "body-press-at-close-range",
+      "frame": 455,
+      "seen_by": {
+        "Ash's Charizard": 455,
+        "Lance's Dragonite": 455
+      },
+      "viewer_frame": 455,
+      "evidence": "Shot 6"
+    },
+    {
+      "id": "C4",
+      "exchange": "B5",
+      "source": "Ash's Charizard",
+      "signal": "hangs-back-out-of-beam-line",
+      "frame": 600,
+      "seen_by": {
+        "Lance's Dragonite": 610
+      },
+      "viewer_frame": 600,
+      "evidence": "Shots 7-8: Charizard circles high"
+    },
+    {
+      "id": "C5",
+      "exchange": "B5",
+      "source": "Lance's Dragonite",
+      "signal": "withholds-hyper-beam",
+      "frame": 680,
+      "seen_by": {
+        "Ash's Charizard": 690,
+        "Lance's Dragonite": 680
+      },
+      "viewer_frame": 680,
+      "evidence": "Shot 8: Lance smiles and doesn't call it"
+    },
+    {
+      "id": "C6",
+      "exchange": "X2",
+      "source": "Ash's Charizard",
+      "signal": "straight-dive",
+      "frame": 730,
+      "seen_by": {
+        "Lance's Dragonite": 735
+      },
+      "viewer_frame": 730,
+      "evidence": "Shot 9: the dive"
+    },
+    {
+      "id": "C7",
+      "exchange": "X2",
+      "source": "Lance's Dragonite",
+      "signal": "hyper-beam-then-recharge-freeze",
+      "frame": 770,
+      "seen_by": {
+        "Ash's Charizard": 772,
+        "Lance's Dragonite": 770
+      },
+      "viewer_frame": 770,
+      "evidence": "Shot 9: the beam misses and Dragonite freezes"
+    },
+    {
+      "id": "C8",
+      "exchange": "X2-payoff",
+      "source": "Ash's Charizard",
+      "signal": "dragon-tail-in-recharge",
+      "frame": 860,
+      "seen_by": {
+        "Ash's Charizard": 860,
+        "Lance's Dragonite": 860
+      },
+      "viewer_frame": 860,
+      "evidence": "Shot 10"
+    },
+    {
+      "id": "C9",
+      "exchange": "B8",
+      "source": "Lance's Dragonite",
+      "signal": "twister-herds-into-trench",
+      "frame": 980,
+      "seen_by": {
+        "Ash's Charizard": 985,
+        "Lance's Dragonite": 980
+      },
+      "viewer_frame": 980,
+      "evidence": "Shot 11"
+    },
+    {
+      "id": "C10",
+      "exchange": "B8-press",
+      "source": "Lance's Dragonite",
+      "signal": "body-press-in-trench",
+      "frame": 1100,
+      "seen_by": {
+        "Ash's Charizard": 1100,
+        "Lance's Dragonite": 1100
+      },
+      "viewer_frame": 1100,
+      "evidence": "Shot 12"
+    },
+    {
+      "id": "C11",
+      "exchange": "B9",
+      "source": "Lance's Dragonite",
+      "signal": "hyper-beam-then-recharge-freeze",
+      "frame": 1200,
+      "seen_by": {
+        "Ash's Charizard": 1202,
+        "Lance's Dragonite": 1200
+      },
+      "viewer_frame": 1200,
+      "evidence": "Shot 13: the held beam"
+    },
+    {
+      "id": "C12",
+      "exchange": "B9-graze",
+      "source": "@world",
+      "signal": "beam-grazes-and-dragonite-freezes",
+      "frame": 1230,
+      "seen_by": {
+        "Ash's Charizard": 1230,
+        "Lance's Dragonite": 1230
+      },
+      "viewer_frame": 1230,
+      "evidence": "Shot 13"
+    },
+    {
+      "id": "C13",
+      "exchange": "B10",
+      "source": "Ash's Charizard",
+      "signal": "dragon-tail-in-recharge",
+      "frame": 1310,
+      "seen_by": {
+        "Ash's Charizard": 1310,
+        "Lance's Dragonite": 1310
+      },
+      "viewer_frame": 1310,
+      "evidence": "Shot 14"
+    },
+    {
+      "id": "C14",
+      "exchange": "B11",
+      "source": "Lance's Dragonite",
+      "signal": "lance-concedes",
+      "frame": 1380,
+      "seen_by": {
+        "Ash's Charizard": 1380,
+        "Lance's Dragonite": 1380
+      },
+      "viewer_frame": 1380,
+      "evidence": "Shot 15"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "B-take",
+      "fighter": "Lance's Dragonite",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "C0",
+      "prediction": "Fire won't hurt Dragonite much",
+      "commit": 175,
+      "axis": "guard",
+      "before": {
+        "belief": "Ash will wait for the Hyper Beam recharge",
+        "tactic": "Take the first hit to show Dragonite's strength"
+      },
+      "action": "Stand still and take the Flamethrower",
+      "result": "C1",
+      "cost": "Gives Charizard the first hit",
+      "alternative": "Dodge and fire back",
+      "after": {
+        "belief": "Fire won't decide this",
+        "tactic": "Pin Charizard at range with Twister"
+      }
+    },
+    {
+      "id": "B-pin",
+      "fighter": "Lance's Dragonite",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "C1",
+      "prediction": "A vortex will hold Charizard at range",
+      "commit": 250,
+      "axis": "range",
+      "before": {
+        "belief": "Fire won't decide this",
+        "tactic": "Pin Charizard at range with Twister"
+      },
+      "action": "Twister to pin Charizard at range",
+      "result": "C2",
+      "cost": "Dragonite stays in place while it builds",
+      "alternative": "Hyper Beam at once",
+      "after": {
+        "belief": "Charizard slips the vortex and comes in close",
+        "tactic": "Let him come and answer with Body Press"
+      }
+    },
+    {
+      "id": "A-close",
+      "fighter": "Ash's Charizard",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "C1",
+      "prediction": "Dragonite can't stop a fast close pass",
+      "commit": 340,
+      "axis": "range",
+      "before": {
+        "belief": "Dragonite will dodge or answer fire",
+        "tactic": "Open with Flamethrower at range"
+      },
+      "action": "Ride the vortex's edge and close in with Wing Attack",
+      "result": "C2",
+      "cost": "Comes within Body Press reach",
+      "alternative": "A second Flamethrower from range",
+      "after": {
+        "belief": "Fire barely marks Dragonite",
+        "tactic": "Close in with wing and claw"
+      }
+    },
+    {
+      "id": "A-grab",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "C2",
+      "prediction": "Slash at close range will break the guard",
+      "commit": 410,
+      "axis": "target",
+      "before": {
+        "belief": "Fire barely marks Dragonite",
+        "tactic": "Close in with wing and claw"
+      },
+      "action": "Close in with Slash",
+      "result": "C3",
+      "cost": "Slammed down at the pond's edge",
+      "alternative": "Another Wing Attack pass",
+      "after": {
+        "belief": "Dragonite punishes close range",
+        "tactic": "Stay out of reach and wait for Hyper Beam"
+      }
+    },
+    {
+      "id": "B-press",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "C2",
+      "prediction": "A close attacker can be slammed",
+      "commit": 420,
+      "axis": "commitment",
+      "before": {
+        "belief": "Charizard slips the vortex and comes in close",
+        "tactic": "Let him come and answer with Body Press"
+      },
+      "action": "Guard the Slash and answer with Body Press",
+      "result": "C3",
+      "cost": "Dragonite has to let Charizard close",
+      "alternative": "Twister again",
+      "after": {
+        "belief": "Charizard has learned that close range costs him",
+        "tactic": "Watch for Ash's next plan"
+      }
+    },
+    {
+      "id": "A-hang",
+      "fighter": "Ash's Charizard",
+      "kind": "revision",
+      "prior": [
+        "C1"
+      ],
+      "trigger": "C3",
+      "prediction": "Lance will fire Hyper Beam once Charizard is in range",
+      "commit": 600,
+      "axis": "timing",
+      "before": {
+        "belief": "Dragonite punishes close range",
+        "tactic": "Stay out of reach and wait for Hyper Beam"
+      },
+      "action": "Circle high out of the beam's line and wait",
+      "result": "C5",
+      "cost": "Gives Lance the initiative",
+      "alternative": "Close in again",
+      "after": {
+        "belief": "Lance knows we are waiting for the beam",
+        "tactic": "Offer a straight line he can't resist"
+      }
+    },
+    {
+      "id": "B-withhold",
+      "fighter": "Lance's Dragonite",
+      "kind": "revision",
+      "prior": [
+        "C3"
+      ],
+      "trigger": "C4",
+      "prediction": "Ash wants the recharge, so the beam must wait",
+      "commit": 640,
+      "axis": "resource",
+      "before": {
+        "belief": "Charizard has learned that close range costs him",
+        "tactic": "Watch for Ash's next plan"
+      },
+      "action": "Hold Hyper Beam and watch",
+      "result": "C5",
+      "cost": "Lets Charizard choose the next exchange",
+      "alternative": "Fire at the circling Charizard",
+      "after": {
+        "belief": "Ash is waiting for the recharge",
+        "tactic": "Hold Hyper Beam until the line is certain"
+      }
+    },
+    {
+      "id": "A-bait",
+      "fighter": "Ash's Charizard",
+      "kind": "bait",
+      "prior": [
+        "C3"
+      ],
+      "trigger": "C5",
+      "prediction": "Lance will fire when the line looks certain",
+      "commit": 725,
+      "axis": "commitment",
+      "before": {
+        "belief": "Lance knows we are waiting for the beam",
+        "tactic": "Offer a straight line he can't resist"
+      },
+      "action": "Dive straight at Dragonite",
+      "result": "C7",
+      "cost": "The dive risks a direct hit",
+      "alternative": "Keep circling",
+      "after": {
+        "belief": "Lance fires when the line looks certain",
+        "tactic": "Break away late and strike in the recharge"
+      }
+    },
+    {
+      "id": "B-fire",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "C6",
+      "prediction": "A straight dive can't dodge a beam",
+      "commit": 760,
+      "axis": "commitment",
+      "before": {
+        "belief": "Ash is waiting for the recharge",
+        "tactic": "Hold Hyper Beam until the line is certain"
+      },
+      "action": "Fire Hyper Beam at the dive",
+      "result": "C8",
+      "cost": "A miss freezes Dragonite in the recharge",
+      "alternative": "Wait for a closer shot",
+      "after": {
+        "belief": "A long-range beam can be dodged",
+        "tactic": "Herd Charizard low so the beam can't miss"
+      }
+    },
+    {
+      "id": "A-strike",
+      "fighter": "Ash's Charizard",
+      "kind": "exploit",
+      "prior": [
+        "C5"
+      ],
+      "trigger": "C7",
+      "prediction": "Dragonite can't move in the recharge",
+      "commit": 816,
+      "axis": "timing",
+      "before": {
+        "belief": "Lance fires when the line looks certain",
+        "tactic": "Break away late and strike in the recharge"
+      },
+      "action": "Dragon Tail during the recharge",
+      "result": "C8",
+      "cost": "Commits to a spin within reach",
+      "alternative": "Flamethrower from range",
+      "after": {
+        "belief": "Dragon Tail in the recharge hurts it",
+        "tactic": "Survive until Lance fires again"
+      }
+    },
+    {
+      "id": "B-herd",
+      "fighter": "Lance's Dragonite",
+      "kind": "exploit",
+      "prior": [
+        "C6"
+      ],
+      "trigger": "C8",
+      "prediction": "In the trench Charizard can't turn quickly",
+      "commit": 920,
+      "axis": "route",
+      "before": {
+        "belief": "A long-range beam can be dodged",
+        "tactic": "Herd Charizard low so the beam can't miss"
+      },
+      "action": "Twister herds Charizard into the trench, then Body Press",
+      "result": "C10",
+      "cost": "Has to close in again",
+      "alternative": "Fire at once",
+      "after": {
+        "belief": "Charizard is pinned in the trench",
+        "tactic": "Fire Hyper Beam at close range"
+      }
+    },
+    {
+      "id": "B-held-beam",
+      "fighter": "Lance's Dragonite",
+      "kind": "exploit",
+      "prior": [
+        "C9"
+      ],
+      "trigger": "C10",
+      "prediction": "A close beam into the trench can't miss",
+      "commit": 1190,
+      "axis": "range",
+      "before": {
+        "belief": "Charizard is pinned in the trench",
+        "tactic": "Fire Hyper Beam at close range"
+      },
+      "action": "Fire a held Hyper Beam at close range",
+      "result": "C12",
+      "cost": "Another miss freezes Dragonite again",
+      "alternative": "Body Press again",
+      "after": {
+        "belief": "Charizard escaped the trench",
+        "tactic": "Recover before he strikes"
+      }
+    },
+    {
+      "id": "A-escape",
+      "fighter": "Ash's Charizard",
+      "kind": "revision",
+      "prior": [
+        "C10"
+      ],
+      "trigger": "C11",
+      "prediction": "Launching up through the beam's edge escapes the trench",
+      "commit": 1205,
+      "axis": "route",
+      "before": {
+        "belief": "Dragon Tail in the recharge hurts it",
+        "tactic": "Survive until Lance fires again"
+      },
+      "action": "Launch out of the trench through the edge of the beam",
+      "result": "C12",
+      "cost": "The beam grazes him",
+      "alternative": "Brace and take the beam",
+      "after": {
+        "belief": "The trench was a trap for the beam",
+        "tactic": "Rise out of the trench and strike in the recharge"
+      }
+    },
+    {
+      "id": "A-finish",
+      "fighter": "Ash's Charizard",
+      "kind": "exploit",
+      "prior": [
+        "C8"
+      ],
+      "trigger": "C12",
+      "prediction": "A second recharge leaves Dragonite open",
+      "commit": 1280,
+      "axis": "timing",
+      "before": {
+        "belief": "The trench was a trap for the beam",
+        "tactic": "Rise out of the trench and strike in the recharge"
+      },
+      "action": "A final Dragon Tail from above",
+      "result": "C13",
+      "cost": "Uses his last strength",
+      "alternative": "Flamethrower from above",
+      "after": {
+        "belief": "The plan held and Dragonite is beaten",
+        "tactic": "Stand down and salute the rival"
+      }
+    },
+    {
+      "id": "B-yield",
+      "fighter": "Lance's Dragonite",
+      "kind": "revision",
+      "prior": [
+        "C12"
+      ],
+      "trigger": "C13",
+      "prediction": "The battle is decided",
+      "commit": 1350,
+      "axis": "resource",
+      "before": {
+        "belief": "Charizard escaped the trench",
+        "tactic": "Recover before he strikes"
+      },
+      "action": "Lance recalls the fight and thanks Dragonite",
+      "result": "C14",
+      "cost": "Concedes the battle",
+      "alternative": "Send Dragonite back in",
+      "after": {
+        "belief": "Ash's Charizard earned the win",
+        "tactic": "Concede and thank Dragonite"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "bait": "A-bait",
+      "offer": "C6",
+      "response": "C7",
+      "branch": "taken",
+      "follow": "A-strike"
+    }
+  ]
+}

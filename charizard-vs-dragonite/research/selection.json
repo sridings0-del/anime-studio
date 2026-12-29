@@ -1,0 +1,44 @@
+{
+  "schema": "studio-input/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "selection",
+  "next_step": "pilot",
+  "intent": "Test the whole studio workflow with a one-on-one Pokémon battle that the director will compare with the Pokémon anime.",
+  "scope": [
+    "fight",
+    "dialogue",
+    "effects"
+  ],
+  "audience": "The director, judging the result against the Pokémon anime.",
+  "format": {
+    "fps": 24,
+    "aspect": "16:9",
+    "target_frames": 1440,
+    "offset_frames": 0
+  },
+  "story": "Ash's Charizard faces Lance's Dragonite one on one, in Pokémon Journeys after Ash becomes Monarch. The winner is open.",
+  "subjects": [
+    "Ash's Charizard",
+    "Lance's Dragonite"
+  ],
+  "locations": [],
+  "rules": [],
+  "visual_direction": "The Pokémon Journeys anime look. Drafts at 480p, final at 1080p.",
+  "audio_direction": "Ash and Lance call moves in short English lines. Pokémon cries. Original score only.",
+  "continuity": {
+    "mode": "new",
+    "source_id": "",
+    "entry": "",
+    "exit": ""
+  },
+  "references": [],
+  "constraints": [
+    "Director waiver: two agreeing secondary sources from different sites may stand in for an official or primary source in this project.",
+    "Credit ceiling: 3000 Higgsfield credits for the whole project. Every paid run still needs its own quote and approval.",
+    "Fan work, unpublished. Generated Pokémon images and video stay out of the public repo."
+  ],
+  "unknowns": [],
+  "panels": []
+}

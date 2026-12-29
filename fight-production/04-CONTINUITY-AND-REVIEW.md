@@ -6,6 +6,8 @@
 
 For a researched fight, take a copy of 07-Review.md from the [current research pack](../studio/Character-Research.md). Check each change in tactics against the acting fighter’s motive, condition, equipment, ability variant and personal knowledge at that instant. Mark the first frame a new cue could reach the responder. If an edit removes the discovery, repair the cue or revise the response. Track what the audience knows separately. Check the proposed exit against the next protected event or authorised departure.
 
+For [adaptive tactics](Adaptation.md), log each fighter’s last supported belief and the moment it changes. Check what survives the trim. Test a refusal or unchanged response from the same pose. Use the [optional checker](check_adaptation.py) to compare clue timing, trap order and exit states.
+
 For [dynamic battlefield choreography](Battlefield.md), trace each decisive change to the next tactical choice. Compare the original and altered routes. Match any reused fragment to its previous endpoint and new impulse. Use the [optional timeline check](check_battlefield.py) when the timing overlaps.
 
 ## Maintain a scene state ledger

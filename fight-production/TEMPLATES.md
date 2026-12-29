@@ -54,6 +54,16 @@ local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
 ```
 
+### Adaptive exchange
+
+For [combat intelligence](Adaptation.md), use one row per fighter at the decisions that change the exchange. Repeat on the cut with actual evidence. Track the audience reveal separately.
+
+| Fighter and signature | Prior belief and first accessible clue | Prediction and commitment | Changed choice and cost | Rival’s best alternative | Result and revised belief |
+|---|---|---|---|---|---|
+| | | | | | |
+
+For a trap, record the offer, the rational reason to accept, the observable response and the fallback if refused. Rehearse the old tactic from the same starting pose. Identify the earliest frame where the outcomes diverge.
+
 ## B. Render prompt builder
 
 ```text

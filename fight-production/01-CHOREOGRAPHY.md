@@ -17,6 +17,8 @@ A great duel is a visible argument between two fighting styles, not an exchange 
 
 Build the number and length of scenes from this handoff. Each scene changes the conditions of the next one.
 
+Use [combat intelligence and adaptive styles](Adaptation.md) for a learning exchange. Compare the rival accepting the bait with their best alternative from the same entry. Keep the evidence, changed choice and active cost for each fighter in the combat intelligence finding.
+
 When terrain determines a tactic, apply [dynamic battlefield choreography](Battlefield.md). Compare the same exchange with the terrain intact. Show both fighters learning from the change and carry the lost or newly available options forward.
 
 ## Write physical actions first

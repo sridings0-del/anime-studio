@@ -12,7 +12,7 @@ These rules cover how the studio uses generative tools and third-party material,
 ## What goes into a tool
 
 - **Our own material only.** Upload only material the studio made, owns or is licensed to use, and only under the tool's current terms.
-- **Check the terms first.** Read the provider's terms on input rights, output rights and training before uploading project material, and record the date checked in the project. Netflix prefers tools that don't train on your inputs [2].
+- **Approved tools.** The director approved every tool for project material on 2026-12-29. A provider's terms still decide how the output may be used, so the rights review before publishing checks them.
 - **People.** Use no personal data, and no real person's likeness or voice, without written consent. Netflix needs approval for both [2].
 - **Third-party work.** Use no third-party images, footage, music or characters as references unless they are licensed or the owner allows the use. Research studies stay outside creative inputs.
 - **Secrets.** Never put credentials or signed URLs in prompts, files or handoffs.
@@ -55,7 +55,6 @@ The director signs `rights` and `ai_disclosure` in the delivery record. Publishi
 
 ## Decisions for the director
 
-- Which tools are approved for project material, after their terms are checked.
 - The standard disclosure line.
 - The fan-work rule.
 

@@ -14,6 +14,8 @@ Apply [pre-production](studio/Pre-Production.md) before paid work. When the curr
 
 For material effects, use [effects animation and compositing](studio/vfx/README.md). After applicable design review, plan recurring behaviour before boards, mark cues at layout and verify the selected result before picture lock. Keep observed timings separate from plans. Use only relevant roles. Keep source studies outside creative inputs.
 
+Keep each project's [design pack and colour design](studio/design/README.md). Before paid work, its design pack must pass `check_pack.py --ready`. Attach only locked design items to prompts. Run the colour check on selected takes and before picture lock.
+
 Before any upload or publication, run the [delivery check](studio/Delivery.md) on the actual export. A named reviewer signs off what needs eyes and ears. A delivery pass covers that exact file only and grants no publishing authority.
 
 A prior approval cannot authorise a new expense or release. Quote and obtain explicit approval for new paid work. Respect rights, platform safeguards and separate publication authority.

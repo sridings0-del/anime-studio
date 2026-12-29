@@ -6,6 +6,8 @@
 
 For a researched fight, use the [character and canon brief](../studio/Character-Research.md) and current review sheet. For every sound that changes a decision, mark its source, who could hear it and the first plausible response. Keep audience-only music separate from sounds available to the participants. Check the edit, dialogue, graphics, captions and ability cues for premature reveals or details from another era. Recheck the protected exit after the last cut.
 
+For [performance under pressure](Psychology.md), carry the breath phase across the edit. Try thinning the score under a withheld reply. Keep foot friction and cloth in time with the decision. Confirm whether any breath is close enough to be heard by the rival and avoid announcing recovery ahead of the movement.
+
 For [a learned cue](Adaptation.md), distinguish a sound the fighter can hear from a score accent heard only by the audience. Let the same preparation sound familiar. Delay any new payoff accent until the decisive change is meant to be known. Check that a withheld clue survives the mix.
 
 ## Start with the locked picture

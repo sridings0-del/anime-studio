@@ -1,0 +1,37 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "total_frames": 0,
+  "design_ref": "",
+  "performances": [
+    {
+      "fighter": "",
+      "stakes": "",
+      "baseline": "",
+      "entry": {"feeling": "", "carry": ""},
+      "turns": [
+        {
+          "decision": "",
+          "before": {"feeling": "", "carry": ""},
+          "after": {"feeling": "", "carry": ""},
+          "pressure": "",
+          "impulse": "",
+          "display": "",
+          "face": "",
+          "face_frame": null,
+          "body": "",
+          "body_frame": null,
+          "tell": "",
+          "response": "",
+          "alternative": ""
+        }
+      ],
+      "exit": {"feeling": "", "carry": ""}
+    }
+  ]
+}

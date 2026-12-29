@@ -6,6 +6,8 @@
 
 A director brief, beat sheet and continuity map are source of truth. The render prompt is a compressed executable description of the scene, not an essay on fight theory. It should name things that can be drawn, staged, heard or checked. Never ask the video model to invent the missing choreography.
 
+For [a change of nerve](Psychology.md), write one trigger, an eyeline shift, the change in tempo or weight and the resulting action. Give the rejected branch and the private motive to the director. End the clip with the remaining physical sign of strain.
+
 For [adaptive tactics](Adaptation.md), write the repeated movement, the rival’s visible commitment and the one change that exploits it. Preserve the new response in continuations. Keep predictions and alternate endings in the brief.
 
 For [terrain-driven action](Battlefield.md), include the visible cause, the opponent’s clue, the counter and the changed exit. A later use of debris begins at its verified resting place. Supply the current damaged layout for a continuation.

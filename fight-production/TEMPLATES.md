@@ -54,6 +54,22 @@ local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
 ```
 
+### Emotional turn
+
+Use [combat psychology](Psychology.md) where pressure changes a choice. Repeat for the other fighter. Keep a separate observation card for the actual cut.
+
+```text
+Project / unit / revision / source step / picture / planned or observed / fps
+Fighter / goal at risk / normal expression and movement / incoming strain
+Trigger and first accessible frame / private feeling / impulse / intended display
+Face frame and gaze change / body frame and weight or rhythm change / hidden channel
+Decision ID and commitment frame / ordinary choice / new tactic / cost
+What the viewer sees / what the rival can detect and when / their possible misread
+Real reply or refusal / strongest alternative / result and frame
+Outgoing feeling / breath, guard, residual effort and ground / next verified entry
+Muted read / evidence after edit / uncertain details / correction to retest
+```
+
 ### Adaptive exchange
 
 For [combat intelligence](Adaptation.md), use one row per fighter at the decisions that change the exchange. Repeat on the cut with actual evidence. Track the audience reveal separately.

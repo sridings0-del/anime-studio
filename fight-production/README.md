@@ -11,6 +11,7 @@ Read [AGENTS.md](AGENTS.md) first. For an identified pair, complete [character a
 | File | Question it answers |
 |---|---|
 | [01 — Choreography](01-CHOREOGRAPHY.md) | How do we make a fight intelligent, fast, emotionally meaningful and replayable? |
+| [Combat psychology and emotional escalation](Psychology.md) | What changes in the face, movement and next decision as pressure rises? What can the rival see? |
 | [Combat intelligence and adaptive styles](Adaptation.md) | What has each fighter learned, what can they bait and how can the opponent answer? |
 | [Dynamic battlefield choreography](Battlefield.md) | How can each fighter exploit broken cover, redirect debris or adapt to lost ground? |
 | [02 — Cinematography](02-CINEMATOGRAPHY.md) | How do we stage and shoot readable, dynamic anime action without fixed screen sides? |

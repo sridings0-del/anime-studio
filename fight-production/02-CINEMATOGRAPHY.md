@@ -28,6 +28,8 @@ A camera change must reveal a new threat, direction, tactical cue, consequence, 
 | Tight impact shot | Climax, contact, new power or reaction | Hold long enough to see impact, not long enough to stall. |
 | Neutral wide/three-quarter | Several moves in one legible view or new axis | A valuable deliberate choice; don't use as the default for the whole fight. |
 
+For [emotional escalation](Psychology.md), establish what the eyes are tracking before moving closer. Hold the change from one expression to the next. Rejoin the moving opponent in time to see both supports and the choice. Keep the critical gesture legible on a small screen.
+
 For [a repeated cue](Adaptation.md), match enough of the original view to recognise the preparation. Hold the changed response in relation to its target. Check the sightline from the reacting fighter’s position separately. A spectator close-up alone cannot give a fighter that knowledge.
 
 ## Cut and animate for force

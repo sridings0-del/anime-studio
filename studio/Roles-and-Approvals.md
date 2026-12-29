@@ -44,7 +44,7 @@ Change a module only through its owner or the director. Leave a note for the own
 | Module | Owner | Status |
 |---|---|---|
 | `studio/vfx/` (effects and compositing) | Astra | Stated by the director |
-| `studio/Delivery.md` and `delivery.py`, `studio/design/`, `studio/production/` | Kiro | Built by Kiro on 2026-12-29. Owner proposed. |
+| `studio/Delivery.md` and `delivery.py`, `studio/design/`, `studio/production/`, `studio/sound/`, `studio/Roles-and-Approvals.md` | Kiro | Built by Kiro on 2026-12-29. Owner proposed. |
 | Studio core: handoff, research, combat review, carryover, pre-production, rehearsal | Not assigned | Director to assign |
 | `fight-production/` | Not assigned | Director to assign |
 | `ren-vs-mara/` | Not assigned | Director to assign |

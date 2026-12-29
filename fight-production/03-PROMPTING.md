@@ -6,6 +6,8 @@
 
 A director brief, beat sheet and continuity map are source of truth. The render prompt is a compressed executable description of the scene, not an essay on fight theory. It should name things that can be drawn, staged, heard or checked. Never ask the video model to invent the missing choreography.
 
+For [terrain-driven action](Battlefield.md), include the visible cause, the opponent’s clue, the counter and the changed exit. A later use of debris begins at its verified resting place. Supply the current damaged layout for a continuation.
+
 ### Render prompt order
 
 1. **Look and timing:** medium/style, lighting, palette, exact runtime, real-time action, dialogue/music policy. Avoid contradictory speed language.

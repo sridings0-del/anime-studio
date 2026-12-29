@@ -17,6 +17,8 @@ A great duel is a visible argument between two fighting styles, not an exchange 
 
 Build the number and length of scenes from this handoff. Each scene changes the conditions of the next one.
 
+When terrain determines a tactic, apply [dynamic battlefield choreography](Battlefield.md). Compare the same exchange with the terrain intact. Show both fighters learning from the change and carry the lost or newly available options forward.
+
 ## Write physical actions first
 
 Draft at least four options for the hard exchange: exploit a repeated defence; use a landmark; bait an ability; sacrifice a small win for a larger one. Use the same blocking for comparison. Choose the most legible, surprising option that respects the rules.

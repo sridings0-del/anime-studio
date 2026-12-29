@@ -1,0 +1,32 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "total_frames": 0,
+  "cuts": [],
+  "fighters": [],
+  "initial": {},
+  "beats": [
+    {
+      "id": "",
+      "actor": "",
+      "goal": "",
+      "after": "",
+      "seen": null,
+      "tell": "",
+      "commit": null,
+      "requires": {},
+      "result": null,
+      "cue_id": "",
+      "changes": {},
+      "cost": "",
+      "reply": ""
+    }
+  ],
+  "moves": [],
+  "expected_exit": {}
+}

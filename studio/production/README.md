@@ -80,18 +80,30 @@ Every selected shot passes four checks, in order. Stop at the first failure and 
 - **Tracked jobs.** With `--tracker`, every spent job must appear in the tracker for the same unit.
 - **Approvals.** An approval covers only its own quote. A recorded approval never authorises new work.
 
+## Metrics and reviews
+
+`report.py` prints, for each unit:
+- the paid pilot and take jobs;
+- net credits and credits per finished second, given the ledger and each locked unit's length;
+- retakes raised, counted from the tracker's committed history, and how many per finished minute;
+- checks passed first time, meaning approved checks that never went to retake;
+- the oldest review still waiting.
+
+After each locked unit, and monthly while a project runs, run the report. Compare it with earlier units, and record what changed, with the evidence, in the [lessons log](../../fight-production/06-LESSONS-AND-SOURCES.md). MAPPA's CGI division files monthly reports and works to analyse and improve its processes [1]. Commit the tracker whenever a status changes, because the retake counts come from its history.
+
 ## Commands
 
-You need Python 3.11. Both tools use only the standard library.
+You need Python 3.11. The tools use only the standard library, and the report also needs git.
 
 ```
 python studio/production/check_tracker.py PROJECT/Tracker.csv [--expect PROJECT_ID] [--retakes]
 python studio/production/check_ledger.py PROJECT/Ledger.csv [--expect PROJECT_ID] [--tracker PROJECT/Tracker.csv]
+python studio/production/report.py PROJECT/Tracker.csv [--ledger PROJECT/Ledger.csv] [--seconds UNIT=SECONDS ...]
 ```
 
 ## Sources
 
-1. MAPPA, [COMPANY](https://www.mappa.co.jp/company/). Production lines and what they own.
+1. MAPPA, [COMPANY](https://www.mappa.co.jp/company/). Production lines and what they own, and the CGI division's monthly reports and process analysis.
 2. MAPPA, [RECRUIT](https://www.mappa.co.jp/recruit/), and Autodesk, [Flow Production Tracking](https://area.autodesk.jp/product/flow-production-tracking/about/). Cut progress, schedules, review and approval.
 3. CGWire, [Kitsu documentation](https://kitsu.cg-wire.com/). Shots, assets and task statuses.
 4. Association of Japanese Animations, [A Manual for TV Anime Series Production Assistants](https://aja.gr.jp/download/%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E5%88%B6%E4%BD%9C%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B-%E5%88%B6%E4%BD%9C%E9%80%B2%E8%A1%8C%E3%81%AE%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2), through [GIGAZINE's summary](https://gigazine.net/news/20200813-anime-production-assistant-manual/) of its chapters.

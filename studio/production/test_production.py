@@ -197,6 +197,42 @@ class LedgerTests(unittest.TestCase):
         write(tracker, check_tracker.FIELDS, [task("scene-1", "", "generate", "review", job_id="a1;a2;a3;a4")])
         self.run_check(tracker=tracker)
 
+    def test_report_counts_retakes_from_git_history(self):
+        import report
+        repo = self.root / "repo"
+        repo.mkdir()
+        git = ["git", "-C", str(repo), "-c", "user.name=test", "-c", "user.email=test@example.com"]
+        subprocess.run(git + ["init", "-q"], check=True)
+        tracker, ledger = repo / "Tracker.csv", repo / "Ledger.csv"
+        base = [task("scene-1", "", "pilot", "review", job_id="a1", updated_on="2026-12-20"),
+                task("scene-1", "", "generate", "approved", job_id="a2;a3;a4")]
+        versions = [
+            base + [task("scene-1", "s1", "check-motion", "retake", priority="high", fix="splice", notes="flash")],
+            base + [task("scene-1", "s1", "check-motion", "approved")],
+            base + [task("scene-1", "s1", "check-motion", "retake", priority="low", fix="trim", notes="long"),
+                    task("scene-1", "s2", "check-motion", "approved")],
+        ]
+        for rows in versions:
+            write(tracker, check_tracker.FIELDS, rows)
+            subprocess.run(git + ["add", "Tracker.csv"], check=True)
+            subprocess.run(git + ["commit", "-q", "-m", "status"], check=True)
+        write(tracker, check_tracker.FIELDS, base + [task("scene-1", "s1", "check-motion", "approved"),
+                                                     task("scene-1", "s2", "check-motion", "approved")])
+        money = [dict(r, job_id="a1;a2;a3;a4") if r["kind"] == "spend" else r for r in self.rows]
+        write(ledger, check_ledger.FIELDS, money)
+        [m] = report.report(tracker, ledger, {"scene-1": 40.0}, today=__import__("datetime").date(2026, 12, 29))
+        self.assertEqual((m["pilot_jobs"], m["take_jobs"], m["spend"], m["credits_per_second"]),
+                         (1, 3, Decimal(120), Decimal("3.00")))
+        self.assertEqual((m["retakes"], m["retakes_per_minute"], m["open_retakes"]), (2, 3.0, 0))
+        self.assertEqual((m["first_pass"], m["oldest_review_days"]), ((1, 2), 9))
+        with self.assertRaisesRegex(ValueError, "no tracker rows for scene-9"):
+            report.report(tracker, None, {"scene-9": 10.0})
+        out = subprocess.run([sys.executable, "-B", str(HERE / "report.py"), str(tracker), "--ledger", str(ledger),
+                              "--seconds", "scene-1=40"], capture_output=True, text=True)
+        self.assertEqual(out.returncode, 0, out.stderr)
+        self.assertIn("3.00 credits per finished second", out.stdout)
+        self.assertIn("2 retakes raised (3.0 a minute)", out.stdout)
+
     def test_command_line(self):
         path = write(self.root / "Ledger.csv", check_ledger.FIELDS, self.rows)
         out = subprocess.run([sys.executable, "-B", str(HERE / "check_ledger.py"), str(path)],

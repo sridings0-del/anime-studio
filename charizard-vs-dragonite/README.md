@@ -16,6 +16,7 @@
 2. **Format:** about 60 s, 16:9, 24 fps, for YouTube. Ash and Lance are on screen and call moves in short English lines.
 3. **Resolution:** draft at 480p, final at 1080p. Credit ceiling not yet given.
 4. **Rights and storage:** the film stays unpublished. Text lives in the repo. Generated Pokémon images and video stay out of the public repo.
+5. **Design references (2026-12-29):** the director supplied the design references. They are Lance's *Let's Go* concept art, Ash's *Journeys* key art, two Charizard images, a Dragonite model sheet and two anime frames of Professor Oak's Laboratory. These are third-party images, used by the director's decision for this unpublished test only. The uploaded files live in the Higgsfield account.
 
 ## Holds
 

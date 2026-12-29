@@ -2,7 +2,7 @@
 
 A row is one design item, such as a character turnaround, a prop view or a location plan.
 A locked item is frozen: its file must still match the recorded SHA-256. With --ready,
-every asset needs each required item locked, or waived with a reason, before paid work.
+every asset needs each required item locked, or waived with a reason, before paid shot work.
 """
 import argparse
 import csv
@@ -155,7 +155,7 @@ def main():
     print(f"Structure OK. {len(kinds)} assets; {count['locked']} locked, {count['waived']} waived, "
           f"{count['draft']} draft and {count['superseded']} superseded items. Every locked file matches.")
     if missing:
-        print("Not ready for paid work. Lock or waive: " + "; ".join(missing) + ".")
+        print("Not ready for paid shot work. Lock or waive: " + "; ".join(missing) + ".")
     else:
         print("Every required item is locked or waived.")
     print("No likeness, rights, prompt or spend was verified.")

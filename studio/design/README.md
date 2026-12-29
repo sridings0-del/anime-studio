@@ -8,7 +8,8 @@ Every project keeps one design pack and one colour design. Together they are the
 
 | Stage | Check |
 |---|---|
-| Before paid work | `check_pack.py --ready` passes, and every lighting the scene uses has colour targets |
+| Designing the items | Quote and approve the design sheets themselves first. This gate can't apply to them. |
+| Before paid shot work (pilots and takes) | `check_pack.py --ready` passes, and every lighting the scene uses has colour targets |
 | Writing prompts | Attach locked items only, and quote their `model_ref` IDs |
 | Selecting takes, and before picture lock | `check_colour.py check` on the selected take or the edit |
 | After a regrade, re-render or new design version | Check again |

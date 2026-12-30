@@ -26,6 +26,8 @@ Invented premise or departure, protected exit and open decisions:
 Before committing to an answer, identify the first cue the defender can perceive.
 Do not rely on excluded variants, knowledge of the future or an unverified claim.
 
+For the critical strike, trace the chain from the floor to the contact surface.
+Give a hit, block and miss separate recoveries. Select one for the shot.
 For each fighter, write the movement card below. Rehearse the same threat
 with both performers. Show what survives when their best route is denied.
 
@@ -55,6 +57,23 @@ intentional crossing shown; re-establish geography. Show contact and consequence
 6. Deliver a complete timed scene plan plus minimal pilot proposal for hardest exchange:
 local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
+```
+
+### Strike mechanics
+
+Use [the physical pass](Mechanics.md) for the exchange that changes the next choice. Keep measured evidence and proposed drawings separate.
+
+```text
+Project / unit / revision / source step / picture / timing basis / fps
+Strike and decision ID / performer / receiver or prop / signature to keep
+Loaded support and world mark / weight path / free hand / surface condition
+Launch and commit frame / pelvis line / shoulder line / acceleration and arc
+First surface or closest gap / frame and direction / compression or clear air
+Receiver preparation / first reactive movement / support and resulting travel
+What carries through / pivot, catch or skid / effort lost or retained
+First usable action and frame for each side / evidence the rival can perceive
+FX, material and foot cues / last moving part / state and wait at the next cut
+Observed issue / smallest repair / adjacent actions and alternate angle checked
 ```
 
 ### Movement card

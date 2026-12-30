@@ -8,6 +8,8 @@ Use this pass where exertion or damage changes a choice, from the timed proposal
 
 Use the [movement card](Movement.md) to decide what this person will spend first and what habit they will defend. Test the replacement movement against remaining function. A preserved signature can be a rhythm or reset even when the original technique is lost.
 
+Compare each reset with the [physical recovery](Mechanics.md) the drawing requires. If the next effort needs a later plant, use the later availability and pass the remaining delay through the cut. A single recovery interval can satisfy both limits when they overlap. Avoid charging it twice.
+
 ## Direct the exchange
 
 1. **Show the baseline in motion.** For each fighter choose a signature action. Mark which side initiates, where weight lands, how far the action travels, when breath releases, how much the target moves and how soon the guard returns. Give the opponent a different rhythm and limit.

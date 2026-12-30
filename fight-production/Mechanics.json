@@ -1,0 +1,33 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "total_frames": 0,
+  "design_ref": "",
+  "strikes": [
+    {
+      "id": "", "actor": "", "receiver": "", "decision": "", "outcome": "",
+      "load": null, "commit": null, "encounter": null, "follow": null, "ready": null,
+      "response": null, "receiver_ready": null, "impact": null,
+      "support": "", "drive": "", "balance": "", "follow_through": "",
+      "absorption": "", "recovery": "", "evidence": "",
+      "measurements": {
+        "links": [null, null], "link_error": null, "pin_error": null,
+        "tip_radius": null, "target_radius": null, "guard_radius": null,
+        "contact_error": null, "compression": null
+      },
+      "pins": [{"point": "left", "first": null, "last": null}],
+      "samples": [
+        {
+          "frame": null, "left": [], "right": [], "hip": [],
+          "pelvis_deg": null, "chest_deg": null,
+          "root": [], "joint": [], "tip": [], "target": [], "guard": null
+        }
+      ]
+    }
+  ]
+}

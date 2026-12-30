@@ -6,6 +6,8 @@
 
 For a short cut use the [one-card version](TEMPLATES.md#movement-card). The action director prepares the cards. Detailed timing tools below are optional. Use the existing research and six combat findings. Keep character choices in the current production.
 
+Test the preferred sequence against [body mechanics](Mechanics.md). Track the supporting foot and trunk through the first miss. If the return consumes the intended second accent, keep the fighter’s characteristic route or guard and show the lost opportunity.
+
 ## 1. Find the person in the movement
 
 Start each fighter independently during [character research](../studio/Character-Research.md). Check the selected version, training, body, equipment, objective, injuries and circumstances. Seek an ordinary exchange, a failed attempt and a response under stress. Prefer comparable tasks. Mark the exact source and moment, who saw it and contrary evidence. A single spectacular exception is weak evidence of a habit.

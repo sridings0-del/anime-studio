@@ -6,6 +6,8 @@
 
 A director brief, beat sheet and continuity map are source of truth. The render prompt is a compressed executable description of the scene, not an essay on fight theory. It should name things that can be drawn, staged, heard or checked. Never ask the video model to invent the missing choreography.
 
+For [a physical strike](Mechanics.md), write a short sequence of visible changes. Identify the planted marker, how the torso turns, the active limb’s path, which surface takes the effort or clears it, what continues moving and where the actor catches their weight. Describe a separate reaction for the receiver. Pick one outcome per prompt.
+
 For [combat identity](Movement.md), assign each named performer their own step, guard and release rhythm. Replace a style adjective with the movement the viewer should see. Describe which expected action is lost and how that fighter exits. Carry the current supporting side into the next prompt.
 
 For [fatigue or injury](Condition.md), put the incoming breath, anatomical side and unavailable movement in the continuity brief. Translate them into a visible compensation, reduced result and exact outgoing pose. Keep reserve numbers outside the render text unless the current story calls for a display.

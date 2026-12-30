@@ -18,6 +18,8 @@ Use this method when a fighter learns, deceives, exploits a limitation or change
 
 Before choosing the best response, test it against [the responder’s current condition](Condition.md). A fighter can read a pattern correctly and still lack the grip, step or recovery time to counter. Give the opponent a visible failed use or delay to read before they act on that limitation.
 
+Check the counter against [both bodies in motion](Mechanics.md). A visible overrun can give away a turn, yet the observer may still be taking the load on a guard. Record the earliest usable response alongside the moment of recognition.
+
 ## 1. Keep the fighter recognisable
 
 Start with each [movement card](Movement.md). Distinguish what the opponent can learn from the public tell and what belongs only to the performer. A deliberate break in rhythm should pay off the earlier spacing or cost the fighter a familiar exit.

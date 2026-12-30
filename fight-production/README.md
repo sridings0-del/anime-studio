@@ -11,6 +11,7 @@ Read [AGENTS.md](AGENTS.md) first. For an identified pair, complete [character a
 | File | Question it answers |
 |---|---|
 | [01 — Choreography](01-CHOREOGRAPHY.md) | How do we make a fight intelligent, fast, emotionally meaningful and replayable? |
+| [Body mechanics and kinetic chain animation](Mechanics.md) | Where does the strike get its motion, what absorbs it and how does each side recover? |
 | [Combat identity and signature movement](Movement.md) | Whose step, defence and combination is this? What survives pressure, exhaustion or injury? |
 | [Fatigue, injury and physical deterioration](Condition.md) | What can each fighter still do, how soon and at what cost? What changes in their tactics and expression? |
 | [Combat psychology and emotional escalation](Psychology.md) | What changes in the face, movement and next decision as pressure rises? What can the rival see? |

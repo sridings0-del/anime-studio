@@ -17,6 +17,8 @@ A great duel is a visible argument between two fighting styles, not an exchange 
 
 Build the number and length of scenes from this handoff. Each scene changes the conditions of the next one.
 
+Trace the [kinetic chain](Mechanics.md) through a consequential strike. Give the drive a support, draw the changing hip and shoulder angles and vary the tip spacing. Compare contact, interception and a clear miss from one launch. Choose the ending that earns the next opening, including the recovery required on both sides.
+
 Use [character-specific movement](Movement.md) to solve the same threat independently for each fighter. Stage the preferred combination, an interruption and the choice after a miss. Keep a recognisable part of the original movement when the fighter is forced to change.
 
 For [progressive fatigue and injury](Condition.md), stage one familiar action early and repeat it under pressure. Preserve its identity while changing the preparation, usable range or recovery. Show the alternative the fighter can still perform and what they must give up to do it.

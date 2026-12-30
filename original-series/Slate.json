@@ -1,0 +1,91 @@
+{
+  "schema": "studio-input/v1",
+  "project_id": "original-series",
+  "unit_id": "slate",
+  "revision": "r1",
+  "source_step": "director-shortlist",
+  "next_step": "world-development",
+  "intent": "Preserve the six independent starting ideas and the director’s shortlist so each can be developed from its own source.",
+  "scope": [
+    "editorial-selection"
+  ],
+  "audience": "",
+  "format": {
+    "fps": null,
+    "aspect": "",
+    "target_frames": null,
+    "offset_frames": null
+  },
+  "story": "The Funeral Schools leads. Children of the Truce and Seven Years in the First Round are the two other finalists. The remaining three pitches are available for future selection.",
+  "subjects": [
+    "The Funeral Schools",
+    "Children of the Truce",
+    "Seven Years in the First Round",
+    "Moult Season",
+    "Quake Money",
+    "The God of Row Z"
+  ],
+  "locations": [],
+  "rules": [],
+  "visual_direction": "",
+  "audio_direction": "",
+  "continuity": {
+    "mode": "new",
+    "source_id": "",
+    "entry": "",
+    "exit": ""
+  },
+  "references": [
+    {
+      "project_id": "original-series",
+      "id": "the-funeral-schools",
+      "role": "lead",
+      "locator": "pitches/the-funeral-schools.md",
+      "revision": "r1"
+    },
+    {
+      "project_id": "original-series",
+      "id": "children-of-the-truce",
+      "role": "second",
+      "locator": "pitches/children-of-the-truce.md",
+      "revision": "r1"
+    },
+    {
+      "project_id": "original-series",
+      "id": "seven-years-in-the-first-round",
+      "role": "third",
+      "locator": "pitches/seven-years-in-the-first-round.md",
+      "revision": "r1"
+    },
+    {
+      "project_id": "original-series",
+      "id": "moult-season",
+      "role": "reserve",
+      "locator": "pitches/moult-season.md",
+      "revision": "r1"
+    },
+    {
+      "project_id": "original-series",
+      "id": "quake-money",
+      "role": "reserve",
+      "locator": "pitches/quake-money.md",
+      "revision": "r1"
+    },
+    {
+      "project_id": "original-series",
+      "id": "the-god-of-row-z",
+      "role": "reserve",
+      "locator": "pitches/the-god-of-row-z.md",
+      "revision": "r1"
+    }
+  ],
+  "constraints": [
+    "Develop the lead as an original supernatural series with meaningful powers beyond close combat.",
+    "The director will review the writing before art prompts. An art review follows before final approval.",
+    "A pitch is a separate starting point. Create a new project identity when developing it."
+  ],
+  "unknowns": [
+    "Final series decision and visual direction remain open."
+  ],
+  "panels": []
+}

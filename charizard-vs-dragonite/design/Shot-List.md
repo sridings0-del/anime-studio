@@ -23,7 +23,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r1. Built from [beat p
 
 **Fight cards (2026-12-30).** [Fight-Cards.md](Fight-Cards.md) holds each fighter's movement, condition and acting, and the strike mechanics for Body Press and Dragon Tail. The prompts carry only what shows on screen: Charizard's turn-and-spin and climb, Dragonite's planted stance and its tucked right arm after shot 10, and the low tail flame after shot 12.
 
-**Ash's Pokémon (2026-12-30).** The director chose Pikachu, Lucario and Greninja. Pikachu rides on Ash's left shoulder in every shot with Ash. Lucario and Greninja watch from the field's west edge, south of the lab and clear of the beam lane. They appear in shot 1 and in the closing wide of shot 15, and every other shot frames them out. None of them fights.
+**Ash's Pokémon (2026-12-30).** The director chose Pikachu, Lucario and Greninja. Pikachu rides on Ash's left shoulder in every shot with Ash. Lucario and Greninja watch from the field's west edge, south of the lab and clear of the beam lane. They appear in shot 1 only, so clip 2's reference sheet carries just the five fighters and trainers; every other shot frames them out. None of them fights.
 
 | Shot | Film time (s) | Frames | Beat | What the viewer sees first | Action and attack count | Camera | Sound | Reason to cut |
 |---|---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r1. Built from [beat p
 | 12 | 43.0–48.0 | 1032–1151 | B8 | Dragonite bracing at the trench's edge | **Attack 9:** Body Press, led by Dragonite's left shoulder, clips Charizard. His tail flame gutters low and stays low. | Low in the trench, looking up | Impact, the flame sputtering | Light gathers at Dragonite's mouth |
 | 13 | 48.0–53.0 | 1152–1271 | B9 | Light gathering, very close | Lance: "Hyper Beam." **Attack 10:** Dragonite fires north down the trench. Charizard launches straight up out of it through the edge of the beam, which grazes him. | Close on Dragonite (13a), then over Lance's shoulder looking west as Charizard rises (13b) | Charge whine, beam, Charizard's roar | Dragonite freezes again |
 | 14 | 53.0–56.0 | 1272–1343 | B10 | Charizard high above the frozen Dragonite | Ash: "Finish it, Dragon Tail!" **Attack 11:** the tail comes down. Dragonite falls on its back and can't battle. Charizard lands heavily, with no climb after. | High, looking down, steady through the contact | Whoosh, decisive impact, then a held silence | Dragonite lands on its back |
-| 15 | 56.0–60.0 | 1344–1439 | B11 | Lance kneeling beside Dragonite | Lance thanks Dragonite, shakes Ash's hand and smiles. Charizard roars a flame at the sky. Lucario and Greninja watch from the west edge in the closing wide. | Mid two-shot, then a wide of the ranch | Soft score, the roar | End |
+| 15 | 56.0–60.0 | 1344–1439 | B11 | Lance kneeling beside Dragonite | Lance thanks Dragonite, shakes Ash's hand and smiles. Charizard roars a flame at the sky. | Mid two-shot, then a wide of the ranch | Soft score, the roar | End |
 
 **Counts.** 11 attacks, matching the beat plan and the combat review. The first committed threat is at 6.0 s in shot 3. The beat plan put it at 5.0 s, because shot 2 needs Lance's line. The review allows 1 s of board drift. Recount at the animatic.
 

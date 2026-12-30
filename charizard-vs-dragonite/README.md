@@ -28,12 +28,13 @@
    The director made three of the sheets himself after the platform refused them twice. He removed the rejected files from this PC and from Higgsfield.
 
 8. **Location plan (2026-12-30):** the director locked [plan v3](design/boards/location-plan-v3.png), so the design pack now passes `check_pack.py --ready`.
-9. **Ash's Pokémon (2026-12-30):** the director chose Pikachu, Lucario and Greninja and added their images to Higgsfield: his own Gemini sheet for Pikachu, and anime model sheets for Lucario and Greninja (third-party images, as in decision 5). All three are locked in the design pack and assigned to their Elements. Pikachu rides on Ash's shoulder. Lucario and Greninja watch from the field's west edge in shots 1 and 15.
+9. **Ash's Pokémon (2026-12-30):** the director chose Pikachu, Lucario and Greninja and added their images to Higgsfield: his own Gemini sheet for Pikachu, and anime model sheets for Lucario and Greninja (third-party images, as in decision 5). All three are locked in the design pack and assigned to their Elements. Pikachu rides on Ash's shoulder. Lucario and Greninja watch from the field's west edge in shot 1.
 
 10. **Greninja (2026-12-30):** the director keeps it for now, a knowing departure from canon (Workflow-Findings 25).
 11. **New fight rules (2026-12-30):** the director chose to apply the four fight modules added on GitHub (movement, body mechanics, condition and psychology) before the drafts. See the [fight cards](design/Fight-Cards.md).
 
 ## Holds
 
+- **Draft route.** Higgsfield's safety system refused both opening reference sheets on 2026-12-30 and refunded them (Workflow-Findings 29). The drafts wait for the director to choose a route.
 - **1080p finalise.** Quote L3 (155 credits) needs its own approval after the drafts.
 Research: [research/sources.md](research/sources.md) and [research/pack](research/pack). Test findings: [Workflow-Findings.md](Workflow-Findings.md).

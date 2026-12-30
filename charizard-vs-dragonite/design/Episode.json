@@ -1,0 +1,135 @@
+{
+  "target_ms": 60000,
+  "settings": {
+    "model": "kling_4_5_preview",
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "run_id": "anime_studio-E_8II2DQhRJ65jF3-ffWyeXYDzYcegLfC",
+    "language": "English",
+    "sound": "on"
+  },
+  "shared": {
+    "ash": "ASH (left column, Ash's row): red-and-white cap, blue vest, white shirt, green backpack; an eager voice.",
+    "pikachu": "PIKACHU (left column, Pikachu's row): rides on Ash's left shoulder.",
+    "charizard": "CHARIZARD (left column, Charizard's row): orange winged dragon, cream belly, teal wing undersides, tail flame always lit.",
+    "lucario": "LUCARIO (left column, Lucario's row): watches from beside the lab.",
+    "greninja": "GRENINJA (left column, Greninja's row): watches from beside the lab.",
+    "lance": "LANCE (left column, Lance's row): spiky red hair, navy gold-trimmed cape, red jacket; a confident, warm voice.",
+    "dragonite": "DRAGONITE (left column, Dragonite's row): big tan dragon, cream belly, small teal wings, two antennae.",
+    "light": "Morning sun throughout: clear sky.",
+    "look": "Hand-drawn 2D anime, with the character designs of the sheet: clean thin digital line, flat cel colour with one hard shadow, bright saturated sky and crisp sunlight; fast moves drawn with smears and speed lines. Green grass, blue stream, white lab; fire is flat orange shapes, wind white curves. No text, subtitles or captions. No glow, bloom or lens flares, no flash frames."
+  },
+  "scenes": [
+    {
+      "id": "clip1",
+      "ms": 30000,
+      "source_ms": 31000,
+      "action": "Lance challenges Ash; fire, wind and blows until a Body Press teaches Charizard to wait.",
+      "entry": {
+        "charizard": "fresh",
+        "dragonite": "arriving",
+        "ground": "clean"
+      },
+      "exit": {
+        "charizard": "circling",
+        "dragonite": "unhurt",
+        "ground": "torn"
+      },
+      "after": [],
+      "sheet": "sheet1",
+      "prompt": [
+        "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only voices, breathing and sound effects. Birds, wind, deep wingbeats, roaring fire, a howling vortex, heavy impacts; silence while Charizard circles.",
+        "",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a reference sheet. Left column: the characters in rows, each with front, back and face views. Right side: the empty ranch behind the lab. The sheet is silent: no voice is heard until the film has started. Hold it for an instant, then hard cut to the film, full frame; never show the sheet or its panels again.",
+        "",
+        "31-second hand-drawn anime film fight scene: on the ranch behind Professor Oak's lab, Lance lands on Dragonite to challenge Ash, and Charizard trades fire, wind and blows until a Body Press slams him down and he takes to the sky to wait.",
+        "",
+        "CHARACTERS. {ash} {pikachu} {charizard} {lucario} {greninja} {lance} {dragonite} No blood. Damage stays once done. Nobody else anywhere.",
+        "",
+        "EDITING. 11 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. Screen direction kept across cuts: Charizard attacks left to right, Dragonite the other way. {light}",
+        "",
+        "LOOK. {look}",
+        "",
+        "SHOTS.",
+        "1 (0-3.5s) Hard cut from the sheet straight into STEEP HIGH ANGLE WIDE, slow PUSH-IN: morning on the ranch, the lab and windmill on the left, the stream and footbridge on the right. Ash, Pikachu and Charizard stand in the field, Lucario and Greninja by the lab. A huge winged shadow sweeps the grass and every head snaps up.",
+        "2 (3.5-6.5s) LOW ANGLE MEDIUM two-shot past Ash's shoulder, CRANE DOWN: Dragonite lands hard on the far side, Lance on its back; he slides down and grins. LANCE: \"Congratulations, Monarch. One battle, one Pokemon?\" Charizard stamps forward beside Ash and glares.",
+        "3 (6.5-7.7s) CLOSE on Ash, Pikachu on his shoulder, PUSH-IN: he thrusts his arm forward. ASH: \"Flamethrower!\" Cut on the pointing hand.",
+        "4 (7.7-10.5s) OVER-THE-SHOULDER past Charizard, fast PUSH-IN: his head draws back, his chest swells and a thick stream of fire blasts across the field into Dragonite's chest. Dragonite stands planted and takes it, barely marked. Cut on the dying flame.",
+        "5 (10.5-11.7s) CLOSE on Lance beside Dragonite, LOCKED: he lifts two fingers, unbothered. LANCE: \"Twister.\"",
+        "6 (11.7-14.5s) WIDE, fast CRANE UP: Dragonite's wings beat and a white vortex snaps up around Charizard; he spreads his wings, rides its edge upward and bursts out of the top in a split second.",
+        "7 (14.5-17.5s) SIDE-ON WIDE, TRACKING left to right: Charizard dives out of the sky, his wings lit pale white, and slams a Wing Attack into Dragonite's shoulder on the pass, then banks hard back toward it.",
+        "8 (17.5-19s) MEDIUM, HANDHELD: Charizard lands short and snaps a Slash with white claws; Dragonite blocks it on its forearm with a crack. Cut on the block.",
+        "9 (19-20.5s) EXTREME LOW ANGLE CLOSE, steady through the contact: Dragonite drops its whole weight forward in a Body Press and slams Charizard flat on his back; turf tears up and soil sprays toward the camera.",
+        "10 (20.5-25.5s) LOW ANGLE MEDIUM on Ash, Pikachu on his shoulder: 20.5-23s ASH: \"Up, Charizard. Make it come to you.\" -> 23-25.5s behind him Charizard rises from the torn turf, glares at Dragonite and lifts off in two heavy wingbeats.",
+        "11 (25.5-31s) WIDE, QUARTER ORBIT (quarter turn only, no full orbit): Charizard circles high over Dragonite and away into the northern sky; Dragonite turns on the spot to track him. In the right foreground Lance watches and smiles, saying nothing. Far off, Charizard banks round, low.",
+        "",
+        "TALK. Only the written lines, in English, each by the one named, mouth moving; (thought) lines with the mouth shut. No subtitles."
+      ],
+      "lines": [
+        "Congratulations, Monarch. One battle, one Pokemon?",
+        "Flamethrower!",
+        "Twister.",
+        "Up, Charizard. Make it come to you."
+      ]
+    },
+    {
+      "id": "clip2",
+      "ms": 30000,
+      "source_ms": 31000,
+      "action": "The bait, two recharges and two Dragon Tails; Charizard wins and the trainers shake hands.",
+      "entry": {
+        "charizard": "circling",
+        "dragonite": "unhurt",
+        "ground": "torn"
+      },
+      "exit": {
+        "charizard": "spent",
+        "dragonite": "down",
+        "ground": "trench"
+      },
+      "after": [],
+      "sheet": "sheet2",
+      "prompt": [
+        "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only voices, breathing and sound effects. Rushing wind, a charging whine, the beam's roar, heavy hits; silence after the last blow, then a roar.",
+        "",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a reference sheet. Left column: the characters in rows, each with front, back and face views. Right side: the empty ranch behind the lab. The sheet is silent: no voice is heard until the film has started. Hold it for an instant, then hard cut to the film, full frame; never show the sheet or its panels again.",
+        "",
+        "31-second hand-drawn anime film fight scene: on the ranch behind Professor Oak's lab, Charizard baits two Hyper Beams from Dragonite, strikes during each recharge with Dragon Tail and wins, and Lance shakes Ash's hand.",
+        "",
+        "CHARACTERS. {lance} {dragonite} {charizard} {ash} {pikachu} No blood. Damage stays once done. Nobody else anywhere.",
+        "",
+        "EDITING. 12 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. Screen direction kept across cuts: the beam always fires north, away from the lab. {light}",
+        "",
+        "LOOK. {look}",
+        "",
+        "SHOTS.",
+        "1 (0-2.5s) Hard cut from the sheet straight into LOW ANGLE CLOSE on Lance, Dragonite's lowered head beside him; far behind them Charizard charges low and straight out of the north, skimming the grass. LANCE: \"Hyper Beam!\"",
+        "2 (2.5-4.5s) OVER-THE-SHOULDER past Lance, looking west: a beam of white light bursts from Dragonite's mouth; Charizard pulls up over it at the last instant, the beam misses north and ploughs a long trench through the field. Dragonite freezes, gasping.",
+        "3 (4.5-5.7s) CLOSE on Ash, Pikachu on his shoulder: ASH: \"Now! Dragon Tail!\" Cut on the word.",
+        "4 (5.7-8.5s) MEDIUM, HANDHELD jolt on the impact: Charizard drops in beside the frozen Dragonite, spins from the hips and whips his pale green tail into its right arm in a split second. Dragonite reels and clutches the arm.",
+        "5 (8.5-10.5s) CLOSE on Lance, eyes hard, PUSH-IN: LANCE: \"Twister, push it into the trench.\"",
+        "6 (10.5-13.5s) STEEP HIGH ANGLE WIDE looking north along the trench: Dragonite beats its wings, the left one leading, its right arm tucked; the white vortex slams Charizard north and down into the trench.",
+        "7 (13.5-18.5s) FLOOR CAMERA in the trench looking up: 13.5-16s Dragonite looms at the edge and drops in a Body Press led by its left shoulder -> 16-18.5s it clips Charizard hard; his tail flame gutters low and stays low.",
+        "8 (18.5-21s) CLOSE two-shot, PUSH-IN: Lance's face in the near foreground, Dragonite's head lowering behind him as white light gathers at its mouth. LANCE: \"Hyper Beam.\"",
+        "9 (21-23.5s) OVER-THE-SHOULDER past Lance looking west: the beam fires north down the trench; Charizard bursts straight up out of it through the beam's edge, which grazes him. Dragonite freezes again.",
+        "10 (23.5-24.7s) CLOSE on Ash, Pikachu gripping his shoulder: ASH: \"Finish it, Dragon Tail!\"",
+        "11 (24.7-26.5s) TOP-DOWN, fast CRANE DOWN: Charizard drops from above and his tail slams down on the frozen Dragonite; it falls flat on its back and Charizard lands heavily, with no climb after.",
+        "12 (26.5-31s) MEDIUM, PULL-BACK REVEAL to WIDE: Lance kneels and lays a hand on Dragonite's shoulder, then stands and shakes Ash's hand, smiling; Charizard roars a flame straight up at the sky. The trench and torn turf lie behind them.",
+        "",
+        "TALK. Only the written lines, in English, each by the one named, mouth moving; (thought) lines with the mouth shut. No subtitles."
+      ],
+      "lines": [
+        "Hyper Beam!",
+        "Now! Dragon Tail!",
+        "Twister, push it into the trench.",
+        "Hyper Beam.",
+        "Finish it, Dragon Tail!"
+      ],
+      "entry_sources": {
+        "charizard": "agreed",
+        "dragonite": "agreed",
+        "ground": "agreed"
+      }
+    }
+  ]
+}

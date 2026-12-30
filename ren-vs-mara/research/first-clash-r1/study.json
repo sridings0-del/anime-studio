@@ -1,0 +1,813 @@
+{
+  "schema": "canon-study/v1",
+  "project_id": "ren-vs-mara",
+  "unit_id": "first-clash",
+  "revision": "r1",
+  "source_step": "brief",
+  "brief_sha256": "9ff7d6197a86c7985d8690805064570f69d9f4793b3b3e65baa517696adfac3e",
+  "story": {
+    "continuity": "REN vs MARA, an original project. Controlling source: BIBLE.md as agreed on 2026-12-23, with the Scene 3 build agreed on 2026-12-24, plus the locked cuts of Scenes 1, 2A and 2B as recorded in the bible and the Scene 2B storyboard record. There is no other edition.",
+    "mode": "documented",
+    "after": "The locked end of Scene 2B: the Veil has sealed over the crossroads and the city noise has cut to a hush; REN's katana has formed in his right hand, and MARA stands far across the junction with one shadow dagger in her right hand.",
+    "before": "The end of Scene 5: MARA's HP reaches 0%, the dome lifts, REN's watch logs the EXP and the level-up, and MARA speaks her one line off screen. Nothing later is written.",
+    "audience_through": "Scenes 1, 2A and 2B: REN needs one more win to reach the league, a watch message arrived that the audience never saw, REN challenged MARA and she accepted, and the Veil formed with both weapons appearing. Neither fighter's power, the tag rule nor the mark has been shown.",
+    "departure": "None. The meeting is the bible's own Scenes 3, 4 and 5. New business inside those beats is labelled as staging.",
+    "preserve": "The Scene 3 build (the rule, the failed tactic, the noticed counter, the counter used and the cost); the order of reveals (REN's acceleration on himself, MARA's own-shadow step, the tag on her left shoulder, every shadow rippling, her eyes in a pole's shadow, her rise from REN's own shadow, the deceleration through the mark); the dome lifting with colour and noise back and all damage gone; REN's level-up; MARA's off-screen line; the Scene 1 message stays hidden.",
+    "outcome_constraint": "REN wins: while MARA is slowed through his mark, his decisive strike takes her HP to 0% and the dome lifts."
+  },
+  "fighters": {
+    "A": {
+      "name": "REN",
+      "version": "REN at 17 in the main look locked on 2026-12-22: white hoodie, red scarf, spiky purple hair and purple eyes, the hiltless katana with the etched hourglass in his right hand. One win away from the league.",
+      "after": "Scene 2B: the katana has formed in his right hand as the Veil sealed.",
+      "before": "Scene 5's end: his watch logs the EXP and the level-up after the dome lifts."
+    },
+    "B": {
+      "name": "MARA",
+      "version": "MARA in the main look locked on 2026-12-22: green ponytail and green eyes, black trench coat, dark green jumper, green boots, conjured shadow daggers held in reverse grip.",
+      "after": "Scene 2B: one shadow dagger in her right hand, her left hand open, far across the junction from REN.",
+      "before": "Scene 5's end: her HP is at 0% and she speaks her one line off screen as the dome lifts."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23, Scene 3 build agreed 2026-12-24",
+      "locator": "ren-vs-mara/BIBLE.md, Story, Scene 3: the flurry",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "REN's martial arts give him an early upper hand and force MARA to form a second dagger in her other hand; she pushes back with acrobatics, twists and dagger work. The agreed build: his reach and long arcs beat one short blade; her head-on block fails and she is driven back; she notices his wide follow-through leaves an opening; two crossed daggers trap his blade and get her inside his guard; the cost is his slit sleeve and the kerb at his heels. Wordless apart from shouts and breathing; dead silence just before the crossed-dagger clash, the only moment with impact frames."
+    },
+    {
+      "id": "S2",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, Story, Scene 4: acceleration",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "REN uses his power first: acceleration on himself only, so MARA assumes he is a speedster; he cannot affect her yet. The burst opens a gap for a damaging blow. MARA drops into her own shadow and appears behind him to counter. REN senses her as she takes form and, with acceleration and momentum, turns a jump into a super jump and lands crouched on the inside of the dome. He kicks off and launches past MARA on her left side; his hand touches her left shoulder at blinding speed and leaves his hourglass mark there."
+    },
+    {
+      "id": "S3",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, Story, Scene 5: the finish",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "MARA sets up the end with rapid dagger throws, calling each dagger back and throwing again. Every shadow in the junction ripples and her green eyes open in a pole's shadow, watching him. REN seems to stumble while dodging; the stumble is a deliberate bait. MARA rises from REN's own shadow behind him for the final blow. As she takes form REN decelerates her, which the mark allows; the mark and the katana's hourglass flare bright purple and he lands the decisive strike. Her HP drops to 0% and the dome lifts; colour floods back and the city noise returns, mirroring Scene 2B, and all damage disappears. REN's watch logs the EXP and the level-up. MARA, off screen: \"Well... I didn't think anyone with time alteration was left.\""
+    },
+    {
+      "id": "S4",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, World rules",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "Everyone wears a watch; challenges are sent and accepted on it. The Veil greys the ground and buildings inside it while REN, MARA, their weapons, their powers and the watch keep full colour; its sealed surface has a faint sheen and thin pale edge and ripples where it is touched; it is solid from inside, so a fighter can land on it and push off. People outside step back and cannot be seen from inside. Damage, effects and conditions exist only inside the dome; when it lifts, all visible damage is removed and every effect ends, including REN's mark. When a fighter's HP reaches 0%, the fight ends and the dome lifts."
+    },
+    {
+      "id": "S5",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, Powers, REN: time alteration",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "unused", "world": "in"},
+      "observation": "REN has acceleration and deceleration. He can use them on himself at any time, and on someone else only after tagging them with his hand, which leaves his hourglass mark on their clothes; on MARA it sits on her left shoulder, glows faintly in the deceleration colour and flares when he slows her. Each use makes the hourglass on his katana glow in that power's colour. At this level of use the power shows no visible strain. Acceleration: a dark purple outline with trailing afterimages on whoever is sped up. Deceleration: a bright purple outline with slow ripple rings on whoever is slowed."
+    },
+    {
+      "id": "S6",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, Powers, MARA: shadows",
+      "checked": "2026-12-30",
+      "window": {"A": "unused", "B": "in", "world": "in"},
+      "observation": "Shadow-step: she sinks into any shadow and rises from any other. Her range is revealed in steps: her own shadow in Scene 4; in Scene 5 every shadow in the junction ripples, her eyes open in a pole's shadow, and then she rises from REN's own shadow. Shadow daggers are jet-black and partly smoke; she can conjure them, throw them and call them back. Nothing in any scene burns."
+    },
+    {
+      "id": "S7",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, agreed 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, Fighting styles",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "unused"},
+      "observation": "Both fight like acrobatic martial arts masters, each in a style that reads at a glance: REN with big, sweeping sword arcs and leaps; MARA with tight, low spins and reverse-grip dagger stabs."
+    },
+    {
+      "id": "S8",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, recording the Scene 1 cut locked on 2026-12-23",
+      "locator": "ren-vs-mara/BIBLE.md, Story, Scene 1 (scenes/edit-scene-1/scene1_edit_v1.mp4)",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "unused", "world": "in"},
+      "observation": "REN waits at a rural bus stop looking at the sky. His watch beeps with a new message, and the bus pulls up before the audience can see it; the message pays off in a later scene and is never shown or described. He boards, sits and says: \"One more win.\" (beat) \"One more win, and I'm finally in the league.\""
+    },
+    {
+      "id": "S9",
+      "authority": "project",
+      "work_edition": "REN vs MARA series bible, recording the Scene 2A cut locked on 2026-12-24",
+      "locator": "ren-vs-mara/BIBLE.md, Story, Scene 2A (scenes/edit-scene-2a/scene2a_edit_v1.mp4)",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "REN gets off the bus at the edge of town and walks to the crossroads. He locks eyes with MARA on the diagonally opposite corner, two crossings away, and both stay completely still while the town moves around them. REN says \"It's time.\" and sends the challenge on his watch; MARA feels her watch vibrate, sees the challenge and accepts. Close on REN: \"Let's go.\""
+    },
+    {
+      "id": "S10",
+      "authority": "project",
+      "work_edition": "Scene 2B storyboard and edit record, cut locked on 2026-12-24",
+      "locator": "ren-vs-mara/scenes/edit-scene-2b/STORYBOARD.md, cut list shots 3 and 6 to 9 (scene2b_edit_v1.mp4)",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "The glassy panels rise and drain the colour with REN on the left and MARA on the right; the wide shot inside shows the silent grey junction with REN on the left and MARA on the right; REN's open right hand closes as the katana forms in his fist, the hourglass at the grip; a whip pan finds MARA with one smoky dagger in her right hand, reverse grip, her left hand open; the final shot looks over REN's shoulder at MARA far across the junction, dagger ready."
+    },
+    {
+      "id": "S11",
+      "authority": "project",
+      "work_edition": "REN main look, locked 2026-12-22 (job 1f8760b6-bbb6-43c6-be54-1c56f167fe4c)",
+      "locator": "ren-vs-mara/sheets/ren-soul2-2026-12-22/NOTES.md and REN_main_look_1f8760b6.png",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "unused", "world": "unused"},
+      "observation": "Front view, back view and a three-quarter close-up: dark brown skin, spiky purple hair, purple eyes, white hoodie with a chest patch and a sleeve patch, red scarf, dark trousers, purple-and-black trainers. The hiltless katana is one piece of plain steel with no guard and no wrapping and an hourglass etched where the blade meets the grip; it is in his right hand, and on the front view his left hand is in the hoodie pocket. The sheet is the style reference for the whole film."
+    },
+    {
+      "id": "S12",
+      "authority": "project",
+      "work_edition": "MARA main look, locked 2026-12-22 (job fded5545-48bd-4fa9-b492-7e6ca6883878)",
+      "locator": "ren-vs-mara/sheets/mara-soul2-2026-12-22/NOTES.md and MARA_main_look_fded5545.png",
+      "checked": "2026-12-30",
+      "window": {"A": "unused", "B": "in", "world": "unused"},
+      "observation": "Front three-quarter view, back view and a close-up: fair skin, slim athletic build, green ponytail, green eyes, black trench coat, dark green jumper, dark grey trousers with a belt, green boots. Smoky black shadow daggers with wrapped black grips; on the front view she holds one in each hand with the blades pointing down."
+    },
+    {
+      "id": "S13",
+      "authority": "project",
+      "work_edition": "New assets locked 2026-12-23",
+      "locator": "ren-vs-mara/sheets/new-assets-2026-12-23/NOTES.md",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "REN's katana: a long, gently curved blade running straight into a plain steel grip, with no guard and no wrapping and the hourglass etched at the join. The shadow dagger: wrapped black grip, small dark guard and a jet-black curved blade, solid at the core and breaking into black smoke along the edge and tip, full enough to read in fast shots. The Veil from inside, at eye level and from a high angle: the junction greyed to about 11 to 13% saturation, a smooth faint sheen across the greyed sky, no seams, and the middle of the junction open for the fight."
+    },
+    {
+      "id": "S14",
+      "authority": "project",
+      "work_edition": "Small-town crossroads main look, locked 2026-12-22",
+      "locator": "ren-vs-mara/sheets/crossroads-2026-12-22/NOTES.md, Landmarks to keep in every angle",
+      "checked": "2026-12-30",
+      "window": {"A": "unused", "B": "unused", "world": "in"},
+      "observation": "Landmarks: the cream apartment building with curved balconies on the near-left corner; the two-storey corner shop with three cream awnings and a tiled hip roof on the far corner; the traditional wooden house with a dark tiled roof and a brick base; the tall concrete utility pole with a curved street light on the near-right corner; the white cross marking in the middle of the junction; zebra crossings on every side; yellow tactile paving; the low sun beyond the road on the right."
+    },
+    {
+      "id": "S15",
+      "authority": "project",
+      "work_edition": "Scene prompts plan, written 2026-12-23 from the bible",
+      "locator": "ren-vs-mara/scenes/README.md, How the bible is carried into the prompts",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "in", "world": "in"},
+      "observation": "The katana is always in REN's right hand. MARA holds one dagger in her right hand until she forms the second in Scene 3. REN is 17, so blows land but there is no blood and no wound; only cloth and asphalt show damage, and all of it disappears when the dome lifts."
+    },
+    {
+      "id": "S16",
+      "authority": "project",
+      "work_edition": "Project review of the director's first prompt, 2026-12-22",
+      "locator": "ren-vs-mara/README.md, The gaps, item 4 (Acting)",
+      "checked": "2026-12-30",
+      "window": {"A": "in", "B": "unused", "world": "unused"},
+      "observation": "The director's own prompt describes REN as \"cocky, hand often pocketed\" and gives MARA no acting note. MARA's \"cool and watchful\" personality is recorded as an agent proposal, not a director decision."
+    }
+  ],
+  "findings": [
+    {
+      "id": "A-history",
+      "who": "A",
+      "topic": "history",
+      "kind": "fact",
+      "evidence": ["S8"],
+      "claim": "REN has been winning duels on the watch system and needs exactly one more win to reach the league: \"One more win, and I'm finally in the league.\"",
+      "on_screen": "He fights as someone who expects to win and has done this before: no hesitation on the first rush."
+    },
+    {
+      "id": "A-motive",
+      "who": "A",
+      "topic": "motive",
+      "kind": "fact",
+      "evidence": ["S8", "S9"],
+      "claim": "Immediate objective: win this duel, the last win he needs for the league. He chose MARA and sent the challenge himself. His private need and feared loss are not written beyond the league line.",
+      "on_screen": "He initiates every phase: the first rush in Scene 3, the first power in Scene 4 and the bait in Scene 5."
+    },
+    {
+      "id": "A-relationship",
+      "who": "A",
+      "topic": "relationship",
+      "kind": "reading",
+      "evidence": ["S9"],
+      "claim": "MARA is a stranger he spotted across the junction and chose to challenge. No earlier meeting is recorded.",
+      "on_screen": "He reads her from scratch: no sign of recognition, and he learns her powers only by seeing them."
+    },
+    {
+      "id": "A-temperament",
+      "who": "A",
+      "topic": "temperament",
+      "kind": "reading",
+      "evidence": ["S16", "S9", "S3"],
+      "claim": "Cocky and eager at ease (the director's note \"cocky, hand often pocketed\"; \"It's time\", \"Let's go\"). Under pressure he stays playful and turns to cunning rather than force: the Scene 5 stumble is a deliberate bait.",
+      "on_screen": "A grin when he is pushed back, the free hand drifting towards his pocket between exchanges, and a small smile when the bait lands."
+    },
+    {
+      "id": "A-restraint",
+      "who": "A",
+      "topic": "restraint",
+      "kind": "reading",
+      "evidence": ["S1", "S2"],
+      "claim": "He holds his power back through Scene 3 and wins the opening with swordsmanship and martial arts alone; in Scene 4 he shows only acceleration on himself, so deceleration stays concealed until the mark lets him use it.",
+      "on_screen": "The hourglass on his katana stays dark for the whole of Scene 3 and glows only from Scene 4."
+    },
+    {
+      "id": "A-condition",
+      "who": "A",
+      "topic": "condition",
+      "kind": "fact",
+      "evidence": ["S1", "S5", "S15"],
+      "claim": "Fresh and unmarked at the start of Scene 3. MARA's stab slits his left sleeve in Scene 3 and the slit stays until the dome lifts. His power shows no visible strain at this level of use. No blood and no wounds.",
+      "on_screen": "The slit left sleeve carries through Scenes 4 and 5; no heavy breathing, shaking or nosebleed from his power."
+    },
+    {
+      "id": "A-design",
+      "who": "A",
+      "topic": "design",
+      "kind": "fact",
+      "evidence": ["S11", "S13", "S15"],
+      "claim": "17, dark brown skin, spiky purple hair, purple eyes, white hoodie, red scarf, dark trousers, purple-and-black trainers. The hiltless katana with the etched hourglass is always in his right hand; his left hand is free.",
+      "on_screen": "Katana in the right hand in every shot; the free left hand is the hand that tags her in Scene 4."
+    },
+    {
+      "id": "A-movement",
+      "who": "A",
+      "topic": "movement",
+      "kind": "fact",
+      "evidence": ["S7", "S1"],
+      "claim": "An acrobatic martial arts master who fights with big, sweeping sword arcs and leaps. His long arcs carry a wide follow-through.",
+      "on_screen": "Long arcs with a full follow-through, leaps between exchanges; the follow-through is the opening MARA learns to use."
+    },
+    {
+      "id": "A-knowledge",
+      "who": "A",
+      "topic": "knowledge",
+      "kind": "reading",
+      "evidence": ["S9", "S10", "S2", "S3"],
+      "claim": "At the start he knows MARA is a challenger who accepted and sees one dagger in her right hand; he does not know her powers. In Scene 4 he sees her sink into her own shadow and he senses her rising behind him: his first knowledge of her shadow-step and of her habit of striking from behind. In Scene 5 he sees every shadow ripple and her eyes in the pole's shadow.",
+      "on_screen": "His reactions follow what he has seen: surprise at the second dagger and the bind, a fast turn when she rises behind him, then the planned bait."
+    },
+    {
+      "id": "A-adaptation",
+      "who": "A",
+      "topic": "adaptation",
+      "kind": "reading",
+      "evidence": ["S2", "S3"],
+      "claim": "He learns from her Scene 4 ambush that she comes from behind out of a shadow, and in Scene 5 turns that habit into bait: a fake stumble that opens his back and stretches his own long shadow behind him, with the mark already on her shoulder.",
+      "on_screen": "Eyes slide to the pole's shadow, the stumble, his own shadow stretching behind him, then the look back as she rises."
+    },
+    {
+      "id": "B-history",
+      "who": "B",
+      "topic": "history",
+      "kind": "fact",
+      "evidence": ["S9", "S3"],
+      "claim": "She is a duelist on the watch system who answers a challenge at once: she feels the vibration, reads it and accepts. Her closing line shows she knows time alteration exists and believed no one with it was left.",
+      "on_screen": "She accepts without hesitation and fights with experience; her last line shows she knows the wider duel world."
+    },
+    {
+      "id": "B-motive",
+      "who": "B",
+      "topic": "motive",
+      "kind": "reading",
+      "evidence": ["S9", "S4"],
+      "claim": "Immediate objective: win the duel she accepted by taking REN's HP to 0%. Her private need, rank and stakes are not written.",
+      "on_screen": "She commits to winning rather than surviving: she forms a second blade instead of retreating and goes for the final blow from behind."
+    },
+    {
+      "id": "B-relationship",
+      "who": "B",
+      "topic": "relationship",
+      "kind": "reading",
+      "evidence": ["S9"],
+      "claim": "REN is a stranger who challenged her across the junction. No earlier meeting is recorded.",
+      "on_screen": "She studies him with no sign of recognition and gives nothing away."
+    },
+    {
+      "id": "B-temperament",
+      "who": "B",
+      "topic": "temperament",
+      "kind": "reading",
+      "evidence": ["S1", "S2", "S3"],
+      "claim": "Patient and observant: she studies his follow-through before countering, reads his speed before answering it, and builds her finish from throws and shadows. In defeat she is composed enough for a dry remark. The bible gives no personality note; this is read from her actions.",
+      "on_screen": "Her eyes track his blade and his afterimages; her movement stays tight and economical; her closing line is dry, not angry."
+    },
+    {
+      "id": "B-restraint",
+      "who": "B",
+      "topic": "restraint",
+      "kind": "fact",
+      "evidence": ["S6"],
+      "claim": "She reveals her shadow range in steps: only her own shadow in Scene 4, then every shadow in the junction and finally REN's own shadow in Scene 5.",
+      "on_screen": "She keeps the full reach of her shadows hidden until the finish."
+    },
+    {
+      "id": "B-condition",
+      "who": "B",
+      "topic": "condition",
+      "kind": "fact",
+      "evidence": ["S1", "S2", "S10", "S15"],
+      "claim": "Fresh at the start, with one dagger in her right hand and her left hand open until she forms the second dagger in Scene 3. In Scene 4 REN's accelerated burst lands a damaging blow on her, and his hand leaves the hourglass mark on her left shoulder. No blood and no wounds; damage shows on cloth only.",
+      "on_screen": "The damaging blow shows on her coat, not her body; the faint mark stays on her left shoulder until the dome lifts."
+    },
+    {
+      "id": "B-design",
+      "who": "B",
+      "topic": "design",
+      "kind": "fact",
+      "evidence": ["S12", "S13", "S10"],
+      "claim": "Fair skin, slim athletic build, green ponytail, green eyes, black trench coat, dark green jumper, dark grey trousers with a belt, green boots. Jet-black shadow daggers, smoky at the edge, with wrapped black grips, held in reverse grip.",
+      "on_screen": "Reverse grip on every dagger; the second dagger appears in her left hand only from Scene 3's turn."
+    },
+    {
+      "id": "B-movement",
+      "who": "B",
+      "topic": "movement",
+      "kind": "fact",
+      "evidence": ["S7", "S1"],
+      "claim": "An acrobatic martial arts master with tight, low spins and reverse-grip dagger stabs; when she pushes back she uses acrobatics, twists and assassin-like dagger work.",
+      "on_screen": "She stays low and close, spins inside his reach and stabs short and fast."
+    },
+    {
+      "id": "B-knowledge",
+      "who": "B",
+      "topic": "knowledge",
+      "kind": "reading",
+      "evidence": ["S1", "S2", "S3"],
+      "claim": "At the start she sees a challenger with a long katana and knows nothing of his power. In Scene 3 she sees his wide follow-through leave an opening. In Scene 4 she sees him speed up only himself and takes him for a speedster; she feels his hand on her shoulder and sees a mark whose purpose she does not know. She knows time alteration exists but believes no one with it is left, so she does not suspect it until she is slowed.",
+      "on_screen": "She reacts to what she can see: her eyes follow his follow-through, narrow at the afterimages and widen at the mark; she commits to the rise from his shadow because she believes speed is his only trick."
+    },
+    {
+      "id": "B-adaptation",
+      "who": "B",
+      "topic": "adaptation",
+      "kind": "fact",
+      "evidence": ["S1", "S2", "S3"],
+      "claim": "She abandons the head-on block, studies his follow-through and forms a second dagger to trap his blade (Scene 3). Against his speed she uses her own shadow to come from behind (Scene 4). In Scene 5 she escalates to thrown and recalled daggers and the shadows of the whole junction, then commits to rising from his own shadow when he stumbles.",
+      "on_screen": "Each scene shows a new solution from her, prompted by a visible failure of the last one."
+    },
+    {
+      "id": "world-timeline",
+      "who": "world",
+      "topic": "timeline",
+      "kind": "fact",
+      "evidence": ["S8", "S9", "S10", "S3"],
+      "claim": "Scenes 1, 2A and 2B are locked (2026-12-23 and 2026-12-24). This unit covers Scenes 3, 4 and 5, the end of the five-scene story, on the same late afternoon. Nothing after Scene 5 is written.",
+      "on_screen": "Late afternoon light and long shadows throughout; Scene 3 begins from 2B's final shot."
+    },
+    {
+      "id": "world-trigger",
+      "who": "world",
+      "topic": "trigger",
+      "kind": "fact",
+      "evidence": ["S9", "S10"],
+      "claim": "REN sent a challenge on his watch and MARA accepted it (Scene 2A); the Veil then formed over the crossroads (Scene 2B).",
+      "on_screen": "The duel starts armed and inside the sealed dome, from the over-the-shoulder shot that ends Scene 2B."
+    },
+    {
+      "id": "world-stakes",
+      "who": "world",
+      "topic": "stakes",
+      "kind": "fact",
+      "evidence": ["S4", "S8", "S3"],
+      "claim": "The fight ends when a fighter's HP reaches 0%. For REN the win is the last one he needs for the league; his watch logs EXP and a level-up when he wins.",
+      "on_screen": "The HP 0% screen on MARA's watch ends the fight; REN's LEVEL UP screen pays off his Scene 1 line."
+    },
+    {
+      "id": "world-rule",
+      "who": "world",
+      "topic": "rule",
+      "kind": "fact",
+      "evidence": ["S5"],
+      "claim": "REN can use his powers on himself at any time, but on someone else only after tagging them with his hand, which leaves his hourglass mark on their clothes.",
+      "on_screen": "The mark must be placed by a visible hand touch in Scene 4 before he can slow her in Scene 5."
+    },
+    {
+      "id": "world-rule-veil",
+      "who": "world",
+      "topic": "rule",
+      "kind": "fact",
+      "evidence": ["S4"],
+      "claim": "The Veil is solid from inside: a fighter can land on its inner surface and push off, and the surface ripples where it is touched. Inside it everything is greyed except the fighters, their weapons, their powers and the watches.",
+      "on_screen": "REN lands on the curved inner wall in Scene 4 and the surface ripples from his feet."
+    },
+    {
+      "id": "world-rule-shadow",
+      "who": "world",
+      "topic": "rule",
+      "kind": "fact",
+      "evidence": ["S6"],
+      "claim": "MARA can sink into any shadow and rise from any other, and her daggers can be conjured, thrown and called back.",
+      "on_screen": "Long late-afternoon shadows are her routes; a shadow that ripples is a possible exit."
+    },
+    {
+      "id": "world-rule-hp",
+      "who": "world",
+      "topic": "rule",
+      "kind": "fact",
+      "evidence": ["S4", "S15"],
+      "claim": "Damage, effects and conditions exist only inside the dome; blows land and cloth tears but nobody bleeds, and the fight ends when a fighter's HP reaches 0%.",
+      "on_screen": "Hits read through recoil, displacement and torn cloth, never blood."
+    },
+    {
+      "id": "world-ground",
+      "who": "world",
+      "topic": "ground",
+      "kind": "fact",
+      "evidence": ["S14", "S13", "S4"],
+      "claim": "The greyed crossroads: the curved-balcony apartment on the near-left corner, the corner shop with three awnings on the far corner, the wooden house, the tall concrete utility pole with a curved street light on the near-right corner, kerbs, zebra crossings, yellow tactile paving and a white cross in the middle of the junction. The low sun beyond the road on the right throws long shadows. The dome's inner surface curves overhead.",
+      "on_screen": "The kerb, the pole and its long shadow, the asphalt and the dome wall are the surfaces the fight uses."
+    },
+    {
+      "id": "world-audience",
+      "who": "world",
+      "topic": "audience",
+      "kind": "fact",
+      "evidence": ["S8", "S9", "S10", "S2", "S3", "S6"],
+      "claim": "Before Scene 3 the audience knows REN needs one more win, has seen the challenge accepted and the Veil form, and has seen both weapons appear; it has seen neither power. The reveals come in this order: REN's acceleration on himself, MARA's own-shadow step, the tag mark (its meaning withheld), every shadow rippling and her eyes in the pole's shadow, the bait, the deceleration through the mark, and MARA's line naming time alteration last. The Scene 1 message stays hidden.",
+      "on_screen": "Each reveal is shown once, clearly, in that order; nothing earlier explains the mark."
+    },
+    {
+      "id": "world-aftermath",
+      "who": "world",
+      "topic": "aftermath",
+      "kind": "fact",
+      "evidence": ["S3", "S4"],
+      "claim": "When the dome lifts, colour floods back and the city noise returns, mirroring Scene 2B; all visible damage disappears and every effect ends, including the mark. REN's watch logs the EXP and the level-up, and MARA speaks off screen.",
+      "on_screen": "Colour returns across road, walls and sky; the slit sleeve and the cracks are gone; the scene ends on REN and her voice."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "A1",
+      "who": "A",
+      "name": "Sweeping sword arc",
+      "state": "available",
+      "evidence": ["S7", "S1"],
+      "condition": "Katana in his right hand, room to swing, a planted lead foot and a hip turn.",
+      "tell": "Shoulders and hips wind and the blade trails low before the arc.",
+      "effect": "Long reach outranges a short blade and drives a one-dagger opponent back.",
+      "cost": "The wide follow-through leaves an opening on the far side for a moment.",
+      "limits": "Needs distance: an opponent inside the arc is too close for it, and each full arc needs a recovery.",
+      "counter": "Step inside during the follow-through, or catch the blade in a two-dagger bind.",
+      "reason": "The bible's fighting style and Scene 3 build."
+    },
+    {
+      "id": "A2",
+      "who": "A",
+      "name": "Martial arts: kicks, leaps and the free left hand",
+      "state": "available",
+      "evidence": ["S1", "S7"],
+      "condition": "Footing for a support leg, or his free left hand.",
+      "tell": "Weight drops into the support leg; the free hand opens.",
+      "effect": "A second line of attack beside the blade: a kick or hand strike while the sword recovers.",
+      "cost": "Commits his base for a moment.",
+      "limits": "Short range; a kick lands only inside leg reach.",
+      "counter": "Take it on the forearm, or slip under and away.",
+      "reason": "The bible: REN's martial arts give him the early upper hand; both are acrobatic martial arts masters."
+    },
+    {
+      "id": "A3",
+      "who": "A",
+      "name": "Self-acceleration",
+      "state": "available",
+      "evidence": ["S5", "S2"],
+      "condition": "Any time, on himself only.",
+      "tell": "The katana's hourglass glows dark purple; a dark purple outline and trailing afterimages appear around him.",
+      "effect": "He moves at impossible speed, opening a gap for a damaging blow.",
+      "cost": "No visible strain at this level of use, but it shows the hourglass tell and invites the reading that he is a speedster.",
+      "limits": "Only himself until he has tagged someone. Duration is not stated; on screen it lasts while he moves.",
+      "counter": "Strike from a side he cannot see, such as behind him out of a shadow, before he turns.",
+      "reason": "The bible's powers and Scene 4."
+    },
+    {
+      "id": "A4",
+      "who": "A",
+      "name": "Accelerated super jump",
+      "state": "available",
+      "evidence": ["S2", "S4"],
+      "condition": "Acceleration active as he springs; the dome surface above to land on.",
+      "tell": "The purple outline flares as he springs and afterimages stream upward.",
+      "effect": "Rockets him clear of an ambush; he lands crouched on the inside of the dome and can push off it.",
+      "cost": "He leaves the ground and shows exactly where he is.",
+      "limits": "Needs the solid dome to land on and push from.",
+      "counter": "Watch the landing and meet him as he comes down.",
+      "reason": "The bible's Scene 4 and the rule that the dome is solid from inside."
+    },
+    {
+      "id": "A5",
+      "who": "A",
+      "name": "Hand tag",
+      "state": "available",
+      "evidence": ["S5", "S2"],
+      "condition": "His bare hand touches the opponent's clothes.",
+      "tell": "His free left hand reaches as he passes.",
+      "effect": "Leaves his hourglass mark on the clothes, glowing faintly bright purple, which lets him use his powers on that person.",
+      "cost": "He must get within hand reach; at normal speed that means taking her blades' range.",
+      "limits": "Only by touch. The mark ends when the dome lifts.",
+      "counter": "Keep him out of hand reach, or guard the shoulder he passes.",
+      "reason": "The bible's tag rule and Scene 4."
+    },
+    {
+      "id": "A6",
+      "who": "A",
+      "name": "Deceleration of a tagged opponent",
+      "state": "conditional",
+      "evidence": ["S5", "S3"],
+      "condition": "The target carries his hourglass mark.",
+      "tell": "The mark and the katana's hourglass flare bright purple; a bright purple outline and slow ripple rings wrap the target.",
+      "effect": "The target's movement drags to a crawl while REN moves at full speed.",
+      "cost": "No visible strain at this level of use; using it reveals time alteration.",
+      "limits": "Only on a tagged target. Duration is not stated; on screen it lasts until his strike lands. It ends when the dome lifts.",
+      "counter": "Never be tagged, or stay out of reach so slowness costs nothing.",
+      "reason": "The bible's tag rule and Scene 5."
+    },
+    {
+      "id": "A7",
+      "who": "A",
+      "name": "Self-deceleration",
+      "state": "available",
+      "evidence": ["S5"],
+      "condition": "Any time, on himself.",
+      "tell": "The hourglass glows bright purple and ripple rings wrap him.",
+      "effect": "Slows himself.",
+      "cost": "Leaves him slow against a fast opponent.",
+      "limits": "No tactical use is planned in this duel.",
+      "counter": "Attack while he is slowed.",
+      "reason": "The bible says he can use both powers on himself; it is listed so the option is not silently dropped."
+    },
+    {
+      "id": "A8",
+      "who": "A",
+      "name": "Short parry and twisting evasion",
+      "state": "available",
+      "evidence": ["S1", "S7"],
+      "condition": "The blade close to his body, or room to twist.",
+      "tell": "Short, sharp turns of the blade; the hips twist away from the line.",
+      "effect": "Turns aside close stabs and slips a slash by a narrow margin.",
+      "cost": "Gives up the initiative; he backs towards the kerb.",
+      "limits": "Short parries cannot stop three fast stabs forever: the third gets through and slits his sleeve.",
+      "counter": "Vary height and rhythm, high, low, high, until one stab gets past.",
+      "reason": "The bible's Scene 3: she gets inside his guard and slits his sleeve, and he backs to the kerb."
+    },
+    {
+      "id": "A9",
+      "who": "A",
+      "name": "Feigned stumble",
+      "state": "available",
+      "evidence": ["S3"],
+      "condition": "A plausible cause to stumble, such as a dodge on cracked asphalt, with his back to open ground and his own shadow behind him.",
+      "tell": "None for her; for the audience the small smile comes after she commits.",
+      "effect": "Opens his back and stretches his own shadow behind him, inviting her to rise from it.",
+      "cost": "Real exposure: if she struck faster than he could slow her, it would land.",
+      "limits": "Works only on an opponent who comes from behind and believes he is only fast.",
+      "counter": "Read the stumble as bait and strike from range instead.",
+      "reason": "The bible's Scene 5: the stumble is a deliberate bait."
+    },
+    {
+      "id": "B1",
+      "who": "B",
+      "name": "Reverse-grip dagger stabs",
+      "state": "available",
+      "evidence": ["S7", "S10", "S1"],
+      "condition": "A dagger in hand and the target inside her reach.",
+      "tell": "A low spin, the blade reversed along her forearm.",
+      "effect": "Fast, short stabs that slip past a long weapon's guard and slit cloth.",
+      "cost": "She has to be close, inside his arc.",
+      "limits": "Short reach; one dagger cannot hold off a long arc head-on.",
+      "counter": "Keep her at the end of the arc's reach, or parry short and sharp.",
+      "reason": "The bible's fighting style and Scene 3."
+    },
+    {
+      "id": "B2",
+      "who": "B",
+      "name": "Conjure a dagger",
+      "state": "available",
+      "evidence": ["S6", "S1"],
+      "condition": "An empty hand.",
+      "tell": "Black smoke coils into the open hand and hardens into a blade.",
+      "effect": "A new dagger in that hand.",
+      "cost": "A moment with that hand empty and her attention split.",
+      "limits": "One dagger per hand.",
+      "counter": "Press her while the hand is still empty.",
+      "reason": "The bible: she conjures daggers and forms the second in Scene 3."
+    },
+    {
+      "id": "B3",
+      "who": "B",
+      "name": "Crossed-dagger bind",
+      "state": "available",
+      "evidence": ["S1"],
+      "condition": "Two daggers, and his arc arriving on the line she has learnt from his follow-through.",
+      "tell": "The daggers cross in an X ahead of her face.",
+      "effect": "Stops his blade dead and lets her slide inside his guard.",
+      "cost": "Both blades are committed to the bind until she releases; his free hand and legs are still loose.",
+      "limits": "Only against a committed arc on a line she has read.",
+      "counter": "Use the free left hand or a kick while both her blades are busy, or pull the blade out of the bind.",
+      "reason": "The bible's Scene 3 build: two crossed daggers trap his blade and get her inside his guard."
+    },
+    {
+      "id": "B4",
+      "who": "B",
+      "name": "Dagger throw and recall",
+      "state": "available",
+      "evidence": ["S6", "S3"],
+      "condition": "A dagger in hand and a line to the target.",
+      "tell": "A wrist whip and a trail of black smoke.",
+      "effect": "A ranged threat; the dagger bursts into smoke and snaps back to her hand to be thrown again.",
+      "cost": "The hand is empty between throw and recall.",
+      "limits": "Each throw can be batted aside or dodged.",
+      "counter": "Deflect or lean away, and close the distance between throws.",
+      "reason": "The bible's powers and Scene 5."
+    },
+    {
+      "id": "B5",
+      "who": "B",
+      "name": "Shadow-step from her own shadow",
+      "state": "available",
+      "evidence": ["S6", "S2"],
+      "condition": "Her own shadow under her and another shadow to rise from.",
+      "tell": "She drops as if into black water; ripples spread and the shadow slides across the ground.",
+      "effect": "She vanishes and rises behind him.",
+      "cost": "Taking form can be sensed, and she has to surface to strike.",
+      "limits": "Needs a shadow at each end.",
+      "counter": "Sense her as she takes form and move before the strike lands.",
+      "reason": "The bible's Scene 4."
+    },
+    {
+      "id": "B6",
+      "who": "B",
+      "name": "Shadow-step through any shadow in the junction",
+      "state": "available",
+      "evidence": ["S6", "S3"],
+      "condition": "The long late-afternoon shadows of the junction, including the opponent's own.",
+      "tell": "Every shadow in the junction ripples at once; her eyes open inside one.",
+      "effect": "She can surface anywhere a shadow lies, including behind him from his own shadow.",
+      "cost": "She must take form to strike, and while surfacing she is exposed.",
+      "limits": "She cannot strike from inside a shadow.",
+      "counter": "Predict the shadow she will use, or bait her with your own.",
+      "reason": "The bible's Scene 5, the last step of her revealed range."
+    },
+    {
+      "id": "B7",
+      "who": "B",
+      "name": "Acrobatic evasion: low spins, twists and handsprings",
+      "state": "available",
+      "evidence": ["S1", "S7"],
+      "condition": "Footing and room behind her.",
+      "tell": "She drops her level before she moves.",
+      "effect": "Slips under or clear of long arcs and lands ready to re-enter.",
+      "cost": "Each evasion gives up ground and needs a landing.",
+      "limits": "Cannot outrun his accelerated speed.",
+      "counter": "Follow the landing point, or outpace her with speed.",
+      "reason": "The bible's Scene 3: she pushes back with acrobatics and twists."
+    },
+    {
+      "id": "B8",
+      "who": "B",
+      "name": "Dagger block",
+      "state": "available",
+      "evidence": ["S1", "S2"],
+      "condition": "A dagger raised across the incoming line.",
+      "tell": "The dagger snaps up to meet the blade.",
+      "effect": "Stops a strike for a moment.",
+      "cost": "Against his arcs, one blade gives ground; against his acceleration, it comes a split second late.",
+      "limits": "Head-on, one short blade loses to his reach and weight.",
+      "counter": "Overpower it with a long arc, or outpace it.",
+      "reason": "The bible's Scene 3 failed tactic and the Scene 4 damaging blow."
+    }
+  ],
+  "matchups": [
+    {
+      "id": "X1",
+      "attack": "A1",
+      "answer": "B8",
+      "attacker_motive": "A-motive",
+      "responder_motive": "B-motive",
+      "knowledge": "B-knowledge",
+      "rule": "world-rule-hp",
+      "opportunity": "She starts with one short blade across open asphalt, so his reach is the advantage.",
+      "visible_cue": "His lead foot plants, his hips wind and the blade trails low as he rushes the junction.",
+      "setup": "The distance across the junction from the end of Scene 2B; one dagger in her right hand.",
+      "consequence": "Her block meets the steel but her boots skid back; repeated arcs drive her across the junction. The head-on block fails.",
+      "knowledge_after": "A: her block cannot hold his arcs. B: one blade cannot meet him head-on, so she starts watching his follow-through. Audience: the rule, reach beats one short blade.",
+      "alternative": "She could retreat out of reach at once. She blocks because she is testing him and has accepted the duel."
+    },
+    {
+      "id": "X2",
+      "attack": "B3",
+      "answer": "A8",
+      "attacker_motive": "B-motive",
+      "responder_motive": "A-motive",
+      "knowledge": "A-knowledge",
+      "rule": "world-rule-hp",
+      "opportunity": "His wide follow-through leaves an opening on the far side after each long arc.",
+      "visible_cue": "Her eyes follow his follow-through; smoke coils into her empty left hand and hardens into a second dagger.",
+      "setup": "She has been driven back long enough to read his rhythm and has two blades ready as the next arc comes.",
+      "consequence": "The crossed daggers stop his blade dead and she slides inside his guard; he parries short and twists away, but her third stab slits his left sleeve and she drives him back until his heels hit the kerb.",
+      "knowledge_after": "A: she can trap his blade and fight inside his reach. B: inside his guard her short blades beat his long arcs. Audience: the fight is even and REN can be hurt.",
+      "alternative": "In the bind REN could strike with his free left hand or a kick. He twists away instead because the bind surprises him and she is already moving inside."
+    },
+    {
+      "id": "X3",
+      "attack": "A3",
+      "answer": "B8",
+      "attacker_motive": "A-motive",
+      "responder_motive": "B-motive",
+      "knowledge": "B-knowledge",
+      "rule": "world-rule",
+      "opportunity": "Inside his guard she is winning; speed resets the distance in an instant.",
+      "visible_cue": "The hourglass on his katana glows dark purple and a dark purple outline and afterimages flare around him.",
+      "setup": "He has broken out from the kerb and stands apart from her with the opening exchange lost.",
+      "consequence": "He is in front of her before her block arrives; the damaging blow tears her coat and hurls her skidding back. She reads him as a speedster.",
+      "knowledge_after": "A: speed beats her inside game. B: he is very fast, apparently only himself. Audience: REN has a speed power; the hourglass glows when he uses it.",
+      "alternative": "He could keep fighting without power and risk her blades again. He spends the reveal because her bind has shown he cannot win the inside game by skill alone."
+    },
+    {
+      "id": "X4",
+      "attack": "B5",
+      "answer": "A4",
+      "attacker_motive": "B-motive",
+      "responder_motive": "A-motive",
+      "knowledge": "A-knowledge",
+      "rule": "world-rule-veil",
+      "opportunity": "A speedster still has a back; her own shadow lets her reach it without crossing his path.",
+      "visible_cue": "She drops into her own shadow; it slides across the asphalt under him; as she takes form behind him there is a cold hiss of smoke at his back.",
+      "setup": "He has just turned back to her, still outlined in dark purple, with open ground behind him.",
+      "consequence": "Her daggers slash the air where he stood; his jump becomes a super jump and he lands crouched on the inside of the dome, which ripples under his trainers.",
+      "knowledge_after": "A: she travels through shadow and strikes from behind. B: he is fast enough to escape even an ambush and can use the dome. Audience: MARA's shadow power and the dome's solid inside.",
+      "alternative": "He could turn and block. He jumps because both daggers are already moving and speed upward is the safest exit."
+    },
+    {
+      "id": "X5",
+      "attack": "A5",
+      "answer": "B8",
+      "attacker_motive": "A-motive",
+      "responder_motive": "B-motive",
+      "knowledge": "B-knowledge",
+      "rule": "world-rule",
+      "opportunity": "Diving from the dome at full speed he can pass within hand reach before her blades can follow.",
+      "visible_cue": "He kicks off the dome, the surface rippling, and streaks down at her.",
+      "setup": "She is looking up with both daggers ready to meet his dive.",
+      "consequence": "Her guard meets nothing: he flashes past her left side and his free left hand taps her left shoulder, leaving the faint hourglass mark. He skids to a stop on the far side and the sides swap.",
+      "knowledge_after": "A: she is tagged, so deceleration on her is now possible. B: a faint mark she does not understand; she still takes him for a speedster. Audience: the mark matches the hourglass on his katana; its meaning is withheld.",
+      "alternative": "He could cut her as he passes. He takes the tag instead because it sets up a certain finish."
+    },
+    {
+      "id": "X6",
+      "attack": "B4",
+      "answer": "A8",
+      "attacker_motive": "B-motive",
+      "responder_motive": "A-motive",
+      "knowledge": "A-knowledge",
+      "rule": "world-rule-shadow",
+      "opportunity": "Ranged throws keep him busy without letting him close the distance.",
+      "visible_cue": "Her wrist whips and a black smoke trail streaks at him; behind him the daggers burst into smoke and snap back to her hands.",
+      "setup": "After the tag they are apart, with the sides swapped.",
+      "consequence": "He bats one aside and leans from the next; throw, recall and throw again crack the asphalt around him while she sinks into her own shadow, her last dagger still flying.",
+      "knowledge_after": "A: she can attack from range and recall her blades. B: the throws keep him moving and looking at her hands. Audience: her daggers come back.",
+      "alternative": "He could accelerate straight at her. He holds back because he wants her to come to him."
+    },
+    {
+      "id": "X7",
+      "attack": "B6",
+      "answer": "A6",
+      "attacker_motive": "B-motive",
+      "responder_motive": "A-motive",
+      "knowledge": "A-knowledge",
+      "rule": "world-rule",
+      "opportunity": "His stumble opens his back and stretches his own long shadow behind him: her best exit.",
+      "visible_cue": "His own shadow ripples behind him and she begins to take form out of it.",
+      "setup": "Every shadow in the junction has rippled, her eyes have watched him from the pole's shadow, and he has seemed to stumble while dodging a dagger from it. The mark is on her left shoulder.",
+      "consequence": "As she takes form he looks back; the mark and his katana's hourglass flare bright purple and her strike drags to a crawl. He spins under her daggers at full speed and lands the decisive strike; her HP drops to 0% and the dome lifts.",
+      "knowledge_after": "A: the bait worked and the fight is won. B: he can slow others; the mark was the trap; he has time alteration. Audience: the mark's meaning, the bait and the time power, in one moment.",
+      "alternative": "She could strike from range out of the pole's shadow. She commits to rising behind him because the stumble looks real and she believes he is only fast."
+    }
+  ],
+  "direction": {
+    "dramatic_question": "Can REN, one win from the league, beat a stranger whose shadows let her strike from anywhere, and what is his real power?",
+    "first_choices": "REN opens with blade work alone and drives her back; MARA tests him with a head-on block, then studies his follow-through.",
+    "required_image": "MARA rising from REN's own shadow behind him and, in the same instant, the mark on her shoulder and the hourglass on his katana flaring bright purple as her strike drags to a crawl.",
+    "reversal": "The fighter both MARA and the audience took for a speedster has time alteration: the mark he left in Scene 4 lets him slow her, and the stumble was bait.",
+    "hold_back": "Until Scene 5's flare, keep hidden that REN can slow others, what the mark does and that the stumble is deliberate. Keep the Scene 1 watch message hidden throughout.",
+    "payoff": "Her habit of striking from behind, shown in Scene 4, becomes the trap; the mark from the Scene 4 pass ends the fight; MARA names time alteration in her last line.",
+    "exit_check": "The last frame shows the dome lifted, full colour, no damage and no mark; REN has levelled up and MARA speaks off screen; nothing reveals the Scene 1 message."
+  },
+  "issues": [
+    {
+      "question": "What does MARA personally stand to gain or lose, and what is her rank?",
+      "decision": "omit",
+      "instruction": "Play her motive as winning the duel she accepted. Show no rank, backstory or personal stakes on screen."
+    }
+  ]
+}

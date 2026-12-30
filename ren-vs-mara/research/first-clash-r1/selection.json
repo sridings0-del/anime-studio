@@ -1,0 +1,71 @@
+{
+  "schema": "studio-input/v1",
+  "project_id": "ren-vs-mara",
+  "unit_id": "first-clash",
+  "revision": "r1",
+  "source_step": "brief",
+  "next_step": "generate",
+  "intent": "Regenerate the first clash between REN and MARA, Scenes 3, 4 and 5, with the current fight workflow: three 45-second Anime Studio renders that play as one continuous duel from the locked end of Scene 2B to the dome lifting.",
+  "scope": ["action", "effects", "dialogue"],
+  "audience": "",
+  "format": {"fps": 24, "aspect": "16:9", "target_frames": 3240, "offset_frames": null},
+  "story": "Inside the Veil, REN's reach and long sword arcs beat MARA's single short blade until she forms a second dagger, traps his blade and gets inside his guard (Scene 3). REN speeds himself up and lands a blow, so MARA reads him as a speedster; she sinks into her own shadow and rises behind him, he escapes with a super jump onto the inside of the dome, then tags her left shoulder with his hourglass mark as he passes (Scene 4). MARA attacks with thrown and recalled daggers and the shadows of the junction; REN fakes a stumble, she rises from his own shadow behind him, he slows her through the mark and lands the decisive strike. Her HP drops to 0%, the dome lifts and all damage and effects end (Scene 5).",
+  "subjects": ["REN", "MARA"],
+  "locations": [
+    "The small-town crossroads inside the Veil, greyed: the cream apartment block with curved balconies on the near-left corner, the two-storey corner shop with three cream awnings on the far corner, the traditional wooden house with a dark tiled roof and a brick base, the tall concrete utility pole with a curved street light on the near-right corner, the white cross marking in the middle of the junction, zebra crossings on every side, yellow tactile paving, and the low sun beyond the road on the right."
+  ],
+  "rules": [
+    "Inside the Veil the ground, buildings and sky are greyed; REN, MARA, their weapons, their powers and the watches keep full colour.",
+    "The Veil is solid from inside: a fighter can land on its inner surface and push off, and the surface ripples where it is touched.",
+    "Damage, effects and conditions exist only inside the Veil. When it lifts, all visible damage is removed and every effect ends, including REN's mark.",
+    "When a fighter's HP reaches 0%, the fight ends and the Veil lifts.",
+    "REN has acceleration and deceleration. He can use them on himself at any time, and on someone else only after tagging them with his hand, which leaves his hourglass mark on their clothes.",
+    "Each time REN uses a power, the hourglass on his katana glows in that power's colour. Acceleration puts a dark purple outline and trailing afterimages on whoever is sped up; deceleration puts a bright purple outline and slow ripple rings on whoever is slowed.",
+    "At this level of use REN's power shows no visible strain.",
+    "MARA's shadow-step: she sinks into any shadow and rises from any other.",
+    "MARA's shadow daggers are jet-black and partly smoke; she can conjure them, throw them and call them back.",
+    "Nothing burns: REN's power involves no fire.",
+    "People outside the Veil step back and watch; from inside they cannot be seen, and the space holds only the two fighters."
+  ],
+  "visual_direction": "Hand-drawn 2D anime with the locked sheets' character designs, in Anime Studio's Shounen Action style: fine warm dark-brown linework, clean silhouettes, multi-toned cel shading. Late afternoon with a low sun and long shadows. Inside the Veil the junction is greyed and only REN, MARA, their weapons, their powers and the watches keep colour. Acceleration is a dark purple outline with trailing afterimages; deceleration and the mark are bright purple with slow ripple rings; MARA's shadows and daggers are black. Render at 24 fps; in the edit the fastest exchanges stay on ones and held beats step down to twos.",
+  "audio_direction": "No music in any take; one score is added to the finished film. Scenes 3 and 4 are wordless apart from shouts and breathing, with dead silence just before the crossed-dagger clash in Scene 3. Scene 5 has one line, said off screen by MARA: \"Well... I didn't think anyone with time alteration was left.\" City noise returns when the dome lifts.",
+  "continuity": {
+    "mode": "continuation",
+    "source_id": "scene-2b-endpoint",
+    "entry": "The locked last shot of Scene 2B: over REN's shoulder, MARA far across the greyed junction with one smoky shadow dagger in her right hand in reverse grip and her left hand open; REN holds the katana in his right hand, the hourglass at the grip. REN is on the left of frame and MARA on the right.",
+    "exit": "Proposed: the dome has lifted, colour and city noise are back and all damage and the mark are gone; REN, in full colour, reads LEVEL UP on his watch and his eyes flick towards MARA's off-screen voice behind him."
+  },
+  "references": [
+    {"project_id": "ren-vs-mara", "id": "scene-2b-endpoint", "role": "endpoint", "locator": "ren-vs-mara/scenes/edit-scene-2b/scene2b_edit_v1.mp4, final shot 15.917-18.917 s (STORYBOARD.md shot 9)", "revision": "scene2b_edit_v1, locked 2026-12-24"},
+    {"project_id": "ren-vs-mara", "id": "bible", "role": "story-bible", "locator": "ren-vs-mara/BIBLE.md", "revision": "agreed 2026-12-23; Scene 3 build agreed 2026-12-24"},
+    {"project_id": "ren-vs-mara", "id": "scene-1-cut", "role": "locked-cut", "locator": "ren-vs-mara/scenes/edit-scene-1/scene1_edit_v1.mp4", "revision": "scene1_edit_v1, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "scene-2a-cut", "role": "locked-cut", "locator": "ren-vs-mara/scenes/edit-scene-2a/scene2a_edit_v1.mp4", "revision": "scene2a_edit_v1, locked 2026-12-24"},
+    {"project_id": "ren-vs-mara", "id": "ren-sheet", "role": "character-design", "locator": "ren-vs-mara/sheets/ren-soul2-2026-12-22/REN_main_look_1f8760b6.png (Anime Studio job 1f8760b6-bbb6-43c6-be54-1c56f167fe4c)", "revision": "main look, locked 2026-12-22"},
+    {"project_id": "ren-vs-mara", "id": "mara-sheet", "role": "character-design", "locator": "ren-vs-mara/sheets/mara-soul2-2026-12-22/MARA_main_look_fded5545.png (Anime Studio job fded5545-48bd-4fa9-b492-7e6ca6883878)", "revision": "main look, locked 2026-12-22"},
+    {"project_id": "ren-vs-mara", "id": "katana", "role": "prop-design", "locator": "ren-vs-mara/sheets/new-assets-2026-12-23/katana_fa7cbfc6.png (job fa7cbfc6-8a71-45de-9382-4d557039294e)", "revision": "main look, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "shadow-dagger", "role": "prop-design", "locator": "ren-vs-mara/sheets/new-assets-2026-12-23/shadow-dagger_34b5ffb4.png (job 34b5ffb4-5490-4350-94db-0899c83a0052)", "revision": "main look, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "veil-inside-eye-level", "role": "location-design", "locator": "ren-vs-mara/sheets/new-assets-2026-12-23/veil-inside-eye-level-b_d11eaaeb.png (job d11eaaeb-fb75-4d29-9f76-2018a9610c11)", "revision": "extra look, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "veil-inside-high-angle", "role": "location-design", "locator": "ren-vs-mara/sheets/new-assets-2026-12-23/veil-inside-from-above_c336c84d.png (job c336c84d-f8af-40c2-b00f-6bd5693740c7)", "revision": "extra look, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "veil-outside", "role": "location-design", "locator": "ren-vs-mara/sheets/new-assets-2026-12-23/veil-exterior-a_fbf7bfe7.png (job fbf7bfe7-8683-4286-b58b-c5d2188b632c)", "revision": "main look, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "crossroads", "role": "location-design", "locator": "ren-vs-mara/sheets/crossroads-2026-12-22/option2_diagonal-corner_14c2241e.png (job 14c2241e-bf75-4ea2-b53e-3fda53ed7078)", "revision": "main look, locked 2026-12-22"},
+    {"project_id": "ren-vs-mara", "id": "watch-hp-0", "role": "prop-design", "locator": "ren-vs-mara/sheets/wrist-watch-2026-12-23/screens/screen_hp-0_26dcc59d.png (job 26dcc59d-0adf-4979-8de4-24c58ac1ef05)", "revision": "screen, locked 2026-12-23"},
+    {"project_id": "ren-vs-mara", "id": "watch-level-up", "role": "prop-design", "locator": "ren-vs-mara/sheets/wrist-watch-2026-12-23/screens/screen_level-up_ee5036a6.png (job ee5036a6-fffe-4d27-9426-fe3d264eeab2)", "revision": "screen, locked 2026-12-23"}
+  ],
+  "constraints": [
+    "Original project: research uses only this project's BIBLE.md, the locked sheets and their NOTES.md, the locked cuts and storyboard records of Scenes 1, 2A and 2B, and the director's decisions recorded in this folder.",
+    "Keep the bible's agreed story for Scenes 3, 4 and 5, including the Scene 3 build agreed on 2026-12-24 and REN's win. Staging inside those beats is open.",
+    "REN is 17: blows land and cloth tears, with no blood and no wounds. Damage shows on cloth and asphalt only and disappears when the dome lifts.",
+    "No music in the takes; one score for the finished film (decided 2026-12-24).",
+    "Scenes 3 and 4 are wordless apart from shouts and breathing; Scene 5 has MARA's one off-screen line.",
+    "Render route: Anime Studio, Shounen Action style, English, 24 fps for the fight scenes, 16:9, sound on, scene type fight; each prompt at most 5,000 characters, with at most 10 reference images.",
+    "Do not show or describe the Scene 1 watch message.",
+    "Paid work needs a fresh quote and the director's explicit approval. No earlier approval carries over."
+  ],
+  "unknowns": [
+    "Audience and publication platform are not recorded in the project.",
+    "The full-film frame offset of Scene 3's first frame has not been measured (the locked cuts of Scenes 1, 2A and 2B run about 97.6 s).",
+    "MARA's private motive, rank and history are not written in the bible.",
+    "Scene lengths are estimates of about 45 s each."
+  ],
+  "panels": []
+}

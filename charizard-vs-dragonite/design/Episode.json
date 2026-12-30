@@ -17,7 +17,12 @@
     "lance": "LANCE (left column, Lance's row): spiky red hair, navy gold-trimmed cape, red jacket; a confident, warm voice.",
     "dragonite": "DRAGONITE (left column, Dragonite's row): big tan dragon, cream belly, small teal wings, two antennae.",
     "light": "Morning sun throughout: clear sky.",
-    "look": "Hand-drawn 2D anime, with the character designs of the sheet: clean thin digital line, flat cel colour with one hard shadow, bright saturated sky and crisp sunlight; fast moves drawn with smears and speed lines. Green grass, blue stream, white lab; fire is flat orange shapes, wind white curves. No text, subtitles or captions. No glow, bloom or lens flares, no flash frames."
+    "look": "Hand-drawn 2D anime, with the character designs of the sheet: clean thin digital line, flat cel colour with one hard shadow, bright saturated sky and crisp sunlight; fast moves drawn with smears and speed lines. Green grass, blue stream, white lab; fire is flat orange shapes, wind white curves. No text, subtitles or captions. No glow, bloom or lens flares, no flash frames.",
+    "ash2": "ASH (left column, top row): red-and-white cap, blue vest, white shirt, green backpack; an eager voice.",
+    "pikachu2": "PIKACHU (top row, on Ash's left shoulder): stays on his shoulder.",
+    "charizard2": "CHARIZARD (left column, second row): orange winged dragon, cream belly, teal wing undersides, tail flame always lit.",
+    "lance2": "LANCE (left column, third row): spiky red hair, navy gold-trimmed cape, red jacket; a confident, warm voice.",
+    "dragonite2": "DRAGONITE (left column, bottom row): big tan dragon, cream belly, small teal wings, two antennae."
   },
   "scenes": [
     {
@@ -92,11 +97,11 @@
       "prompt": [
         "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only voices, breathing and sound effects. Rushing wind, a charging whine, the beam's roar, heavy hits; silence after the last blow, then a roar.",
         "",
-        "REFERENCE SHEET. The first frame is not part of the film: it is a reference sheet. Left column: the characters in rows, each with front, back and face views. Right side: the empty ranch behind the lab. The sheet is silent: no voice is heard until the film has started. Hold it for an instant, then hard cut to the film, full frame; never show the sheet or its panels again.",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a reference sheet. Left column, top to bottom, each with front, back and face views: Ash with Pikachu on his left shoulder, Charizard, Lance, Dragonite. Right side: the empty ranch behind the lab, the lab and windmill on the right, a stream with a footbridge on the left. The sheet is silent: no voice is heard until the film has started. Hold it for an instant, then hard cut to the film, full frame; never show the sheet or its panels again.",
         "",
         "31-second hand-drawn anime film fight scene: on the ranch behind Professor Oak's lab, Charizard baits two Hyper Beams from Dragonite, strikes during each recharge with Dragon Tail and wins, and Lance shakes Ash's hand.",
         "",
-        "CHARACTERS. {lance} {dragonite} {charizard} {ash} {pikachu} No blood. Damage stays once done. Nobody else anywhere.",
+        "CHARACTERS. {lance2} {dragonite2} {charizard2} {ash2} {pikachu2} No blood. Damage stays once done. Nobody else anywhere.",
         "",
         "EDITING. 12 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. Screen direction kept across cuts: the beam always fires north, away from the lab. {light}",
         "",
@@ -129,7 +134,14 @@
         "charizard": "agreed",
         "dragonite": "agreed",
         "ground": "agreed"
-      }
+      },
+      "folder_id": "c34629a2-cab5-40e5-9204-3bd51192fedf",
+      "status": "sent",
+      "job_id": "df382466-0f6e-4230-81a7-2445cb4bb6a9"
     }
-  ]
+  ],
+  "images": {
+    "sheet2": "371f35c0-f6fc-4e8e-93f2-bf0c76276245"
+  },
+  "batch_limit": 12
 }

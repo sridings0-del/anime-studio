@@ -35,6 +35,6 @@
 
 ## Holds
 
-- **Draft route.** Higgsfield's safety system refused both opening reference sheets on 2026-12-30 and refunded them (Workflow-Findings 29). The drafts wait for the director to choose a route.
+- **Draft route.** Higgsfield's safety system refused both opening reference sheets on 2026-12-30, then the Kling draft that opened on the director's own sheet (Workflow-Findings 29-31). All were refunded. The drafts wait for the director to choose a route.
 - **1080p finalise.** Quote L3 (155 credits) needs its own approval after the drafts.
 Research: [research/sources.md](research/sources.md) and [research/pack](research/pack). Test findings: [Workflow-Findings.md](Workflow-Findings.md).

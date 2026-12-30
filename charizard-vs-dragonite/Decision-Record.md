@@ -88,7 +88,7 @@ The exit holds: both Pokémon can still fly, Ash still leaves for Vermilion City
 ## 5. Next action
 
 - **Prompts:** follow the new prompting rules. Each shot gets one visible habit and one change, and costs, reasons and card IDs stay out of the render text.
-- **Draft pass, 2026-12-30:** [Episode.json](design/Episode.json) compiles both scenes with `episode.py` (11 and 12 shots; 786 and 730 words). Both opening sheets were refused by the safety system and refunded (L13, L14), so no video was submitted. Net spend is still 8.75 credits, and 65.50 of the approval remains. The next route is the director's choice (finding 29).
+- **Draft pass, 2026-12-30:** [Episode.json](design/Episode.json) compiles both scenes with `episode.py` (11 and 12 shots; 786 and 730 words). Both opening sheets were refused by the safety system and refunded (L13, L14), so no video was submitted. Net spend is still 8.75 credits, and 65.50 of the approval remains. The director then made a sheet in Gemini; with its unrequested props row painted out it opened the clip 2 draft, which Kling rendered and then refused (finding 31). That was refunded too (L16, L17). The next route is the director's choice.
 - **Pilot question:** can Kling 4.5, given a reference sheet, keep both Pokémon on model through the timed shots and show the recharge clearly?
 - **Stop condition:** if either draft is refused by moderation, or loses a Pokémon's identity, stop and report. No disguised names and no re-tries without approval.
 - **Draft-pass quote (L2, approved as L4), 74.25 credits:**

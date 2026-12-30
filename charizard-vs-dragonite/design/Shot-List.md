@@ -19,12 +19,14 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r1. Built from [beat p
   - shot 11: Twister pushes him north into the trench.
 - **Reverse shots 9 and 13b** look west over Lance's shoulder, so north is frame right there and the lab and barn are small in the background. Each opens on Lance in the foreground, so the change of view reads at once.
 
-**Location.** The ranch behind Professor Oak's Laboratory, as in the approved ranch board. The lab and its windmill stand at the field's west edge. The stream runs north to south along the east side, behind Lance, with a footbridge south-east of him. The open, empty far field is to the north, inside the far fence, and the barn stands outside that fence to the north-west. See the [location plan](boards/location-plan-v3.png).
+**Location.** The ranch behind Professor Oak's Laboratory, as in the approved ranch board. The lab and its windmill stand at the field's west edge. The stream runs north to south along the east side, behind Lance, with a footbridge south-east of him. The open, empty far field is to the north, inside the far fence, and the barn stands outside that fence to the north-west. See the [location plan](boards/location-plan-v3.png), locked by the director on 2026-12-30.
+
+**Ash's Pokémon (2026-12-30).** The director chose Pikachu, Lucario and Greninja. Pikachu rides on Ash's left shoulder in every shot with Ash. Lucario and Greninja watch from the field's west edge, south of the lab and clear of the beam lane. They appear in shot 1 and in the closing wide of shot 15, and every other shot frames them out. None of them fights.
 
 | Shot | Film time (s) | Frames | Beat | What the viewer sees first | Action and attack count | Camera | Sound | Reason to cut |
 |---|---|---|---|---|---|---|---|---|
 | **Clip 1** | | | | | | | | |
-| 1 | 0.0–3.0 | 0–71 | B1 | The ranch at morning: the lab and windmill, the stream and footbridge, Ash's Pokémon in the field | Dragonite's shadow sweeps the grass. Heads turn up. | High wide, slow push | Birds, wind, a deep wingbeat | The shadow passes, so we look up |
+| 1 | 0.0–3.0 | 0–71 | B1 | The ranch at morning: the lab and windmill, the stream and footbridge. Ash, with Pikachu on his shoulder, stands in the field with Charizard; Lucario and Greninja are by the lab | Dragonite's shadow sweeps the grass. Heads turn up. | High wide, slow push | Birds, wind, a deep wingbeat | The shadow passes, so we look up |
 | 2 | 3.0–6.0 | 72–143 | B1 | Lance on Dragonite's back as it lands, east side | Lance: "Congratulations, Monarch. One battle, one Pokémon?" Charizard steps up beside Ash and glares. | Mid two-shot from the south, Ash left | Landing thud, Lance's line | Charizard's glare meets Dragonite's |
 | 3 | 6.0–10.0 | 144–239 | B2 | Charizard's chest swelling | Ash: "Flamethrower!" **Attack 1:** the fire hits Dragonite square. It stands and takes it, barely marked. | Low, from behind Charizard's left shoulder | Roar, fire, Dragonite's calm grunt | Dragonite's wings start to beat |
 | 4 | 10.0–14.0 | 240–335 | B3 | Dragonite's wings beating, wind spinning | Lance: "Twister." **Attack 2:** the vortex rises. Charizard takes off and rides its edge. | Wide, rising with Charizard | Wind roar | Charizard bursts out of the vortex's top |
@@ -39,7 +41,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r1. Built from [beat p
 | 12 | 43.0–48.0 | 1032–1151 | B8 | Dragonite bracing at the trench's edge | **Attack 9:** Body Press clips Charizard. His tail flame gutters. | Low in the trench, looking up | Impact, the flame sputtering | Light gathers at Dragonite's mouth |
 | 13 | 48.0–53.0 | 1152–1271 | B9 | Light gathering, very close | Lance: "Hyper Beam." **Attack 10:** Dragonite fires north down the trench. Charizard launches straight up out of it through the edge of the beam, which grazes him. | Close on Dragonite (13a), then over Lance's shoulder looking west as Charizard rises (13b) | Charge whine, beam, Charizard's roar | Dragonite freezes again |
 | 14 | 53.0–56.0 | 1272–1343 | B10 | Charizard high above the frozen Dragonite | Ash: "Finish it, Dragon Tail!" **Attack 11:** the tail comes down. Dragonite falls and can't battle. | High, looking down, steady through the contact | Whoosh, decisive impact, then a held silence | Dragonite lands on its back |
-| 15 | 56.0–60.0 | 1344–1439 | B11 | Lance kneeling beside Dragonite | Lance thanks Dragonite, shakes Ash's hand and smiles. Charizard roars a flame at the sky. | Mid two-shot, then a wide of the ranch | Soft score, the roar | End |
+| 15 | 56.0–60.0 | 1344–1439 | B11 | Lance kneeling beside Dragonite | Lance thanks Dragonite, shakes Ash's hand and smiles. Charizard roars a flame at the sky. Lucario and Greninja watch from the west edge in the closing wide. | Mid two-shot, then a wide of the ranch | Soft score, the roar | End |
 
 **Counts.** 11 attacks, matching the beat plan and the combat review. The first committed threat is at 6.0 s in shot 3. The beat plan put it at 5.0 s, because shot 2 needs Lance's line. The review allows 1 s of board drift. Recount at the animatic.
 

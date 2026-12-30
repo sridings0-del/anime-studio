@@ -1,6 +1,6 @@
 # Charizard vs Dragonite
 
-**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r1 · **Stage:** pre-production (designs locked)
+**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r1 · **Stage:** pre-production (designs and location plan locked)
 
 ## Director's brief (2026-12-29)
 
@@ -10,7 +10,7 @@
 - **Subjects:** A is Ash's Charizard, B is Lance's Dragonite. One on one, with an open winner.
 - **Rights:** this is a fan work using characters The Pokémon Company owns. See [AI and rights](../studio/AI-and-Rights.md).
 
-## Decisions (2026-12-29)
+## Decisions (2026-12-29 unless dated)
 
 1. **Moment:** Journeys, after Ash becomes Monarch (option B).
 2. **Format:** about 60 s, 16:9, 24 fps, for YouTube. Ash and Lance are on screen and call moves in short English lines.
@@ -27,10 +27,11 @@
 
    The director made three of the sheets himself after the platform refused them twice. He removed the rejected files from this PC and from Higgsfield.
 
+8. **Location plan (2026-12-30):** the director locked [plan v3](design/boards/location-plan-v3.png), so the design pack now passes `check_pack.py --ready`.
+9. **Ash's Pokémon (2026-12-30):** the director chose Pikachu, Lucario and Greninja and added their images to Higgsfield: his own Gemini sheet for Pikachu, and anime model sheets for Lucario and Greninja (third-party images, as in decision 5). All three are locked in the design pack and assigned to their Elements. Pikachu rides on Ash's shoulder. Lucario and Greninja watch from the field's west edge in shots 1 and 15.
+
 ## Holds
 
-- **Location plan.** [Plan v3](design/boards/location-plan-v3.png) follows the approved ranch, with the stream and footbridge to the east and the barn north-west outside the far fence. The director has to lock it before any paid shot work (`check_pack.py --ready`).
-- **Ash's Pokémon and Pikachu.** Shot 1 shows Ash's Pokémon watching, but none of them has a design, and Pikachu appears nowhere. The director decides whether to add them or keep them off screen.
+- **Greninja and canon.** Ash's Greninja stays in Kalos after he visits it in JN108, so it wouldn't be at the ranch in JN135 (Workflow-Findings 25). Waiting on the director: keep it as a knowing departure, or not.
 - **1080p finalise.** Quote L3 (155 credits) needs its own approval after the drafts.
-
 Research: [research/sources.md](research/sources.md) and [research/pack](research/pack). Test findings: [Workflow-Findings.md](Workflow-Findings.md).

@@ -2,7 +2,7 @@
 
 **Project / unit / revision:** `charizard-vs-dragonite` / `battle` / r1 · **Source step:** combat-design-review · **Next step:** pilot (the first paid draft pass)
 **Date / reviewer:** 2026-12-29 / Kiro (preparing agent and reviewer in one pass; no independent reviewer)
-**Recommendation: READY FOR THE DRAFT PASS once the director locks location plan v3.** The draft-pass quote (L2) is already approved (L4), and 65.50 credits of it remain.
+**Recommendation: READY FOR THE DRAFT PASS.** The design pack passes `check_pack.py --ready` since the director locked plan v3 on 2026-12-30. The draft-pass quote (L2) is already approved (L4), and 65.50 credits of it remain. Clip 1 waits for the director's answer on Greninja (finding 25).
 **Review 2 (2026-12-29):** the approved ranch board has a stream, a footbridge and a barn, and no pond. The beat plan (v2), boards (v3), location plan (v3), cues and adaptation record now follow it, and a fresh Combat Design Review passed. Attacks and timings are unchanged. Review 1's record and release are kept in [research/pack/superseded](research/pack/superseded).
 **First issue:** found and fixed at boards v1. A Hyper Beam fired east would have flown at Lance, who stands east. Boards v2 fire north. Nothing else failed in review.
 **Credit status:** no authority implied. The quote and the director's approval are separate entries in the [ledger](Ledger.csv).
@@ -12,7 +12,7 @@
 - **Input:** the director's brief and the seven decisions of 2026-12-29 in the [README](README.md).
 - **Research:** [research pack r1](research/pack/05-Board-Brief.md), built and checked by `canon.py` under the director's evidence waiver. 28 entries rest on the waiver.
 - **Combat Design Review:** [beat plan v2](design/Beat-Plan.md). All six findings PASS. `combat.py --verify` passes on [Storyboard-Input-v2.json](research/pack/Storyboard-Input-v2.json).
-- **Designs:** all five are locked with the director's approval in [Design-Pack.csv](design/Design-Pack.csv). The ranch plan is the one required item still unlocked.
+- **Designs:** all eight characters and places, and the location plan, are locked with the director's approval in [Design-Pack.csv](design/Design-Pack.csv). Pikachu, Lucario and Greninja were added on 2026-12-30 from the director's images.
 - **Content check:** baseline only. This PC holds no other indexed projects, so comparison coverage is unknown.
 - **Format:** YouTube 16:9, 24 fps, 60.0 s (1,440 frames). Drafts at 480p, final at 1080p.
 - **Rights:** fan work, unpublished. Generated images and video stay out of the public repo (see [.gitignore](.gitignore)).
@@ -57,7 +57,7 @@ The exit holds: both Pokémon can still fly, Ash still leaves for Vermilion City
 - **Map:** [location plan v3](design/boards/location-plan-v3.png), drawn from the approved ranch board. It has a north arrow, a rough 10 m scale and the landmarks: the lab and windmill to the west, the stream and footbridge to the east, and the barn north-west outside the far fence. The empty far field lies to the north, the beam lane points north only, and two camera positions are marked.
 - **Research and design differ.** The research describes the ranch with a pond and the lab on a hill (S10, S2, S11). The director's references and the approved board show the field by the lab, with a stream, a footbridge and the lab at field level. The film follows the approved design.
 - **Scale:** Charizard is 1.7 m and Dragonite 2.2 m (official Pokédex, S14 and S15), so Charizard is a head shorter in every two-shot.
-- **State that persists:** the torn turf after shot 6; the trench from shot 9 onwards; Dragonite's stiff right arm after shot 10; Charizard's low tail flame from shot 12.
+- **State that persists:** Pikachu on Ash's left shoulder throughout; Lucario and Greninja at the west edge; the torn turf after shot 6; the trench from shot 9 onwards; Dragonite's stiff right arm after shot 10; Charizard's low tail flame from shot 12.
 
 ## 3. Boards and technical preparation
 
@@ -74,17 +74,17 @@ The exit holds: both Pokémon can still fly, Ash still leaves for Vermilion City
 | Cause, choice, cost and payoff | Every beat changes position, health or knowledge | Adaptation record | Pass | — |
 | Body mechanics and power rules | The recharge freeze follows every beam | Shots 9b, 13b | Pass | Check on the drafts |
 | Cut, contact, silhouette and direction | The trainers' axis holds; the reverses are motivated | v1 failed (beam towards Lance); v2 and v3 pass | Pass | Check on the drafts |
-| Designs on model | Every character and the place locked before paid shot work | Five designs locked; the plan waits for the director | Pending | The director locks plan v3 |
+| Designs on model | Every character and the place locked before paid shot work | Eight designs and plan v3 locked; `--ready` passes | Pass | Check every character on model in the drafts |
 | Identity, inherited states, joins | Join 8 → 9 is independent | Planned only | Unknown | Check on the drafts |
 | Light, effects, crop, small screen | "No flash frames" written into every cue | Planned only | Unknown | Delivery check on the drafts |
 | Unbriefed 1× read | The bait and the two recharges read without labels | The director watched animatic v2 cold on 2026-12-29: "looks good in concept". v3 changes only the place | Pass (concept) | Repeat on the drafts |
 | Render feasibility, rights, inputs | The service may refuse protected characters | It refused three of five design sheets, twice; the director made those sheets himself | Unknown for video | The draft pass answers it |
 
-**Not done:** a moving layout of the bait exchange, and boards of the strongest rejected alternative (Lance firing early). Both are recorded as gaps. Shot 1 asks for Ash's Pokémon in the field, but none of them has a design, and Pikachu appears nowhere (finding 23).
+**Not done:** a moving layout of the bait exchange, and boards of the strongest rejected alternative (Lance firing early). Both are recorded as gaps. Greninja at the ranch departs from canon, because Ash's Greninja lives in Kalos at this point (finding 25).
 
 ## 5. Next action
 
-- **Before the draft pass:** the director locks location plan v3 and decides about Ash's Pokémon and Pikachu.
+- **Before clip 1:** the director decides whether Greninja stays (finding 25). Clip 2 doesn't depend on it, apart from the closing wide.
 - **Pilot question:** can Kling 4.5, given a reference sheet, keep both Pokémon on model through the timed shots and show the recharge clearly?
 - **Stop condition:** if either draft is refused by moderation, or loses a Pokémon's identity, stop and report. No disguised names and no re-tries without approval.
 - **Draft-pass quote (L2, approved as L4), 74.25 credits:**

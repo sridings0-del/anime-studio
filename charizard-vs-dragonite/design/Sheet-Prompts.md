@@ -30,11 +30,16 @@ Draw every character and the place this film needs, and nothing else:
 - All full-body figures are drawn to one scale so their heights compare; feet visible. Neutral standing pose, arms slightly away from the body.
 - The attached pictures are the characters and the place: keep each one's face, hair, skin tone, body type, every clothing piece and colour, marks and carried items exactly as shown.
 - No text of any kind anywhere on the sheet: no names, captions, labels, letters, numbers, logos or borders.
+- No props or objects of any kind: no Poké Balls, phones or items, only the seven characters and the ranch.
 
 Style: current Japanese TV anime in clean digital cel. Thin, even dark outlines; flat colour with exactly one hard-edged shadow tone per colour; no texture. The background is a lineless digital painting with brushed clouds. Bright and grain-free.
 ```
 
+The no-props line was added on 2026-12-30, after Gemini added a props row to the first sheet unasked.
+
 ## Sheet 2: clip 2 (30–60 s)
+
+**Done (2026-12-30).** The director's Gemini sheet (upload 23356977) with its unrequested props row painted out: `sheets/clip2_sheet_23356977_noprops.jpg`, Higgsfield upload 371f35c0 in the Takes folder.
 
 Attach six: Lance, Dragonite, Charizard, Ash, Pikachu and the ranch. Leave Lucario and Greninja out.
 

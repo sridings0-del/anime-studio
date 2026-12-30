@@ -1,0 +1,70 @@
+{
+  "schema": "combat-design/v1",
+  "project_id": "ren-vs-mara",
+  "unit_id": "first-clash",
+  "revision": "r1",
+  "source_step": "character-research",
+  "input_sha256": "57e4997eb1075ca6ddc1c74daa0f60b21707c464937e7dd035893b155f77b672",
+  "design_version": "first-clash fight plan r1 (ren-vs-mara/first-clash/Fight-Plan-r1.md, 2026-12-30): Scenes 3, 4 and 5 as one 135-second duel",
+  "reviewer": "Kiro (agent) as fight director, preparing and reviewing in one pass on 2026-12-30. Evidence is proposed (a written timed plan); nothing has been boarded or filmed. An independent check of the boards by the director or another agent is still owed.",
+  "scope_and_intent": "The whole first duel, from the locked end of Scene 2B to the dome lifting at the end of Scene 5. At the end the viewer should understand that REN won by learning MARA's habit of striking from behind and baiting it with the mark he placed in Scene 4, that MARA was winning inside his guard and lost because she took him for a speedster, and that every mark and tear is gone when the dome lifts.",
+  "research_check": "PASS",
+  "pace": {
+    "seconds": 135,
+    "first_threat_s": 2.5,
+    "attacks": 34,
+    "strikes": 32,
+    "landed": 3,
+    "guarded": 13,
+    "offensive_specials": 6,
+    "comparison": "Window: unit 0-135 s of the proposed plan (Scenes 3, 4 and 5 at 45 s each), 34 committed attacks, 0.25 per second over the full window; Scene 3 alone has 19 in 45 s. Comparison: the superseded prompts for the same three scenes in this project (scenes/scene-3_the-flurry.txt, scene-4_acceleration.txt, scene-5_the-finish.txt), counted by the same rules over the same 135 s: about 30 attacks (17, 3 and about 10). Limits: both are written plans, not footage; the approved pacing brief is the bible's (a fast, dynamic exchange of strikes in Scene 3, reveals and a trap in Scenes 4 and 5) and the director's note that momentum died after the first swing in Scene 3's first pilot. No external work was compared; this is an original project."
+  },
+  "fighters": [
+    {
+      "subject": "REN",
+      "signature_id": "A1",
+      "use_and_response": "A1, the sweeping sword arc, opens the duel (3.02) and drives MARA's single blade back across the junction (3.02-3.04, matchup X1). Her answer is the crossed-dagger bind on the line she has read from his follow-through (3.06). His later signatures build on it: the accelerated sweep (4.05-4.06), the tag (4.17) and the deceleration (5.12).",
+      "adjustment": "Inside her guard the arc is useless, so he switches to short parries and gives ground (3.07-3.10), then takes height on the kerb for one huge breakout arc (3.11). In Scene 4 he compresses the same arc with acceleration; in Scene 5 he fights the throws with short bats and dodges and keeps the arc for the decisive flat strike.",
+      "limit_and_cost": "The wide follow-through leaves his far side open, which costs him the bind, the slit sleeve and the ground to the kerb. His power shows no strain but its hourglass tell invites the speedster reading; the stumble exposes his back for real."
+    },
+    {
+      "subject": "MARA",
+      "signature_id": "B3",
+      "use_and_response": "B3, the crossed-dagger bind, stops his arc dead a hand's width from her face (3.06) after she forms the second dagger (3.05). REN's best answer, his free left hand, comes at once (3.07); she beats it by releasing first and dropping inside his guard, where her reverse-grip stabs slit his sleeve (3.08-3.09).",
+      "adjustment": "Against acceleration the same bind arrives a split second late (4.05) and she takes the hip blow, so she changes route: into her own shadow before his follow-up and up behind him (4.08-4.10). In Scene 5 she escalates to thrown and recalled daggers and the shadows of the whole junction before rising from his own shadow (5.01-5.10).",
+      "limit_and_cost": "Both blades are committed while she binds; she must be inside his reach to hurt him; she has to take form to strike from a shadow, and in Scene 4 she stays to bind his dive instead of sinking again, which costs her the mark."
+    }
+  ],
+  "criteria": {
+    "action_density": {
+      "decision": "PASS",
+      "evidence": "Plan counts for 0-135 s: 34 attacks, 32 strikes, 3 landed, 13 guarded, 16 missed, 6 offensive specials; first committed attack at 2.5 s. Scene 3 carries 19 attacks in 45 s with no gap over 5 s and a second attacker answering inside each recovery (3.03, 3.07, 3.08). The quiet stretches are named decisions: REN's thumb on the hourglass (3.12), the reveal of the outline (4.01-4.03), REN on the dome choosing the tag (4.13-4.16) and the aftermath after HP 0% (5.15-5.19). Momentum changes at 3.06, 3.11, 4.06, 4.12, 4.17, 5.05 and 5.12. Against the superseded design for the same 135 s (about 30 attacks) the plan adds the free-hand answer, the thrust into the opening and the accelerated follow-up.",
+      "next_test": "Time the boards for all three scenes, recount attacks per scene on the same rules, and check that no stretch other than the four named decision beats runs over 5 s without a committed threat. Watch the first Scene 3 drafts muted at 1x for the 0:04-0:07 slowdown the director saw on the first pilot."
+    },
+    "signature_techniques": {
+      "decision": "PASS",
+      "evidence": "REN's A1 sweeping arc wins the opening and forces her to change (X1, 3.02-3.04); its wide follow-through is the clue she exploits. MARA's B3 bind stops it and gets her inside (X2, 3.06-3.07). Each fighter's power signature then changes the problem: A3 acceleration beats her inside game (X3), B5 answers speed from behind (X4), A5 places the mark instead of a cut (X5), B6 and A6 decide the finish (X7). Each technique gets a visible result and a reply.",
+      "next_test": "On the boards, check that the arc's wide follow-through and the crossed daggers read in silhouette at thumbnail size, and that the second dagger forms only in her left hand at 3.05."
+    },
+    "combat_intelligence": {
+      "decision": "PASS",
+      "evidence": "MARA: the follow-through clue (3.04-3.05) changes her to the bind; REN's even parry rhythm (3.08) is beaten by a delayed third stab; the afterimages (4.07) make her read him as a speedster and choose her shadow (4.08). REN: her rise behind him (4.10-4.11) is the clue he turns into bait, facing the sun so his own shadow lies behind him and stumbling on a Scene 3 crack (5.08-5.10). Best answers are tested: REN's free left hand in the bind (3.07) is tried and beaten by her early release; MARA's ranged option from the pole's shadow (5.08) is used once before she commits. Every reaction follows a cue the responder could perceive: a shoulder turn, a hiss of smoke, a shadow rippling.",
+      "next_test": "Board the first frame on which each defender can perceive the cue (3.07 shoulder turn, 4.11 hiss, 5.10 shadow ripple) and check that no answer starts before it. In the muted 1x screening ask a fresh viewer who changed tactics in each scene."
+    },
+    "power_escalation": {
+      "decision": "PASS",
+      "evidence": "Scene 3 is skill only, with the hourglass dark; REN loses the inside game (slit sleeve, kerb) and spends the reveal of acceleration in Scene 4, showing his tell. MARA escalates from one blade to two, then to shadow travel against speed. REN escalates from speed to the tag, giving up a cut for a certain finish; MARA escalates to the full range of her shadows and the throws, then commits to the close finish; REN spends his last secret, deceleration through the mark. Costs: REN's exposed back, MARA's committed blades and the mark she took by staying to bind.",
+      "next_test": "At timed boards, confirm that each escalation follows a visible failure of the previous tactic (3.06 after 3.02-3.04; 4.01 after 3.09-3.10; 4.08 after 4.06; 5.12 after 5.10) and that the hourglass stays dark until 4.01."
+    },
+    "environmental_consequences": {
+      "decision": "PASS",
+      "evidence": "B1: three arcs crack the asphalt (3.04) and the breakout cuts a gash (3.11); the cracks persist and one is the cover story for REN's stumble (5.08). B2: the kerb behind REN removes his retreat (3.10) and becomes a step for height (3.11). B3: the dome's inner surface becomes a landing and launch point and ripples where he touches it (4.13-4.16). B4: the long low-sun shadows are MARA's routes (4.08-4.10, 5.05-5.10), and REN's own shadow, placed behind him by facing the sun, becomes the trap (5.09-5.10). B5: everything is restored when the dome lifts (5.16-5.17).",
+      "next_test": "Draw the location plan with the four corners, the pole's shadow and the sun side, mark the crack positions from 3.04 and 3.11, and check at layout that the 5.08 stumble lands on one of them and that REN's shadow falls behind him in 5.09."
+    },
+    "character_potential": {
+      "decision": "PASS",
+      "evidence": "REN's best options are all considered: acceleration is held back through Scene 3 (A-restraint, the dark hourglass) and spent when skill fails; he cannot slow her before the tag (world rule), and on the dive he takes the tag instead of a cut; his free hand is used in the bind. MARA's best options are used at the right moments: the bind, the shadow escape from his follow-up, the ambush, the ranged throws and the decoy in the pole's shadow; she declines a second sink before the dive to bind his blade, and declines a ranged finish because the stumble looks real and she believes he is only fast. Neither fighter's competence is lowered to stretch the fight.",
+      "next_test": "At boards, check that MARA's decision beats (4.15, 5.08) show why she declines the safer option, and that REN's restraint in Scene 3 reads as a choice (the grin and the thumb on the hourglass at 3.12) rather than a missing ability."
+    }
+  }
+}

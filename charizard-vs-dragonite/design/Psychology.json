@@ -1,0 +1,190 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "boards",
+  "picture_id": "boards-v3",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 1440,
+  "design_ref": "combat-pass-3684b170ed960fbe3504ab174df82c4bfc4c1e91fe95bbdedf8550f6323a6906",
+  "performances": [
+    {
+      "fighter": "Ash's Charizard",
+      "stakes": "Proving his valley training against a Champion's ace, and his old rivalry with Dragonite",
+      "baseline": "Proud and eager; closes in fast and roars after a hit",
+      "entry": {
+        "feeling": "eager to prove his valley training",
+        "carry": "chest out, tail flame high"
+      },
+      "turns": [
+        {
+          "decision": "A-hang",
+          "before": {
+            "feeling": "eager to prove his valley training",
+            "carry": "chest out, tail flame high"
+          },
+          "after": {
+            "feeling": "stung but patient on Ash's call",
+            "carry": "tight jaw and a restless tail while circling"
+          },
+          "pressure": "Body Press slams him into the turf",
+          "impulse": "charge straight back in",
+          "display": "obeys Ash and hides the sting",
+          "face": "glares at Dragonite from the torn turf, jaw clenched",
+          "face_frame": 470,
+          "body": "takes off and circles instead of charging",
+          "body_frame": 600,
+          "tell": "C4",
+          "response": "B-withhold",
+          "alternative": "charge straight back in for another Slash"
+        },
+        {
+          "decision": "A-bait",
+          "before": {
+            "feeling": "stung but patient on Ash's call",
+            "carry": "tight jaw and a restless tail while circling"
+          },
+          "after": {
+            "feeling": "committed and sure Lance will bite",
+            "carry": "wings folded, tail flame flaring"
+          },
+          "pressure": "Lance holds the beam and smiles, and waiting longer gives up the initiative",
+          "impulse": "dive now while the line looks certain",
+          "display": "a straight dive that looks reckless",
+          "face": "his eyes narrow on Lance's smile",
+          "face_frame": 700,
+          "body": "folds the wings and dives straight",
+          "body_frame": 730,
+          "tell": "C6",
+          "response": "B-fire",
+          "alternative": "keep circling"
+        },
+        {
+          "decision": "A-strike",
+          "before": {
+            "feeling": "committed and sure Lance will bite",
+            "carry": "wings folded, tail flame flaring"
+          },
+          "after": {
+            "feeling": "fierce and sure of the plan",
+            "carry": "breathing hard, tail flame high"
+          },
+          "pressure": "Dragonite freezes in the recharge, the opening Ash waited for",
+          "impulse": "strike before it can move",
+          "display": "a fast, clean spin",
+          "face": "his eyes lock on the frozen Dragonite",
+          "face_frame": 800,
+          "body": "spins into Dragon Tail",
+          "body_frame": 816,
+          "tell": "",
+          "response": "",
+          "alternative": "Flamethrower from range"
+        },
+        {
+          "decision": "A-escape",
+          "before": {
+            "feeling": "fierce and sure of the plan",
+            "carry": "breathing hard, tail flame high"
+          },
+          "after": {
+            "feeling": "fighting spirit after the graze",
+            "carry": "tail flame low, one wing dragging"
+          },
+          "pressure": "pinned in the trench as light gathers at point-blank range",
+          "impulse": "brace and take it",
+          "display": "launches straight up through the beam's edge",
+          "face": "his eyes snap up to the gathering light",
+          "face_frame": 1202,
+          "body": "launches straight up",
+          "body_frame": 1205,
+          "tell": "",
+          "response": "",
+          "alternative": "brace and take the beam"
+        }
+      ],
+      "exit": {
+        "feeling": "fighting spirit after the graze",
+        "carry": "tail flame low, one wing dragging"
+      }
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "stakes": "Lance's one battle with the new Monarch, and Dragonite's pride as a Champion's partner",
+      "baseline": "Calm and patient; takes a hit to show strength and waits for a certain line",
+      "entry": {
+        "feeling": "calm confidence",
+        "carry": "steady stance, wings half folded"
+      },
+      "turns": [
+        {
+          "decision": "B-withhold",
+          "before": {
+            "feeling": "calm confidence",
+            "carry": "steady stance, wings half folded"
+          },
+          "after": {
+            "feeling": "amused patience",
+            "carry": "head tracking the circling Charizard, beam held back"
+          },
+          "pressure": "Charizard hangs back out of the beam's line",
+          "impulse": "fire at the circling target",
+          "display": "Lance smiles and keeps the beam back",
+          "face": "Lance smiles; Dragonite's eyes follow Charizard",
+          "face_frame": 680,
+          "body": "turns on the spot without rising",
+          "body_frame": 640,
+          "tell": "C5",
+          "response": "A-bait",
+          "alternative": "fire at the circling Charizard"
+        },
+        {
+          "decision": "B-herd",
+          "before": {
+            "feeling": "amused patience",
+            "carry": "head tracking the circling Charizard, beam held back"
+          },
+          "after": {
+            "feeling": "stung into pressing",
+            "carry": "right arm tucked, harder wingbeats"
+          },
+          "pressure": "the beam missed and Dragon Tail hurt its arm",
+          "impulse": "fire again at once",
+          "display": "Lance turns to pressure instead",
+          "face": "glares at Charizard as it recovers",
+          "face_frame": 870,
+          "body": "the left wing leads a harder Twister",
+          "body_frame": 920,
+          "tell": "",
+          "response": "",
+          "alternative": "fire again at once"
+        },
+        {
+          "decision": "B-held-beam",
+          "before": {
+            "feeling": "stung into pressing",
+            "carry": "right arm tucked, harder wingbeats"
+          },
+          "after": {
+            "feeling": "certain of the win, then caught out",
+            "carry": "frozen in the recharge, right arm still tucked"
+          },
+          "pressure": "Charizard is pinned low in the trench",
+          "impulse": "end it point-blank",
+          "display": "lowers its head and gathers light",
+          "face": "its eyes narrow on Charizard in the trench",
+          "face_frame": 1150,
+          "body": "braces at the trench's edge and fires",
+          "body_frame": 1200,
+          "tell": "C11",
+          "response": "A-escape",
+          "alternative": "Body Press again"
+        }
+      ],
+      "exit": {
+        "feeling": "certain of the win, then caught out",
+        "carry": "frozen in the recharge, right arm still tucked"
+      }
+    }
+  ]
+}

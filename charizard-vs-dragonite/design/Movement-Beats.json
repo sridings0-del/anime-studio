@@ -1,0 +1,139 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "boards",
+  "picture_id": "boards-v3",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 1440,
+  "design_ref": "combat-pass-3684b170ed960fbe3504ab174df82c4bfc4c1e91fe95bbdedf8550f6323a6906",
+  "fighters": [
+    {
+      "fighter": "Ash's Charizard",
+      "entry": {
+        "lead": "left foot forward",
+        "guard": "wings half open",
+        "phase": "standing ready beside Ash"
+      },
+      "beats": [
+        {
+          "option": "home",
+          "decisions": [
+            "A-close"
+          ],
+          "visible_frame": 350,
+          "evidence": "Shot 5: the Wing Attack pass climbs into a turn back toward Dragonite",
+          "interrupted": "Dragonite holds its ground, so Charizard lands short and goes for Slash instead of the spin",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "close",
+          "decisions": [
+            "A-grab"
+          ],
+          "visible_frame": 415,
+          "evidence": "Shot 6a: lands on both feet and closes on foot",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "punish",
+          "decisions": [
+            "A-strike"
+          ],
+          "visible_frame": 830,
+          "evidence": "Shot 10: drops in on the frozen Dragonite and spins",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": "A-strike"
+        },
+        {
+          "option": "punish",
+          "decisions": [
+            "A-finish"
+          ],
+          "visible_frame": 1290,
+          "evidence": "Shot 14: the last Dragon Tail from above, with no climb after",
+          "interrupted": "",
+          "injury": "tail-flame-low",
+          "fatigue": true,
+          "pressure": ""
+        }
+      ],
+      "exit": {
+        "lead": "right foot forward",
+        "guard": "wings spread wide",
+        "phase": "landing after the final Dragon Tail"
+      }
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "entry": {
+        "lead": "both feet square",
+        "guard": "forearms low",
+        "phase": "landing from flight"
+      },
+      "beats": [
+        {
+          "option": "home",
+          "decisions": [
+            "B-pin"
+          ],
+          "visible_frame": 260,
+          "evidence": "Shot 4: Twister from a planted stance",
+          "interrupted": "Charizard rides the vortex's edge and closes in, so the beam never follows",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "answer",
+          "decisions": [
+            "B-press"
+          ],
+          "visible_frame": 430,
+          "evidence": "Shots 6a and 6b: forearm guard, then Body Press",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "beam",
+          "decisions": [
+            "B-fire"
+          ],
+          "visible_frame": 760,
+          "evidence": "Shot 9: head lowered, light gathers, the beam fires north",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "beam",
+          "decisions": [
+            "B-held-beam"
+          ],
+          "visible_frame": 1190,
+          "evidence": "Shot 13: fires from the trench's edge with the right arm tucked",
+          "interrupted": "",
+          "injury": "right-arm-stiff",
+          "fatigue": false,
+          "pressure": "B-held-beam"
+        }
+      ],
+      "exit": {
+        "lead": "none, lying down",
+        "guard": "none",
+        "phase": "lying on its back"
+      }
+    }
+  ]
+}

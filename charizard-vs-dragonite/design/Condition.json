@@ -1,0 +1,444 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r1",
+  "source_step": "boards",
+  "picture_id": "boards-v3",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 1440,
+  "design_ref": "combat-pass-3684b170ed960fbe3504ab174df82c4bfc4c1e91fe95bbdedf8550f6323a6906",
+  "fighters": [
+    {
+      "fighter": "Ash's Charizard",
+      "rules": {
+        "power": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "frames_per_point": 24,
+        "moves": {
+          "A1": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 60
+          },
+          "A2": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 60
+          },
+          "A3": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 20
+          },
+          "A4": {
+            "cost": 2,
+            "minimum": 2,
+            "reset": 60
+          },
+          "circle": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "dive": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 50
+          },
+          "launch": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 30
+          }
+        }
+      },
+      "entry": {
+        "reserve": 9,
+        "breath": "even, rested at the lab",
+        "support": "both feet on the grass beside Ash",
+        "wait": 0,
+        "injuries": {}
+      },
+      "events": [
+        {
+          "kind": "act",
+          "frame": 170,
+          "decision": "",
+          "move": "A1",
+          "output": 2,
+          "adjustment": "Opens from range with both feet planted",
+          "breath": "a long exhale with the fire",
+          "support": "both feet planted beside Ash",
+          "evidence": "Shot 3, cue F1"
+        },
+        {
+          "kind": "act",
+          "frame": 340,
+          "decision": "A-close",
+          "move": "A2",
+          "output": 3,
+          "adjustment": "Rides the vortex's edge and comes out in a Wing Attack pass",
+          "breath": "a quick breath at the top of the vortex",
+          "support": "airborne",
+          "evidence": "Shots 4 and 5, cue W1"
+        },
+        {
+          "kind": "act",
+          "frame": 410,
+          "decision": "A-grab",
+          "move": "A3",
+          "output": 2,
+          "adjustment": "Lands short and closes on foot for Slash",
+          "breath": "breath held into the claws",
+          "support": "lands on both feet",
+          "evidence": "Shot 6a"
+        },
+        {
+          "kind": "act",
+          "frame": 600,
+          "decision": "A-hang",
+          "move": "circle",
+          "output": 0,
+          "adjustment": "Takes off and circles high out of the beam's line instead of closing",
+          "breath": "deep breaths between wingbeats",
+          "support": "airborne, circling",
+          "evidence": "Shots 7 and 8"
+        },
+        {
+          "kind": "rest",
+          "frame": 714,
+          "start": 691,
+          "gain": 1,
+          "price": "Gives Lance the first move",
+          "breath": "breath settles in a long glide",
+          "support": "airborne, gliding",
+          "evidence": "Shot 8: the held stretch"
+        },
+        {
+          "kind": "act",
+          "frame": 725,
+          "decision": "A-bait",
+          "move": "dive",
+          "output": 2,
+          "adjustment": "Folds his wings and dives straight at Dragonite",
+          "breath": "breath held through the dive",
+          "support": "airborne, diving",
+          "evidence": "Shot 9a"
+        },
+        {
+          "kind": "act",
+          "frame": 816,
+          "decision": "A-strike",
+          "move": "A4",
+          "output": 3,
+          "adjustment": "Spins in the recharge and lands Dragon Tail",
+          "breath": "a sharp exhale on the spin",
+          "support": "lands, then spins on both feet",
+          "evidence": "Shot 10, cue DT1"
+        },
+        {
+          "kind": "injury",
+          "frame": 1100,
+          "clue": "C10",
+          "id": "tail-flame-low",
+          "limit": {
+            "site": "tail flame",
+            "sign": "the tail flame burns low and flickers",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          },
+          "breath": "winded by the Body Press",
+          "support": "down on one knee in the trench",
+          "evidence": "Shot 12, cues BP2 and FL1"
+        },
+        {
+          "kind": "act",
+          "frame": 1205,
+          "decision": "A-escape",
+          "move": "launch",
+          "output": 2,
+          "adjustment": "Launches straight up out of the trench through the beam's edge",
+          "breath": "a gasp as the beam grazes him",
+          "support": "airborne, climbing",
+          "evidence": "Shot 13b, cue HB2"
+        },
+        {
+          "kind": "act",
+          "frame": 1280,
+          "decision": "A-finish",
+          "move": "A4",
+          "output": 2,
+          "adjustment": "Comes down from above with his last Dragon Tail",
+          "breath": "a long final exhale",
+          "support": "lands heavily beside Dragonite",
+          "evidence": "Shot 14, cue DT2"
+        }
+      ],
+      "exit": {
+        "reserve": 1,
+        "breath": "a long final exhale",
+        "support": "lands heavily beside Dragonite",
+        "wait": 0,
+        "injuries": {
+          "tail-flame-low": {
+            "site": "tail flame",
+            "sign": "the tail flame burns low and flickers",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          }
+        }
+      }
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "rules": {
+        "power": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "frames_per_point": 24,
+        "moves": {
+          "brace": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "B3": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 80
+          },
+          "B2": {
+            "cost": 1,
+            "minimum": 2,
+            "reset": 50
+          },
+          "hold": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "B1": {
+            "cost": 2,
+            "minimum": 3,
+            "reset": 125
+          },
+          "yield": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          }
+        }
+      },
+      "entry": {
+        "reserve": 7,
+        "breath": "calm",
+        "support": "both feet planted east of the field's middle",
+        "wait": 0,
+        "injuries": {}
+      },
+      "events": [
+        {
+          "kind": "act",
+          "frame": 175,
+          "decision": "B-take",
+          "move": "brace",
+          "output": 0,
+          "adjustment": "Stands still and takes the Flamethrower on the chest",
+          "breath": "a slow, calm breath",
+          "support": "both feet planted mid-field",
+          "evidence": "Shot 3, cue F1"
+        },
+        {
+          "kind": "act",
+          "frame": 250,
+          "decision": "B-pin",
+          "move": "B3",
+          "output": 2,
+          "adjustment": "Beats its wings into a Twister to pin Charizard at range",
+          "breath": "steady",
+          "support": "both feet planted",
+          "evidence": "Shot 4, cue T1"
+        },
+        {
+          "kind": "act",
+          "frame": 420,
+          "decision": "B-press",
+          "move": "B2",
+          "output": 3,
+          "adjustment": "Guards the Slash with the forearm and slams with Body Press",
+          "breath": "a grunt on contact",
+          "support": "drops its full weight onto Charizard",
+          "evidence": "Shot 6b, cue BP1"
+        },
+        {
+          "kind": "act",
+          "frame": 640,
+          "decision": "B-withhold",
+          "move": "hold",
+          "output": 0,
+          "adjustment": "Holds Hyper Beam and turns to track the circling Charizard",
+          "breath": "slow",
+          "support": "both feet planted, turning on the spot",
+          "evidence": "Shot 8"
+        },
+        {
+          "kind": "rest",
+          "frame": 737,
+          "start": 690,
+          "gain": 2,
+          "price": "Lets Charizard choose the next exchange",
+          "breath": "calm",
+          "support": "both feet planted",
+          "evidence": "Shot 8: Lance smiles and waits"
+        },
+        {
+          "kind": "act",
+          "frame": 760,
+          "decision": "B-fire",
+          "move": "B1",
+          "output": 3,
+          "adjustment": "Fires Hyper Beam north at the straight dive",
+          "breath": "a long roar through the beam",
+          "support": "both feet braced",
+          "evidence": "Shot 9, cues HB1 and TR1"
+        },
+        {
+          "kind": "injury",
+          "frame": 860,
+          "clue": "C8",
+          "id": "right-arm-stiff",
+          "limit": {
+            "site": "right arm",
+            "sign": "holds the right arm stiffly against its side",
+            "blocks": [],
+            "cap": 3,
+            "delay": 8
+          },
+          "breath": "gasps in the recharge",
+          "support": "frozen in place, then staggers",
+          "evidence": "Shot 10, cue DT1"
+        },
+        {
+          "kind": "act",
+          "frame": 920,
+          "decision": "B-herd",
+          "move": "B3",
+          "output": 2,
+          "adjustment": "Twister with the left wing leading herds Charizard into the trench",
+          "breath": "harder breaths",
+          "support": "both feet planted, right arm tucked",
+          "evidence": "Shot 11, cue T2"
+        },
+        {
+          "kind": "act",
+          "frame": 1080,
+          "decision": "",
+          "move": "B2",
+          "output": 2,
+          "adjustment": "Body Press led by the left shoulder into the trench",
+          "breath": "a grunt on contact",
+          "support": "lands at the trench's edge",
+          "evidence": "Shot 12, cue BP2"
+        },
+        {
+          "kind": "rest",
+          "frame": 1185,
+          "start": 1138,
+          "gain": 2,
+          "price": "Gives Charizard time to see the light gather",
+          "breath": "draws a long breath as light gathers",
+          "support": "braced at the trench's edge",
+          "evidence": "Shots 12 and 13a: light gathers"
+        },
+        {
+          "kind": "act",
+          "frame": 1190,
+          "decision": "B-held-beam",
+          "move": "B1",
+          "output": 3,
+          "adjustment": "Fires the held Hyper Beam north down the trench at close range",
+          "breath": "a roar through the beam",
+          "support": "braced at the trench's edge",
+          "evidence": "Shot 13, cue HB2"
+        },
+        {
+          "kind": "injury",
+          "frame": 1310,
+          "clue": "C13",
+          "id": "knocked-out",
+          "limit": {
+            "site": "whole body",
+            "sign": "falls on its back and can't get up",
+            "blocks": [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "cap": 0,
+            "delay": 0
+          },
+          "breath": "a long, spent exhale",
+          "support": "flat on its back",
+          "evidence": "Shot 14, cue DT2"
+        },
+        {
+          "kind": "act",
+          "frame": 1350,
+          "decision": "B-yield",
+          "move": "yield",
+          "output": 0,
+          "adjustment": "Stays down while Lance kneels beside it and thanks it",
+          "breath": "slow, steady breaths",
+          "support": "lying on its back, Lance's hand on its shoulder",
+          "evidence": "Shot 15"
+        }
+      ],
+      "exit": {
+        "reserve": 3,
+        "breath": "slow, steady breaths",
+        "support": "lying on its back, Lance's hand on its shoulder",
+        "wait": 0,
+        "injuries": {
+          "right-arm-stiff": {
+            "site": "right arm",
+            "sign": "holds the right arm stiffly against its side",
+            "blocks": [],
+            "cap": 3,
+            "delay": 8
+          },
+          "knocked-out": {
+            "site": "whole body",
+            "sign": "falls on its back and can't get up",
+            "blocks": [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "cap": 0,
+            "delay": 0
+          }
+        }
+      }
+    }
+  ]
+}

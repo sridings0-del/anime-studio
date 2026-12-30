@@ -1,9 +1,10 @@
-# Pre-production decision record: review 2
+# Pre-production decision record: review 3
 
 **Project / unit / revision:** `charizard-vs-dragonite` / `battle` / r1 · **Source step:** combat-design-review · **Next step:** pilot (the first paid draft pass)
 **Date / reviewer:** 2026-12-29 / Kiro (preparing agent and reviewer in one pass; no independent reviewer)
-**Recommendation: READY FOR THE DRAFT PASS.** The design pack passes `check_pack.py --ready` since the director locked plan v3 on 2026-12-30. The draft-pass quote (L2) is already approved (L4), and 65.50 credits of it remain. Clip 1 waits for the director's answer on Greninja (finding 25).
+**Recommendation: READY FOR THE DRAFT PASS.** The design pack passes `check_pack.py --ready` since the director locked plan v3 on 2026-12-30. The draft-pass quote (L2) is already approved (L4), and 65.50 credits of it remain. The director keeps Greninja for now (finding 25).
 **Review 2 (2026-12-29):** the approved ranch board has a stream, a footbridge and a barn, and no pond. The beat plan (v2), boards (v3), location plan (v3), cues and adaptation record now follow it, and a fresh Combat Design Review passed. Attacks and timings are unchanged. Review 1's record and release are kept in [research/pack/superseded](research/pack/superseded).
+**Review 3 (2026-12-30):** the four fight modules added on GitHub that day (movement, body mechanics, condition and psychology) now apply. The [fight cards](design/Fight-Cards.md) and their records were written and checked, and a fresh Combat Design Review passed with them bound. Attacks and timings are unchanged. Review 2 moved to the superseded folder too.
 **First issue:** found and fixed at boards v1. A Hyper Beam fired east would have flown at Lance, who stands east. Boards v2 fire north. Nothing else failed in review.
 **Credit status:** no authority implied. The quote and the director's approval are separate entries in the [ledger](Ledger.csv).
 
@@ -11,7 +12,8 @@
 
 - **Input:** the director's brief and the seven decisions of 2026-12-29 in the [README](README.md).
 - **Research:** [research pack r1](research/pack/05-Board-Brief.md), built and checked by `canon.py` under the director's evidence waiver. 28 entries rest on the waiver.
-- **Combat Design Review:** [beat plan v2](design/Beat-Plan.md). All six findings PASS. `combat.py --verify` passes on [Storyboard-Input-v2.json](research/pack/Storyboard-Input-v2.json).
+- **Combat Design Review:** [beat plan v2](design/Beat-Plan.md) with the [fight cards](design/Fight-Cards.md) and [movement cards](design/Movement.json) bound. All six findings PASS. `combat.py --verify` passes on [Storyboard-Input-v3.json](research/pack/Storyboard-Input-v3.json).
+- **Fight records:** `check_movement.py` passes 2 movement cards and replays 8 movement beats, leaving 7 decisions unscored (finding 28). `check_condition.py` replays 23 condition events and `check_psychology.py` 7 acting turns with 4 linked responses. Body mechanics are text cards only, because no 3D samples exist.
 - **Designs:** all eight characters and places, and the location plan, are locked with the director's approval in [Design-Pack.csv](design/Design-Pack.csv). Pikachu, Lucario and Greninja were added on 2026-12-30 from the director's images.
 - **Content check:** baseline only. This PC holds no other indexed projects, so comparison coverage is unknown.
 - **Format:** YouTube 16:9, 24 fps, 60.0 s (1,440 frames). Drafts at 480p, final at 1080p.
@@ -31,12 +33,12 @@
 
 ## Combat Design Review
 
-Version beat-plan-v2 · input r1 · research PASS · release `combat-pass-882e2a3a…` · reviewer Kiro · comparison BW116 (summaries only). Review 1 (beat-plan-v1, release `combat-pass-d2ffd933…`) is superseded.
+Version beat-plan-v2 with fight cards v1 · input r1 · research PASS · release `combat-pass-3684b170…` · reviewer Kiro · comparison BW116 (summaries only). Reviews 1 and 2 (releases `combat-pass-d2ffd933…` and `combat-pass-882e2a3a…`) are superseded.
 
 | Criterion | Planned evidence / beat | Actual shot, frame or gap | Decision | Smallest repair and retest |
 |---|---|---|---|---|
-| Action density | 0–60 s window, first threat at 5.0 s, 11 attacks, 6 strikes, 5 hits, 1 guarded, 11 specials | Boards v3: 11 attacks, first at 6.0 s (shot 3), 1 s of board drift | PASS | Recount on the drafts |
-| Signature techniques | Dragon Tail in a forced recharge; Hyper Beam held back | Shots 9–10 and 13–14 | PASS | Check that the glow and the recharge freeze read with sound off |
+| Action density | 0–60 s window, first threat at 5.0 s, 11 attacks, 6 strikes, 5 hits, 1 guarded, 11 specials | Boards v3: 11 attacks, first at 6.0 s (shot 3), 1 s of board drift. Recovery is about 60 frames after each Dragon Tail and 125 after each Hyper Beam (condition record) | PASS | Recount on the drafts |
+| Signature techniques | Dragon Tail in a forced recharge; Hyper Beam held back; each fighter's movement card | Shots 9–10 and 13–14; Dragonite's herd is led by the left side after the arm injury | PASS | Check that the glow and the recharge freeze read with sound off |
 | Combat intelligence | The bait (A-bait), the herding (B-herd) | [Adaptation.json](design/Adaptation.json) checks clean: 15 decisions, 1 trap | PASS | Lance's smile (shot 8) and the trench (shot 11) must be visible on screen |
 | Power escalation | Fire, then close range, then the bait, then a close-range held beam | Shots 3 → 6 → 9 → 13 | PASS | Each step is caused by the last failure |
 | Environmental consequences | Torn turf on the open grass; the trench made in shot 9 is reused in shots 11–13 and ends short of the far fence | [VFX-Cues.csv](design/VFX-Cues.csv) checks clean: 14 cues | PASS | The trench stays in the same place in every later shot; the lab, barn and footbridge stay out of the beam lane |
@@ -75,16 +77,17 @@ The exit holds: both Pokémon can still fly, Ash still leaves for Vermilion City
 | Body mechanics and power rules | The recharge freeze follows every beam | Shots 9b, 13b | Pass | Check on the drafts |
 | Cut, contact, silhouette and direction | The trainers' axis holds; the reverses are motivated | v1 failed (beam towards Lance); v2 and v3 pass | Pass | Check on the drafts |
 | Designs on model | Every character and the place locked before paid shot work | Eight designs and plan v3 locked; `--ready` passes | Pass | Check every character on model in the drafts |
+| Movement, condition and acting | Each fighter reads by movement; costs carry forward; reactions sit inside decision windows | The movement, condition and acting records replay clean | Pass (records only) | Muted test on the drafts |
 | Identity, inherited states, joins | Join 8 → 9 is independent | Planned only | Unknown | Check on the drafts |
 | Light, effects, crop, small screen | "No flash frames" written into every cue | Planned only | Unknown | Delivery check on the drafts |
 | Unbriefed 1× read | The bait and the two recharges read without labels | The director watched animatic v2 cold on 2026-12-29: "looks good in concept". v3 changes only the place | Pass (concept) | Repeat on the drafts |
 | Render feasibility, rights, inputs | The service may refuse protected characters | It refused three of five design sheets, twice; the director made those sheets himself | Unknown for video | The draft pass answers it |
 
-**Not done:** a moving layout of the bait exchange, and boards of the strongest rejected alternative (Lance firing early). Both are recorded as gaps. Greninja at the ranch departs from canon, because Ash's Greninja lives in Kalos at this point (finding 25).
+**Not done:** a moving layout of the bait exchange, and boards of the strongest rejected alternative (Lance firing early). Both are recorded as gaps. Greninja at the ranch departs from canon, because Ash's Greninja lives in Kalos at this point; the director keeps it for now (finding 25).
 
 ## 5. Next action
 
-- **Before clip 1:** the director decides whether Greninja stays (finding 25). Clip 2 doesn't depend on it, apart from the closing wide.
+- **Prompts:** follow the new prompting rules. Each shot gets one visible habit and one change, and costs, reasons and card IDs stay out of the render text.
 - **Pilot question:** can Kling 4.5, given a reference sheet, keep both Pokémon on model through the timed shots and show the recharge clearly?
 - **Stop condition:** if either draft is refused by moderation, or loses a Pokémon's identity, stop and report. No disguised names and no re-tries without approval.
 - **Draft-pass quote (L2, approved as L4), 74.25 credits:**

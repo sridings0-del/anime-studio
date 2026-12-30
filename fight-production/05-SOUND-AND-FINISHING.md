@@ -6,6 +6,8 @@
 
 For a researched fight, use the [character and canon brief](../studio/Character-Research.md) and current review sheet. For every sound that changes a decision, mark its source, who could hear it and the first plausible response. Keep audience-only music separate from sounds available to the participants. Check the edit, dialogue, graphics, captions and ability cues for premature reveals or details from another era. Recheck the protected exit after the last cut.
 
+For [signature rhythm](Movement.md), listen to the separation of foot plant, guard contact and reply. A missing follow-up leaves a missing impact. Keep each fighter’s spacing audible under the score. Compare the same cut muted so an accent never has to invent the distinction.
+
 For [cumulative exertion](Condition.md), place breaths against real effort and recovery. Preserve a cut-off exhale over the edit. Match weaker output to the material response and audible tail. Keep distinct breath rhythms for both fighters. Check silence before adding a cue that might reveal a hidden injury.
 
 For [performance under pressure](Psychology.md), carry the breath phase across the edit. Try thinning the score under a withheld reply. Keep foot friction and cloth in time with the decision. Confirm whether any breath is close enough to be heard by the rival and avoid announcing recovery ahead of the movement.

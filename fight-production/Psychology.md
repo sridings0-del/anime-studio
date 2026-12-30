@@ -8,6 +8,8 @@ Use this pass wherever pressure changes a decision. Start with the current chara
 
 When an emotion changes the fighter’s willingness to commit, compare the new choice with [remaining physical capacity](Condition.md). Keep fear, resolve and composure distinct from grip, available power and recovery time. Show the cost that survives the emotional change.
 
+Read the [movement card](Movement.md) before assigning strain. A fighter who usually leaves early may abandon a second effort under pressure. Another may stay planted too long. Show the difference in the first decision their opponent can actually see.
+
 ## Direct both sides
 
 1. **Establish a habit in motion.** What do they want to protect? How do they usually look at a target, breathe, carry their hands and finish a familiar movement? Pick an individual habit the audience can recognise at speed. Give the opponent an equally specific objective.

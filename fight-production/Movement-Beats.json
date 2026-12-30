@@ -1,0 +1,30 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "",
+  "picture_id": "",
+  "basis": "",
+  "fps": "",
+  "total_frames": 0,
+  "design_ref": "",
+  "fighters": [
+    {
+      "fighter": "",
+      "entry": {"lead": "", "guard": "", "phase": ""},
+      "beats": [
+        {
+          "option": "",
+          "decisions": [""],
+          "visible_frame": null,
+          "evidence": "",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        }
+      ],
+      "exit": {"lead": "", "guard": "", "phase": ""}
+    }
+  ]
+}

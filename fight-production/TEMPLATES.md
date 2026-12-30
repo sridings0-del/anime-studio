@@ -26,6 +26,9 @@ Invented premise or departure, protected exit and open decisions:
 Before committing to an answer, identify the first cue the defender can perceive.
 Do not rely on excluded variants, knowledge of the future or an unverified claim.
 
+For each fighter, write the movement card below. Rehearse the same threat
+with both performers. Show what survives when their best route is denied.
+
 BRIEF:
 Duration and desired ending:
 Fighter A wants / style / limits / habit:
@@ -52,6 +55,25 @@ intentional crossing shown; re-establish geography. Show contact and consequence
 6. Deliver a complete timed scene plan plus minimal pilot proposal for hardest exchange:
 local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
+```
+
+### Movement card
+
+Use [signature movement](Movement.md) once per fighter during research and the timed proposal. Compare the answers after writing them independently. Carry the observable part into the shot prompt.
+
+```text
+Project / unit / revision / source step / fighter / version / evidence and confidence
+Objective / preferred distance / loaded side / step order / path across the floor
+First protected line / receiving action / free hand / movement after a miss
+Ordinary opening / commitment gaps / contact or miss / return to guard
+Current move IDs in preferred order / required cue / response if denied / price
+Habit the rival can see / possible misread / strongest credible counter
+Pressure trigger / visible impulse / risk taken or refused
+Exhaustion / first omitted effort / retained accent / opportunity surrendered
+Injury / affected side and function / substitute support / remaining restriction
+Shared threat / different solution / reason this belongs to this fighter
+Muted test / earliest identifying frame / viewer answer or unknown / smallest fix
+Exit lead / guard / unfinished action / remaining recovery / next entry
 ```
 
 ### Fighter condition

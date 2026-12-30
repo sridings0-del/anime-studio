@@ -6,6 +6,8 @@
 
 For a researched fight, take a copy of 07-Review.md from the [current research pack](../studio/Character-Research.md). Check each change in tactics against the acting fighter’s motive, condition, equipment, ability variant and personal knowledge at that instant. Mark the first frame a new cue could reach the responder. If an edit removes the discovery, repair the cue or revise the response. Track what the audience knows separately. Check the proposed exit against the next protected event or authorised departure.
 
+Check [movement identity](Movement.md) at the first defence, failed follow-up and final reset. Hide appearance and sound cues in a test copy. Ask which performer moved and why. Compare the real gap between attempts with the plan, then verify the lead, guard and unfinished motion at the join. Record an untested reading as unknown.
+
 For [physical deterioration](Condition.md), compare the last supported effort, next usable frame, breath, restricted side and effect reach across each join. Check the event that bought any recovery. The [optional condition check](check_condition.py) replays a written cut against its tactical and acting evidence.
 
 For [emotional continuity](Psychology.md), compare the last readable eyeline, breath, hand tension, goal and tactical cost with the next entry. Test the decision muted at 1×. The [optional performance check](check_psychology.py) compares timing, state and rival access with the tactical record.

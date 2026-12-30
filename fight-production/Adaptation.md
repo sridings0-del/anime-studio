@@ -20,6 +20,8 @@ Before choosing the best response, test it against [the responder’s current co
 
 ## 1. Keep the fighter recognisable
 
+Start with each [movement card](Movement.md). Distinguish what the opponent can learn from the public tell and what belongs only to the performer. A deliberate break in rhythm should pay off the earlier spacing or cost the fighter a familiar exit.
+
 Take one **signature** from the current card that will survive a change, such as a quick retreat, an exact guard, a favoured rhythm or a refusal to risk a bystander. Name the **limit** that makes it expensive. Then vary one readable part of the performance and show what it costs.
 
 | What changes | How it reads in motion | Price to show |

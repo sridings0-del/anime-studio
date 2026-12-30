@@ -1,0 +1,34 @@
+{
+  "project_id": "",
+  "unit_id": "",
+  "revision": "",
+  "source_step": "character-research",
+  "fps": "",
+  "fighters": [
+    {
+      "fighter": "",
+      "finding": "",
+      "signature": "",
+      "footwork": "",
+      "defence": "",
+      "rhythm": "",
+      "reset": "",
+      "tell": "",
+      "pressure": "",
+      "injury": "",
+      "fatigue": "",
+      "fatigue_at": null,
+      "options": [
+        {
+          "id": "home",
+          "moves": ["", ""],
+          "gaps": [[null, null]],
+          "retain": "",
+          "action": "",
+          "if_denied": "",
+          "cost": ""
+        }
+      ]
+    }
+  ]
+}

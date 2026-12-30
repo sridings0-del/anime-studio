@@ -1,0 +1,5 @@
+project_id,entry_id,date,kind,credits,unit_id,shot_id,job_id,ref,by,evidence,notes
+ren-vs-mara,B1,2026-12-30,balance,2319.76,,,,,Kiro,Higgsfield balance tool on 2026-12-30 (plan: ultra),First balance in this ledger. Earlier spend on this project is recorded in scenes/README.md and the sheets' NOTES.md files.
+ren-vs-mara,Q1,2026-12-30,quote,270,first-clash,,,,Kiro,"estimate_video_cost 2026-12-30: animation_studio_video, 45 s, 480p, 2 takes = 90 credits","Two 480p drafts per scene for Scenes 3, 4 and 5: 6 takes x 45 s x 1 credit/s."
+ren-vs-mara,Q2,2026-12-30,quote,540,first-clash,,,,Kiro,"estimate_video_cost 2026-12-30, same rate as Q1","Four 480p drafts per scene, as in the Scene 3 trial: 12 takes x 45 s x 1 credit/s."
+ren-vs-mara,Q3,2026-12-30,quote,337.5,first-clash,,,,Kiro,"estimate_video_cost 2026-12-30: animation_studio_video, 45 s, 1080p, 1 take = 112.5 credits","Later step: finalize one selected draft per scene to 1080p: 3 x 45 s x 2.5 credits/s. Quote again before running."

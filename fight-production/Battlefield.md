@@ -6,6 +6,8 @@ Use this pass when a fighter deliberately changes the arena or when damage chang
 
 **Write the second use first.** If a floor collapses, decide who will have to shorten a stride, give up a route or spend an ability. Then stage the action that breaks it. Replay the exchange with the floor intact. If every move still works for the same reason, reconsider the change or treat it as background action.
 
+For a [contested turn or throw](Contact.md), locate the searching foot and the possible landing on the updated map. Test the catch step against remaining ground. Carry any displacement, debris or lost support into both fighters’ next choices.
+
 ## Place the work in the pipeline
 
 1. **After research, during the timed proposal**, list what each fighter can reach, see and afford before and after the change. Give both a credible way to benefit. Feed the chosen exchange into the existing [Combat Design Review](../studio/Combat-Design-Review.md), particularly intelligence, escalation and environmental consequences.

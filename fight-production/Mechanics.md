@@ -42,6 +42,10 @@ In the existing [combat review](../studio/Combat-Design-Review.md), include retu
 
 These are animation choices. A different technique, shared training, impairment or non-human body may call for different sequencing. Preserve an established exception and show its consequences.
 
+### When the receiver keeps contact
+
+Move into [close-quarters choreography](Contact.md) at the first sustained touch. Preserve the strike’s clock and anatomical side. A parry may redirect the incoming glove into a clear gap while the forearm stays connected. Mark the new patch and its release separately. Track the other hand, both supports and the turn into a save or fall. Inspect these contacts beyond the small surface measured by a strike proxy.
+
 ## Compare three endings from one launch
 
 Use a digital stand-in. Keep the starting pose, support, approach, actor scale, lens and clock unchanged. Move the receiving surface. Watch an uncut neutral view at real speed, then inspect the key drawings. These proposed frame numbers illustrate a single 24 fps exercise.

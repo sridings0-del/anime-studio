@@ -26,6 +26,8 @@ Invented premise or departure, protected exit and open decisions:
 Before committing to an answer, identify the first cue the defender can perceive.
 Do not rely on excluded variants, knowledge of the future or an unverified claim.
 
+When the contact continues, give each hand one job. Carry the same patch
+until the visible release. Test the rival’s answer before choosing the outcome.
 For the critical strike, trace the chain from the floor to the contact surface.
 Give a hit, block and miss separate recoveries. Select one for the shot.
 For each fighter, write the movement card below. Rehearse the same threat
@@ -57,6 +59,23 @@ intentional crossing shown; re-establish geography. Show contact and consequence
 6. Deliver a complete timed scene plan plus minimal pilot proposal for hardest exchange:
 local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
+```
+
+### Close-quarters contact
+
+Use [the contact guide](Contact.md) for a sustained interaction. Update the card whenever pressure, control, support or the available reply changes.
+
+```text
+Project / unit / revision / source step / picture / basis / fps / local frame
+Who initiates / goal / cited rival action / perceived cue and time
+A left / A right / B left / B right, with held patch, free, posted or constrained
+Contact ID / owner and anatomical side / receiving patch / approach direction
+First touch / maintained, sliding or redirected / replacement or release frame
+A base and mark / B base and mark / pressure direction / contested footfall
+Initiative and reply / free limb or existing connection / cost / opponent’s answer
+Saved turn or fall / last support / travel / release order / first new support
+Landing response / separate recovery times / remaining motion and grip at cut
+Neutral angle / hand silhouette / floor cue / sound / FX exclusion / retake
 ```
 
 ### Strike mechanics
@@ -147,6 +166,7 @@ STATE: [world start; hands, stance, damage, prior ability, terrain].
 RULES: [world map; existing props/weapon counts; power constraints].
 No unexplained mirroring. Movement or camera crosses the axis visibly.
 
+CLOSE CONTACT IF USED: [owner and patch, opposing response, changed base, surviving grip].
 SHOTS:
 1 (0.0–X.X): [camera position, scale, height, direction]. [A targets B,
 B counters, contact or miss, bodies/weapon change, what happens next].
@@ -220,6 +240,7 @@ Never infer authorisation from the template. If a tool changes/denies action, re
 - Where applicable, did the actual cut preserve every condition, revelation, response and protected next event from the research pack? ______.
 - First pass at 1× muted: Who has initiative? Why? What is the reversal? Is the intended consequence clear?
 - Time-stamped distinct attacks: ______ ; landed hits: ______ ; blocks/parries/dodges: ______ ; changes of initiative: ______.
+- Contact check — all four hands accounted for, credible support, release, landing and wait across the join? ______.
 - Idle seconds/longest lock: ______ ; repeated angles: ______ ; deliberate pauses: ______.
 - Cue repeated and changed response visible? ______ ; power rule/payoff legible? ______.
 - Side changes shown, no silent axis flip? ______; costume/face/weapon/prop damage/landmark stable? ______.

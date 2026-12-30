@@ -8,6 +8,8 @@ For a researched fight, take a copy of 07-Review.md from the [current research p
 
 Check [body mechanics](Mechanics.md) against a fixed reference. Catch sliding supports, changing limb length, a false intersection in depth, contact effects on an empty lane and an immediate counter from an occupied stance. Verify both recovery clocks across the join. The [optional sample check](check_mechanics.py) can flag timing and world-space conflicts.
 
+For [a sustained contact](Contact.md), stop on the last clear frame before overlap, the most obscured drawing and the first clear frame afterwards. Trace all four hands back to their shoulders. Check each open grip, trapped arm, posting hand, release and new footfall. Use the [contact review](Contact-Review.html) to compare declared states on matching frames. Verify them on the selected images. A cut through a clinch cannot restore a hand or erase a landing delay.
+
 Check [movement identity](Movement.md) at the first defence, failed follow-up and final reset. Hide appearance and sound cues in a test copy. Ask which performer moved and why. Compare the real gap between attempts with the plan, then verify the lead, guard and unfinished motion at the join. Record an untested reading as unknown.
 
 For [physical deterioration](Condition.md), compare the last supported effort, next usable frame, breath, restricted side and effect reach across each join. Check the event that bought any recovery. The [optional condition check](check_condition.py) replays a written cut against its tactical and acting evidence.

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Close-quarters contact review</title>
+<style>
+:root{--ink:#10263b;--muted:#476078;--light:#ebf0ef;--edge:#cbd6d7;--sea:#00705f;--fire:#ae4621;--mint:#5fe2c6;--peach:#ff9969}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ef;color:var(--ink);font:16px/1.46 system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:25px 3vw 45px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3.1vw,42px);letter-spacing:-.045em;line-height:1.15;margin:6px 0 10px}
+h2{font-size:21px;line-height:1.2;letter-spacing:-.025em}
+header,.row,.meta,.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px}
+header{border-bottom:1px solid var(--edge);padding-bottom:14px;align-items:center}
+label,button,select,input{font:inherit}button,select,.file{background:#fff;color:var(--ink);font-weight:650;border:1px solid #bdcbce;border-radius:7px;padding:9px 14px;cursor:pointer;min-height:43px;font-size:14px}
+button:hover,.file:hover{background:#ebf6f4}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,.file:focus-within{outline:3px solid #e18143;outline-offset:3px}
+.file{position:relative;display:inline-flex;align-items:center}
+.file input{opacity:0;width:100%;height:100%;position:absolute;inset:0;cursor:pointer}
+.eyebrow,.mono,.tick,small{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+.eyebrow,small{font-weight:bold;text-transform:uppercase;font-size:12px;letter-spacing:.08em}
+.eyebrow{color:var(--sea)}.dim{color:var(--muted);font-size:14px}
+#intro{padding:32px 0}#intro p{max-width:66ch;margin:10px 0}#err{color:#a62d13;font-weight:600}
+#err:not(:empty){margin-top:15px}#err:empty{display:none}
+#identity{overflow-wrap:anywhere}
+#bar{margin:17px 0 15px;display:flex;gap:13px;align-items:center;flex-wrap:wrap}
+#counter{min-width:86px;color:var(--ink);font-size:29px;font-weight:800;letter-spacing:-.06em}
+#scrub{display:block;min-width:110px;flex:1;accent-color:var(--sea);height:28px;cursor:pointer;margin:0}
+#play{color:white;background:var(--ink);border-color:var(--ink);min-width:78px}
+.controls{gap:6px}#steps{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+#steps button{font-size:13px;padding:6px 12px;min-height:37px}
+#steps button[aria-pressed=true]{background:#d1f0e7;color:#005e51;border-color:#41947f}
+#views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:14px;align-items:start}
+.panel{background:#fff;border:1px solid var(--edge);border-radius:13px;overflow:hidden;min-width:0}
+.head{padding:15px 19px 13px;background:var(--ink);color:#fff;overflow-wrap:anywhere}
+.head small{color:#bad1db;font-size:11px}.head h2{margin-top:6px;font-size:25px}
+.head .row{align-items:baseline}.head .tag{color:#badeea;font-size:13px}
+.event{padding:13px 19px;min-height:102px;font-size:15px}
+.action{font-weight:650}.note{color:var(--muted);font-size:14px;margin-top:3px}
+.panel p{overflow-wrap:anywhere}
+.hands{background:#10263b;color:white;padding:14px 19px 12px}
+.side{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.unit{font-weight:700;overflow-wrap:anywhere;font-size:17px}
+.teal{color:var(--mint)}.orange{color:var(--peach)}
+.base{font-size:14px;margin-top:3px}.mark{font-size:13px;color:#bfd1dc;overflow-wrap:anywhere}
+.arms{margin:9px 0 13px;display:flex;gap:5px;flex-wrap:wrap}
+.arm{border:1px solid #617282;padding:3px 6px;font-size:12px;line-height:1.32;font-weight:650;border-radius:4px}
+.arm.free{color:#d1dfeb}.arm.busy{background:#e4eff2;color:var(--ink)}
+.arm.delay{color:#ffcb87;border-color:#ffcb87}
+.links{border-top:1px solid #3b5368;padding-top:9px;min-height:99px;font-size:14px}
+.link{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:3px 0;overflow-wrap:anywhere}
+.link b{font-weight:650}.link span{color:#bfd5df}.link strong{text-align:right}
+.clue{font-size:13px;margin-top:7px;color:#cddee6;overflow-wrap:anywhere}
+#compare{border-left:4px solid #137c69;background:#e0eee6;padding:10px 14px;margin:14px 0 7px;font-weight:550;font-size:14px}
+#compare.warn{background:#ffe6d5;border-color:#b54c24;color:#743313}
+.plot{padding:15px 19px 12px}.track{display:grid;grid-template-columns:47px 1fr;align-items:center;margin:4px 0;gap:6px}
+.track .mono{font-size:12px;color:var(--muted);font-weight:700}
+.lane{position:relative;height:13px;background:#e6edee;border-radius:3px;cursor:crosshair}
+.block{height:100%;position:absolute;top:0;background:var(--sea);border-right:1px solid #fff}
+.block.b{background:#be5026}.block.held{background:repeating-linear-gradient(128deg,#426477,#426477 3px,#d1dce1 3px,#d1dce1 6px)}
+.pin{position:absolute;width:2px;height:calc(100% + 10px);top:-5px;z-index:2;background:#101c2e;box-shadow:0 0 0 1px #fff;pointer-events:none}
+.ticks{display:flex;justify-content:space-between;margin-left:52px;font-size:11px;color:var(--muted)}
+.legend{display:flex;gap:7px 14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:7px 0 0}
+.legend i{width:13px;height:9px;display:inline-block;background:#00705f;margin-right:4px}
+.legend i.slash{background:repeating-linear-gradient(128deg,#426477,#426477 3px,#d1dce1 3px,#d1dce1 6px)}
+.legend i.clear{background:#e6edee;border:1px solid var(--edge)}
+details{border-top:1px solid var(--edge);margin-top:17px;padding:13px 0;color:var(--muted);font-size:14px}
+summary{cursor:pointer;font-weight:700;color:var(--ink)}details p{margin-top:8px;max-width:90ch}
+#guide{margin-top:16px}#guide:empty{display:none}
+#anchor{margin-top:8px}#anchor span{display:inline-block;margin-right:7px}
+#anchor button{font-size:13px;min-height:38px;padding:6px 10px}
+@media(max-width:740px){main{padding:15px 13px 26px}#bar{gap:8px;margin:10px 0}#counter{font-size:25px;min-width:62px}.controls{width:100%;justify-content:flex-start}.controls>*{flex:1;white-space:nowrap;padding:8px 5px}#play{min-width:65px}.head,.event,.hands,.plot{padding:12px 14px}.head h2{font-size:21px}.links{min-height:48px}.event{min-height:0}.arm{font-size:11px}.side{gap:6px}.link{font-size:13px}#steps{gap:5px;margin-bottom:10px}#steps button{font-size:12px;padding:5px 7px}header{gap:2px}.file{min-height:36px;padding:6px 11px;font-size:13px}.head .row{gap:4px}.note,.base{font-size:13px}#compare{margin:9px 0;padding:7px 10px}.plot{padding-top:10px}#bar{position:sticky;top:0;z-index:4;background:#f5f5ef;padding:5px 0}}
+</style>
+<main>
+<header><div><div class="eyebrow">Anime Studio &nbsp; / &nbsp; Action direction</div><h1>Close-quarters contact review</h1></div>
+<label class="file">Open reports<input type="file" aria-label="Open one or two contact reports" multiple id="upload" accept=".json,application/json"></label></header>
+<p id="err" role="alert"></p>
+<section id="intro">
+<h2>Trace one exchange across a cut</h2>
+<p>Open the JSON report produced by check_contact.py. To compare alternate endings, select two reports from the same unit and clock together.</p>
+<p class="dim">Review all four hands, the supports and the cost of a fall. Reports stay on this device. Loading a new file clears the previous view.</p>
+</section>
+<div id="review" hidden>
+<div id="guide"></div>
+<div id="bar"><output id="counter" for="scrub" class="mono"></output><input aria-label="Local frame" id="scrub" type="range" min="0" step="1">
+<div class="controls"><button id="play">Play</button><button id="prev">‹ Prior</button><button id="next">Next ›</button>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25" selected>¼×</option></select></div></div>
+<div id="steps"></div>
+<p id="compare" hidden></p>
+<div id="views"></div>
+<div id="anchor" class="dim"></div>
+<p id="identity" class="mono dim"></p>
+</div>
+<details><summary>Reading the contact sheet</summary>
+<p>Each lane represents a fighter’s own left or right arm. Solid colour means that hand owns a contact. Hatching means it is constrained or supporting weight. A pale lane indicates no such contact. A hand can keep a grip while its arm is held. The connection list shows both pressures.</p>
+<p>A free arm may still be committed, injured or recovering. The wait counts only contact recovery. Check the other physical limits on the condition sheet. The view holds each declared state until its next change. Several changes on a single frame appear together.</p>
+<p>Use the slider or the arrow keys for individual frames. Prior and Next jump between events. Compare both drawings and the actual footage before joining two takes. Identical declarations cannot prove that two images will match.</p>
+</details>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n}
+function add(parent,tag,cls,txt){const n=el(tag,cls,txt);parent.append(n);return n}
+const title={entry:'Entry',parry:'Parry',trap:'Limb trap',grip:'New grip',clinch:'Clinch',grapple:'Contested turn',joint:'Joint control',turn:'Balance breaks',save:'Step catches',launch:'Throw',flight:'In flight',land:'Landing',recover:'Recovery',counter:'Counter',release:'Release',start:'Starting position'};
+const bases={L:'Left foot',R:'Right foot',both:'Both feet',knee:'Knee',ground:'Floor',postL:'Left post',postR:'Right post',air:'No support'};
+const patch=s=>s.replace(/^L\./,'left ').replace(/^R\./,'right ').replace(/upper$/,'upper arm');
+const arm=x=>x==='L'?'Left':'Right';
+const F=f=>'F'+String(f).padStart(2,'0');
+let docs=[],cast=[],f=0,n=0,stops=[],running=0,slots=[],fps=24,gen=0;
+function name(a){return a==='a'?'A':a==='b'?'B':a}
+function rate(r){let a=String(r).split('/');return Number(a[0])/Number(a[1]??1)}
+function validate(x){
+ const t=x?.trace, names=Object.keys(x?.entry?.poses??{});
+ if(x?.schema!=='contact-exit/v1'||names.length!==2||!Array.isArray(t)||t.length===0||!Number.isInteger(x.total_frames)||x.total_frames<1||!Number.isFinite(rate(x.fps))||rate(x.fps)<=0||!x.entry_free)throw Error('Use a full contact report generated by check_contact.py.');
+ let last=-1;
+ for(const r of t){
+  if(!Number.isInteger(r.frame)||r.frame<last||r.frame>=x.total_frames||!names.includes(r.actor)||!Object.hasOwn(title,r.phase)||!Array.isArray(r.holds)||!Array.isArray(r.ended)||!names.every(a=>r.poses?.[a]&&Array.isArray(r.free?.[a])&&Number.isInteger(r.ready?.[a]))) throw Error('The report has missing or unordered events. Recheck the source sheet.');
+  last=r.frame;
+ }
+ return names
+}
+function stages(d){
+ const base={frame:0,phase:'start',poses:d.entry.poses,ready:d.entry.wait,holds:d.entry.holds,free:d.entry_free,ended:[],action:'Compare the incoming supports and grips.',reaction:'',actor:''};
+ return [base,...d.trace]
+}
+function state(i){return slots[i].seq.findLast(r=>r.frame<=f)}
+function busy(r,a,h){if(r.holds.some(g=>g.owner===a&&g.hand===h))return 'own';return r.free[a].includes(h)?'free':'held'}
+function setup(d,i){
+ const root=add($('views'),'section','panel'),head=add(root,'div','head'),top=add(head,'div','row');
+ add(top,'small','',d.caption||d.picture_id);add(top,'small','',d.basis+' · '+d.fps+' fps');
+ const row=add(head,'div','row'),h=add(row,'h2'),tag=add(row,'span','tag mono'),ev=add(root,'div','event'),hands=add(root,'div','hands');
+ const plot=add(root,'div','plot'),seq=stages(d),pins=[];
+ for(let j=0;j<2;j++){
+  const a=cast[j];
+  for(const hand of ['L','R']){
+   const tr=add(plot,'div','track'),lbl=add(tr,'div','mono',(j===0?'01':'02')+' / '+hand);
+   lbl.title=name(a)+' · '+arm(hand);
+   const lane=add(tr,'div','lane');
+   for(let k=0;k<seq.length;k++){
+    const r=seq[k],end=seq[k+1]?.frame??n,mode=busy(r,a,hand);
+    if(mode==='free'||end===r.frame)continue;
+    const part=add(lane,'div','block '+(j===1?'b ':'')+mode);
+    part.style.left=(100*r.frame/n)+'%';part.style.width=(100*(end-r.frame)/n)+'%';
+    part.title=name(a)+' · '+arm(hand)+' · '+F(r.frame)+'–'+F(end-1);
+   }
+   pins.push(add(lane,'span','pin'));
+   lane.onclick=e=>go(Math.floor((e.clientX-lane.getBoundingClientRect().left)/lane.clientWidth*n))
+  }
+ }
+ const ticks=add(plot,'div','ticks mono');
+ [...new Set([0,Math.round((n-1)/2),n-1])].forEach(t=>add(ticks,'span','tick',F(t)));
+ const lg=add(plot,'div','legend');
+ for(const [c,l] of [['','Owns contact'],['slash','Held or posted'],['clear','Free']]){const span=add(lg,'span');add(span,'i',c);span.append(l)}
+ return {h,tag,ev,hands,pins,seq,prev:null}
+}
+function draw(i){
+ const s=slots[i],r=state(i);
+ s.pins.forEach(p=>p.style.left=(100*(f+.5)/n)+'%');
+ if(s.prev===r && !s.counting)return r;
+ s.prev=r;s.counting=false;
+ s.h.textContent=title[r.phase];s.tag.textContent='From '+F(r.frame);
+ s.ev.replaceChildren();s.hands.replaceChildren();
+ for(const a of s.seq.filter(a=>a.frame===r.frame&&(a.phase!=='start'||r.phase==='start'))){
+  add(s.ev,'p','action',(a.actor?name(a.actor)+' · ':'')+a.action);
+  if(a.reaction)add(s.ev,'p','note',a.reaction);
+  if(a.answers)add(s.ev,'p','note','Reply to '+a.answers+' → '+a.decision);
+ }
+ const side=add(s.hands,'div','side');
+ cast.forEach((a,j)=>{
+  const box=add(side,'div'),p=r.poses[a];
+  add(box,'div','unit '+(j===0?'teal':'orange'),(j?'02  ·  ':'01  ·  ')+name(a));
+  add(box,'p','base',bases[p.base]+' · '+p.balance);
+  add(box,'p','mark',p.mark);
+  const arms=add(box,'div','arms');
+  for(const h of ['L','R']){
+   let mode=busy(r,a,h);
+   add(arms,'span','arm '+(mode==='free'?'free':'busy'),h+' '+(mode==='own'?'linked':mode==='held'&&p.base==='post'+h?'posted':mode))
+  }
+  if(r.ready[a]>f){add(arms,'span','arm delay','Wait '+(r.ready[a]-f)+'f');s.counting=true}
+ });
+ const links=add(s.hands,'div','links');
+ if(!r.holds.length)add(links,'p','clue','No contact remains.');
+ for(const a of r.holds){
+  const line=add(links,'div','link'),who=cast.indexOf(a.owner),b=cast[1-who];
+  add(line,'b',who===0?'teal':'orange',name(a.owner)+' · '+arm(a.hand));
+  add(line,'span','',a.kind+' →');add(line,'strong','',name(b)+' · '+patch(a.site));
+ }
+ const ended=s.seq.filter(a=>a.frame===r.frame).flatMap(a=>a.ended);
+ if(ended.length)add(links,'p','clue','Released at '+F(r.frame)+' · '+ended.map(h=>name(h.owner)+' '+arm(h.hand).toLowerCase()+' from '+patch(h.site)).join(', '));
+ return r;
+}
+function signature(r){return r.holds.map(h=>[h.owner,h.hand,h.site,h.kind].join('|')).sort().join(';')}
+function refresh(){
+ $('scrub').value=f;$('counter').textContent=F(f);
+ const rs=slots.map((_,i)=>draw(i));
+ $('prev').disabled=f===0;$('next').disabled=f>=n-1;
+ $('compare').hidden=rs.length<2;
+ if(rs.length===2){
+  let [x,y]=rs,issues=[];
+  if(signature(x)!==signature(y))issues.push('different contacts');
+  if(cast.some(a=>['base','balance','mark'].some(k=>x.poses[a][k]!==y.poses[a][k])))issues.push('different support or position');
+  if(cast.some(a=>Math.max(0,x.ready[a]-f)!==Math.max(0,y.ready[a]-f)))issues.push('different recovery');
+  $('compare').className=issues.length?'warn':'';
+  $('compare').textContent=issues.length?'Hold the cut at '+F(f)+' · '+issues.join(' / '):'Contact, support and remaining waits agree at '+F(f)+'. Check the drawings before cutting.'
+ }
+ for(const button of $('steps').children)button.setAttribute('aria-pressed',String(+button.dataset.f===f))
+}
+function go(value){stop();f=Math.max(0,Math.min(n-1,value));refresh()}
+function stop(){if(running)cancelAnimationFrame(running);running=0;$('play').textContent='Play'}
+function play(){
+ if(running){stop();return}
+ if(f>=n-1)go(0);
+ const start=performance.now(),origin=f;
+ $('play').textContent='Pause';
+ function tick(t){
+  const next=Math.min(n-1,origin+Math.floor(Math.max(0,t-start)*fps*Number($('speed').value)/1000));
+  if(next!==f){f=next;refresh()}
+  if(f>=n-1)stop();else running=requestAnimationFrame(tick);
+ }
+ running=requestAnimationFrame(tick)
+}
+function reset(){
+ stop();docs=[];slots=[];stops=[];cast=[];n=0;f=0;
+ for(const key of ['views','steps','guide','identity','anchor','compare','err'])$(key).replaceChildren();
+ $('review').hidden=true;$('intro').hidden=false
+}
+function mount(items,lesson){
+ reset();
+ if(items.length<1||items.length>2)throw Error('Select one report or two matching versions.');
+ cast=validate(items[0]);const d=items[0];n=d.total_frames;fps=rate(d.fps);
+ for(const x of items){
+  if(!validate(x).every(a=>cast.includes(a))||!['project_id','unit_id','revision','design_ref','source_step','basis','fps','total_frames'].every(k=>x[k]===d[k]))throw Error('Choose reports with the same project, unit, revision, design, source step, cast, basis and clock.');
+ }
+ docs=items;slots=docs.map(setup);$('scrub').max=n-1;
+ stops=[...new Set([0,n-1,...docs.flatMap(x=>x.trace.map(r=>r.frame))])].sort((a,b)=>a-b);
+ $('identity').textContent=[d.project_id,d.unit_id,d.revision,d.source_step,d.basis,n+' frames',d.fps+' fps'].join('  /  ');
+ if(lesson){
+  add($('guide'),'p','dim',lesson.intro);
+  for(const [t,label] of lesson.stops){
+   const b=add($('steps'),'button','',F(t)+' · '+label);
+   b.dataset.f=t;b.onclick=()=>go(t);
+  }
+ }else $('steps').replaceChildren();
+ const rev=$('anchor');add(rev,'span','dim','Jump to a change');
+ const picker=add(rev,'select');picker.setAttribute('aria-label','Choose event');
+ add(picker,'option','','Select frame').value='';
+ for(const t of stops){
+  const e=docs.flatMap(x=>x.trace.filter(r=>r.frame===t).map(r=>title[r.phase]));
+  add(picker,'option','',F(t)+' · '+([...new Set(e)].join(' / ')||(t===0?'Start':'Last frame'))).value=t
+ }
+ picker.onchange=()=>{if(picker.value!=='')go(+picker.value);picker.value=''};
+ $('review').hidden=false;$('intro').hidden=true;
+ go(lesson?.start??0)
+}
+$('upload').onchange=async e=>{
+ const files=Array.from(e.target.files);e.target.value='';if(!files.length)return;
+ const id=++gen;reset();
+ try{
+  if(files.length>2)throw Error('Choose up to two matching reports.');
+  const data=await Promise.all(files.map(async file=>JSON.parse(await file.text())));
+  if(id===gen)mount(data)
+ }catch(error){if(id===gen){reset();$('err').textContent=error instanceof SyntaxError?'Choose valid JSON reports.':error.message}}
+};
+$('prev').onclick=()=>go(stops.findLast(x=>x<f)??0);
+$('next').onclick=()=>go(stops.find(x=>x>f)??n-1);
+$('play').onclick=play;$('speed').onchange=stop;$('scrub').oninput=e=>go(+e.target.value);
+document.addEventListener('keydown',e=>{
+ if(!n||e.altKey||e.metaKey||e.ctrlKey||e.target.matches('input,select'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(f+(e.key==='ArrowLeft'?-1:1))}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+// EXAMPLE_INSERT
+</script>
+</html>

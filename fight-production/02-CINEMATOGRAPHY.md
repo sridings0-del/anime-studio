@@ -30,6 +30,8 @@ A camera change must reveal a new threat, direction, tactical cue, consequence, 
 
 For [body mechanics](Mechanics.md), compare a neutral profile with an elevated view on the same clock. Let the viewer see the push, the first surface reached and the return to support. Preserve the target’s depth and the far arm through the cut. Camera shake follows a readable interaction.
 
+For [close contact](Contact.md), let the viewer follow both wrists into their own elbows. Show the gap closing and the first patch of cloth tightening. Keep the joining hand visible through the change of control. Widen before the attempted step, then follow the centre of travel into the landing. Match the same gripping side, patch and floor mark through a reverse.
+
 For [signature movement](Movement.md), keep the first plant, receiving guard and recovery in the same spatial context. Match the framing of an early and late attempt before testing a closer shot. Protect the instant that distinguishes the two performers even if the camera crosses the axis.
 
 For [diminishing capacity](Condition.md), repeat a landmark, angle and comparable target from the earlier effort. Include the support foot and the shortened result. Hold the compromised side through a reverse. Cut back from a reaction in time to see the delayed recovery.

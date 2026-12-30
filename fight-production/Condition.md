@@ -10,6 +10,8 @@ Use the [movement card](Movement.md) to decide what this person will spend first
 
 Compare each reset with the [physical recovery](Mechanics.md) the drawing requires. If the next effort needs a later plant, use the later availability and pass the remaining delay through the cut. A single recovery interval can satisfy both limits when they overlap. Avoid charging it twice.
 
+For [holding and grappling](Contact.md), charge actual efforts, including resisted turns and attempts to escape. Track grip loss and the condition of the support limb. A sustained struggle is work. After separation keep the later of the physical wait and the contact recovery, with a visible base for the proposed next effort.
+
 ## Direct the exchange
 
 1. **Show the baseline in motion.** For each fighter choose a signature action. Mark which side initiates, where weight lands, how far the action travels, when breath releases, how much the target moves and how soon the guard returns. Give the opponent a different rhythm and limit.

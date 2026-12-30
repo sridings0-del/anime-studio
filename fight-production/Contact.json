@@ -1,0 +1,33 @@
+{
+  "project_id": "", "unit_id": "", "revision": "", "source_step": "",
+  "picture_id": "", "basis": "", "fps": "", "total_frames": 0, "design_ref": "",
+  "entry": {
+    "holds": [],
+    "poses": {
+      "A": {"base": "", "balance": "", "mark": ""},
+      "B": {"base": "", "balance": "", "mark": ""}
+    },
+    "wait": {"A": 0, "B": 0}
+  },
+  "events": [
+    {
+      "frame": null, "actor": "", "phase": "", "decision": "", "answers": "",
+      "use": [], "via": [], "release": [], "convert": {},
+      "take": [{"id": "", "owner": "", "hand": "", "site": "", "kind": ""}],
+      "poses": {
+        "A": {"base": "", "balance": "", "mark": ""},
+        "B": {"base": "", "balance": "", "mark": ""}
+      },
+      "recovery": {}, "action": "", "reaction": "", "evidence": ""
+    }
+  ],
+  "exit": {
+    "holds": [],
+    "poses": {
+      "A": {"base": "", "balance": "", "mark": ""},
+      "B": {"base": "", "balance": "", "mark": ""}
+    },
+    "wait": {"A": 0, "B": 0}
+  },
+  "strike_hands": {}
+}

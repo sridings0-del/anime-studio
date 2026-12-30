@@ -1,10 +1,14 @@
-"""Draw rough boards v2, the location plan and a timed silent animatic for charizard-vs-dragonite.
+"""Draw rough boards v3, the location plan and a timed silent animatic for charizard-vs-dragonite.
 
 Rough shapes only, drawn locally with no generation. Run from any directory:
     python draw_boards.py [--ffmpeg PATH]
 
 v2 (2026-12-29): Hyper Beam fires north into the empty far field, away from Ash (west), Lance (east)
 and the lab. Shots 9 and 13b look west over Lance's shoulder, so north is frame right.
+v3 (2026-12-29): the place follows the approved ranch board (v2, from the director's references).
+The pond is gone. A stream runs north to south along the east side, behind Lance, with a
+footbridge. The lab and windmill stand at the field's west edge, not on a hill. The barn stands
+north-west, outside the far fence and clear of the beam lane. Timings are unchanged.
 """
 import argparse
 import math
@@ -15,7 +19,7 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-VERSION = "v2"
+VERSION = "v3"
 W, H = 640, 360
 FPS = 24
 try:
@@ -24,7 +28,8 @@ try:
 except OSError:
     FONT = SMALL = ImageFont.load_default()
 
-SKY, GRASS, FAR, POND, TRENCH, TURF = (150, 200, 240), (95, 170, 80), (150, 195, 95), (70, 130, 200), (95, 70, 45), (120, 90, 60)
+SKY, GRASS, FAR, WATER, TRENCH, TURF = (150, 200, 240), (95, 170, 80), (150, 195, 95), (70, 130, 200), (95, 70, 45), (120, 90, 60)
+FENCE, BRIDGE, BARN_WALL, BARN_ROOF, BLADE = (150, 110, 60), (190, 150, 90), (240, 240, 235), (225, 120, 50), (240, 210, 40)
 ORANGE, TEAL, CREAM, TAN, GREEN_WING = (240, 130, 40), (40, 140, 150), (250, 230, 180), (240, 170, 70), (60, 150, 120)
 BEAM, FIRE, GLOW = (170, 220, 255), (255, 150, 30), (120, 230, 200)
 
@@ -32,24 +37,41 @@ BEAM, FIRE, GLOW = (170, 220, 255), (255, 150, 30), (120, 230, 200)
 def lab_block(d, x, y, s=1.0):
     d.rectangle([x, y - 45 * s, x + 90 * s, y], fill=(245, 245, 235))
     d.polygon([(x - 8 * s, y - 45 * s), (x + 45 * s, y - 75 * s), (x + 98 * s, y - 45 * s)], fill=(190, 60, 50))
-    mx, my = x + 130 * s, y - 70 * s
-    d.line([(mx, y), (mx, my)], fill=(90, 90, 90), width=max(1, int(3 * s)))
+    mx, my = x + 115 * s, y - 95 * s  # the windmill tower stands at the lab's east end
+    d.line([(mx, y), (mx, my)], fill=(150, 150, 160), width=max(2, int(7 * s)))
     for k in range(4):
         a = math.radians(45 + 90 * k)
-        d.line([(mx, my), (mx + 22 * s * math.cos(a), my + 22 * s * math.sin(a))], fill=(90, 90, 90), width=max(1, int(3 * s)))
+        d.line([(mx, my), (mx + 24 * s * math.cos(a), my + 24 * s * math.sin(a))], fill=BLADE, width=max(2, int(5 * s)))
+
+
+def barn(d, x, y, s=1.0):
+    """The barn, standing on ground line y and centred on x."""
+    d.rectangle([x - 20 * s, y - 22 * s, x + 20 * s, y], fill=BARN_WALL)
+    d.polygon([(x - 25 * s, y - 22 * s), (x, y - 36 * s), (x + 25 * s, y - 22 * s)], fill=BARN_ROOF)
+    d.rectangle([x - 6 * s, y - 14 * s, x + 6 * s, y], fill=(120, 80, 50))
 
 
 def scene(trench=False, turf=False, horizon=0.55, lab=True, trench_x=430):
-    """Main camera: looking north. West (lab, Ash) frame left, east (Lance) frame right, north is depth."""
+    """Main camera: looking north. West (lab, Ash) frame left, east (Lance, the stream) frame right, north is depth."""
     img = Image.new("RGB", (W, H), SKY)
     d = ImageDraw.Draw(img)
     y = int(H * horizon)
     d.rectangle([0, y, W, H], fill=GRASS)
     d.rectangle([0, y, W, y + 26], fill=FAR)  # the far field lies north, towards the horizon
+    barn(d, int(W * 0.4), y + 2, 0.7)  # north-west, outside the far fence, clear of the beam lane
+    d.line([(0, y + 4), (int(W * 0.86), y + 4)], fill=FENCE, width=2)  # the far fence closes the field
+    for x in range(0, int(W * 0.86), 16):
+        d.line([(x, y), (x, y + 8)], fill=FENCE, width=2)
+    # The stream runs north to south along the east side, behind Lance, with a footbridge.
+    left = lambda t: W * 0.86 + (W * 0.95 - W * 0.86) * t
+    right = lambda t: W * 0.89 + (W + 40 - W * 0.89) * t
+    d.polygon([(left(0), y), (right(0), y), (right(1), H), (left(1), H)], fill=WATER)
+    t = 0.35
+    by = y + (H - y) * t
+    d.rectangle([left(t) - 8, by - 3, right(t) + 8, by + 3], fill=BRIDGE)
+    d.line([(left(t) - 8, by - 9), (right(t) + 8, by - 9)], fill=BRIDGE, width=2)
     if lab:
-        d.ellipse([-120, y - 60, 220, y + 80], fill=(80, 150, 70))
-        lab_block(d, 40, y - 25)
-    d.ellipse([W * 0.3, y + 50, W * 0.55, y + 85], fill=POND)
+        lab_block(d, 20, y + 30)
     if turf:
         d.ellipse([W * 0.5, y + 55, W * 0.6, y + 75], fill=TURF)
     if trench:  # runs north from Dragonite's mark into the far field
@@ -59,14 +81,14 @@ def scene(trench=False, turf=False, horizon=0.55, lab=True, trench_x=430):
 
 
 def reverse_scene(trench=False):
-    """Over Lance's shoulder, looking west: north is frame right, the lab is far in the background."""
+    """Over Lance's shoulder, looking west: north is frame right, the lab and barn are far in the background."""
     img = Image.new("RGB", (W, H), SKY)
     d = ImageDraw.Draw(img)
     y = int(H * 0.5)
     d.rectangle([0, y, W, H], fill=GRASS)
-    d.ellipse([150, y - 30, 330, y + 40], fill=(80, 150, 70))
-    lab_block(d, 200, y - 8, 0.45)
+    lab_block(d, 200, y + 4, 0.45)
     d.rectangle([W * 0.62, y, W, H], fill=FAR)
+    barn(d, 540, y + 2, 0.5)  # north-west, beyond the far fence
     if trench:
         d.polygon([(330, y + 95), (W, y + 70), (W, y + 92), (330, y + 108)], fill=TRENCH)
     return img, d
@@ -179,7 +201,7 @@ def panels():
     charizard(d, 340, 300, 1.0)
     dragonite(d, 390, 240, 1.2)
     arrow(d, (390, 180), (350, 270))
-    add("s06b", 36, caption(img, "Shot 6b", "18.5-20.0 s", "ATTACK 5: Body Press slams Charizard down at the pond's edge. Turf tears up."))
+    add("s06b", 36, caption(img, "Shot 6b", "18.5-20.0 s", "ATTACK 5: Body Press slams Charizard down on the open grass. Turf tears up."))
 
     img, d = scene(turf=True)
     person(d, 90, 300, 1.6)
@@ -272,38 +294,55 @@ def plan():
     d = ImageDraw.Draw(img)
     d.rectangle([20, 60, 620, 620], outline=(60, 60, 60), width=2)
     d.rectangle([22, 62, 618, 230], fill=(205, 225, 175))
-    d.text((240, 70), "Far field (N): open, empty", fill=(0, 0, 0), font=SMALL)
-    d.polygon([(300, 360), (340, 360), (330, 90), (310, 90)], fill=TRENCH)
-    d.text((345, 120), "trench (shot 9 on)", fill=(0, 0, 0), font=SMALL)
+    # The far fence closes the field to the north. The barn stands outside it, north-west.
+    d.line([(22, 100), (562, 100)], fill=FENCE, width=3)
+    for x in range(30, 560, 20):
+        d.line([(x, 95), (x, 105)], fill=FENCE, width=2)
+    d.text((430, 82), "far fence", fill=(0, 0, 0), font=SMALL)
+    d.rectangle([60, 66, 140, 92], fill=BARN_ROOF, outline=(60, 60, 60))
+    d.text((148, 72), "Barn (NW, outside the fence)", fill=(0, 0, 0), font=SMALL)
+    d.text((70, 205), "Far field (N): open, empty", fill=(0, 0, 0), font=SMALL)
+    # The stream runs north to south along the east side, behind Lance, with a footbridge.
+    d.polygon([(565, 62), (595, 62), (602, 250), (592, 450), (612, 618), (582, 618), (562, 450), (572, 250)],
+              fill=WATER)
+    d.rectangle([548, 448, 618, 466], fill=BRIDGE, outline=(90, 60, 30))
+    d.text((470, 470), "footbridge", fill=(0, 0, 0), font=SMALL)
+    d.text((500, 540), "Stream (E)", fill=(0, 0, 0), font=SMALL)
+    d.polygon([(300, 360), (340, 360), (330, 120), (310, 120)], fill=TRENCH)
+    d.text((345, 125), "trench (shot 9 on)", fill=(0, 0, 0), font=SMALL)
+    d.text((345, 140), "ends short of the fence", fill=(0, 0, 0), font=SMALL)
     arrow(d, (320, 330), (320, 250), (90, 150, 230))
-    d.text((330, 260), "beam lane N only", fill=(40, 80, 180), font=SMALL)
-    d.ellipse([30, 300, 190, 470], fill=(110, 170, 90))
-    d.rectangle([70, 350, 130, 400], fill=(250, 250, 245), outline=(60, 60, 60))
-    d.text((60, 405), "Oak's Laboratory (W)", fill=(0, 0, 0), font=SMALL)
-    d.ellipse([240, 470, 380, 540], fill=POND)
-    d.text((290, 495), "Pond", fill=(255, 255, 255), font=SMALL)
-    d.ellipse([370, 470, 400, 490], fill=TURF)
-    d.text((405, 470), "torn turf (shot 6)", fill=(0, 0, 0), font=SMALL)
-    d.line([(200, 380), (560, 380)], fill=(200, 40, 40), width=2)
-    d.text((420, 385), "trainer axis W-E", fill=(200, 40, 40), font=SMALL)
+    d.text((345, 260), "beam lane N only", fill=(40, 80, 180), font=SMALL)
+    # The lab and its windmill stand at the field's west edge.
+    d.rectangle([40, 340, 120, 410], fill=(250, 250, 245), outline=(60, 60, 60))
+    d.ellipse([124, 336, 140, 352], fill=(150, 150, 160))
+    for k in range(4):
+        a = math.radians(45 + 90 * k)
+        d.line([(132, 344), (132 + 14 * math.cos(a), 344 + 14 * math.sin(a))], fill=BLADE, width=2)
+    d.text((32, 415), "Oak's Laboratory and windmill (W)", fill=(0, 0, 0), font=SMALL)
+    d.ellipse([360, 440, 392, 460], fill=TURF)
+    d.text((398, 443), "torn turf (shot 6)", fill=(0, 0, 0), font=SMALL)
+    d.line([(200, 380), (500, 380)], fill=(200, 40, 40), width=2)
+    d.text((375, 360), "trainer axis W-E", fill=(200, 40, 40), font=SMALL)
     d.ellipse([200, 370, 216, 386], fill=(30, 30, 30))
     d.text((180, 345), "Ash", fill=(0, 0, 0), font=SMALL)
-    d.ellipse([550, 370, 566, 386], fill=(40, 40, 60))
-    d.text((545, 345), "Lance", fill=(0, 0, 0), font=SMALL)
+    d.ellipse([492, 370, 508, 386], fill=(40, 40, 60))
+    d.text((486, 345), "Lance", fill=(0, 0, 0), font=SMALL)
     d.ellipse([305, 365, 335, 395], fill=TAN)
     d.text((300, 400), "Dragonite", fill=(0, 0, 0), font=SMALL)
     d.ellipse([250, 372, 266, 388], fill=ORANGE)
     d.text((228, 400), "Charizard", fill=(0, 0, 0), font=SMALL)
-    cams = {"main 1-8, 10-12, 14-15 (faces N)": (320, 600), "9, 13b (faces W)": (590, 400)}
-    for label, (x, y) in cams.items():
+    cams = {"main 1-8, 10-12, 14-15 (faces N)": ((320, 600), (332, 600)),
+            "9, 13b (faces W)": ((532, 392), (432, 410))}
+    for label, ((x, y), at) in cams.items():
         d.polygon([(x, y), (x - 8, y + 14), (x + 8, y + 14)], fill=(40, 40, 160))
-        d.text((x - 170 if x > 500 else x + 12, y + 18 if x > 500 else y), label, fill=(40, 40, 160), font=SMALL)
-    arrow(d, (595, 140), (595, 95), (0, 0, 0))
-    d.text((589, 145), "N", fill=(0, 0, 0), font=FONT)
+        d.text(at, label, fill=(40, 40, 160), font=SMALL)
+    arrow(d, (45, 160), (45, 115), (0, 0, 0))
+    d.text((39, 165), "N", fill=(0, 0, 0), font=FONT)
     d.line([(40, 600), (140, 600)], fill=(0, 0, 0), width=3)
     d.text((40, 580), "10 m (rough)", fill=(0, 0, 0), font=SMALL)
-    d.text((30, 10), "Location plan v2: ranch behind Professor Oak's Laboratory, Pallet Town", fill=(0, 0, 0), font=FONT)
-    d.text((30, 32), "Hyper Beam fires north only, away from Ash, Lance and the lab.", fill=(0, 0, 0), font=SMALL)
+    d.text((30, 10), "Location plan v3: ranch behind Professor Oak's Laboratory, Pallet Town", fill=(0, 0, 0), font=FONT)
+    d.text((30, 32), "Hyper Beam fires north only, away from Ash, Lance, the lab and the barn.", fill=(0, 0, 0), font=SMALL)
     return img
 
 

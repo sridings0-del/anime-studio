@@ -29,7 +29,8 @@
 
 ## Holds
 
-- **Location plan.** The plan still shows a pond, which the approved ranch doesn't have. A stream version has to be drawn and locked by the director before any paid shot work (`check_pack.py --ready`).
+- **Location plan.** [Plan v3](design/boards/location-plan-v3.png) follows the approved ranch, with the stream and footbridge to the east and the barn north-west outside the far fence. The director has to lock it before any paid shot work (`check_pack.py --ready`).
+- **Ash's Pokémon and Pikachu.** Shot 1 shows Ash's Pokémon watching, but none of them has a design, and Pikachu appears nowhere. The director decides whether to add them or keep them off screen.
 - **1080p finalise.** Quote L3 (155 credits) needs its own approval after the drafts.
 
 Research: [research/sources.md](research/sources.md) and [research/pack](research/pack). Test findings: [Workflow-Findings.md](Workflow-Findings.md).

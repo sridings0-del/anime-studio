@@ -3,11 +3,11 @@
   "unit_id": "battle",
   "revision": "r1",
   "source_step": "boards",
-  "picture_id": "boards-v2",
+  "picture_id": "boards-v3",
   "basis": "planned",
   "fps": "24",
   "total_frames": 1440,
-  "design_ref": "combat-pass-d2ffd933b6e83180535d5cd2e855d06ab9ee99781e64720e24f71661b7fa3617",
+  "design_ref": "combat-pass-882e2a3ab7fd5346db36c15b5d25215b6524c7d2af018eaa2c76c2a97c713f26",
   "fighters": [
     {
       "name": "Ash's Charizard",
@@ -312,7 +312,7 @@
       },
       "action": "Close in with Slash",
       "result": "C3",
-      "cost": "Slammed down at the pond's edge",
+      "cost": "Slammed down on the open grass",
       "alternative": "Another Wing Attack pass",
       "after": {
         "belief": "Dragonite punishes close range",

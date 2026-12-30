@@ -84,6 +84,7 @@ The final cut is `scenes/edit-scene-2b/scene2b_edit_v1.mp4`: take B up to the wi
   - People outside step back and watch. From inside the dome they can't be seen, and the space holds only the two fighters.
   - The dome is solid from inside: a fighter can land on it and push off.
   - Damage, effects and conditions exist only inside the dome. When it lifts, all visible damage is removed and every effect ends, including REN's mark.
+  - The weapons exist only inside the dome too: REN's katana and MARA's shadow daggers appear when it forms and dissolve when it lifts (agreed on 2026-12-30).
 - **HP:** when a fighter's HP reaches 0%, the fight ends and the dome lifts.
   - Prompts say "forms" for the Scene 2B arrival and "lifts" for the end of the fight, so the model doesn't mix up the two moments.
 

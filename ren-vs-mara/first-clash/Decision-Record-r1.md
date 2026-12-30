@@ -81,3 +81,39 @@ Decisions for the director:
 5. **Quote.** Q1: 270 credits for two 480p drafts per scene, or Q2: 540 credits for four per scene (ledger entries Q1 and Q2, balance 2,319.76). Finalizing one selected draft per scene to 1080p is a later 337.5-credit step (Q3) that needs its own approval.
 
 On approval the three scenes go out together in one batch, each with its own references in the recorded order. Spend, job IDs and takes go into `../Ledger.csv` and `../Tracker.csv`. No approval is carried from the Scene 3 trial.
+
+## 6. Director's answers and the rehearsal, 2026-12-30
+
+**Director's answers (in chat, 2026-12-30):** draw the plan; measure the colour targets; build the rehearsal; the weapons vanish when the dome lifts; keep REN's free-hand reach and the Scene 3 ending if they work best (both kept).
+
+**Weapons.** Added to `../BIBLE.md` world rules as agreed on 2026-12-30. Scene 5 shot 18 now has REN's katana dissolve and shot 19 MARA's daggers and mark fade. This is an aftermath detail after HP 0%; it changes no attack, cue, knowledge or cost, so the research pack and combat review were not reissued. The next research revision should carry the rule.
+
+**Plan.** `../design/plan/crossroads-plan_v1.png`, drawn by `rehearsal/build_rehearsal.py`. It shows the four corners and their landmarks, the four road entrances with zebra crossings, the pole and its long shadow, the low sun, the dome outline and the camera positions of the locked looks with look A's axis. North and the 8 m road width are assumptions. Draft in the design pack for both the Veil and the crossroads until the director locks it.
+
+**Rehearsal.** `rehearsal/first-clash-r1_overhead.mp4`: 135 s, 24 fps, 3,240 frames, silent, top-down. It is a neutral continuous view of the whole duel on the plan, with each shot's text from the prompts, the beat events, the effect states, the cracks and the damage and weapon states. `rehearsal/contact-sheet.jpg` has one frame every 4.5 s.
+
+What the rehearsal showed (checked by Kiro on the contact sheet and key frames; the director has not watched it yet):
+
+| Test | Observation | Result |
+|---|---|---|
+| Scene 3 line of action | Apartment corner to wooden-house corner and back to the apartment kerb; nobody crosses | Pass |
+| Cracks | Three arcs crack the asphalt between the white cross and the wooden-house corner, the gash lands by the apartment kerb, and REN's Scene 5 stumble crosses the first cracks | Pass |
+| Scene 4 swap | REN dives from the dome, passes on MARA's left and ends on the wooden-house side | Pass |
+| **Scene 5 stumble (5.08)** | **First failure.** As planned, REN turns to face the dagger from the pole's shadow "into the low sun". On the plan the pole's shadow points away from the sun, so he cannot face both, and his own shadow would fall in front of him | **Fail, corrected** |
+| Scene 5 bait after the fix | He faces the pole's shadow, twists aside and lurches north towards the sun, so his own shadow falls behind him and MARA rises from it | Pass |
+| Dome lift | Grey to full colour over 3 s; katana and daggers dissolve, cracks, sleeve and mark restored | Pass |
+| Fresh 1x muted read | No unbriefed viewer | Unknown |
+
+**Correction.** Scene 5 shot 9 no longer says "facing the low sun". REN "twists aside and stumbles away, a trainer seeming to catch on a crack", and shot 10 keeps him lurching towards the sun with his shadow behind him. `Fight-Plan-r1.md` beat 5.08 stays as reviewed, because the combat pass binds that file; this record carries the difference. Rechecking the six findings against the rehearsal, the counts (34 attacks, 32 strikes, 3 hits, 13 guarded, 6 specials), the signatures, the cues and the costs are unchanged. All six still pass.
+
+**Colour targets** (`../design/Colour-Design.csv`, colour design revision `c1`, all draft). Each value is the midpoint of the approved shots measured with `check_colour.py measure` on 2026-12-30. Each tolerance is half the measured spread plus a margin of 4 L* for lightness and contrast and 2 for chroma, warmth and tint.
+
+| Lighting | Source shots | Lightness | Contrast | Chroma | Warmth | Tint |
+|---|---|---|---|---|---|---|
+| `veil-inside` | Scene 2B cut shots 6–9 (frames 119–226) | 56.89 ± 7.61 | 59.27 ± 17.68 | 2.38 ± 2.71 | 1.83 ± 2.50 | 1.22 ± 2.81 |
+| `town-full-colour` | Scene 2A cut shots 7, 9 and 10 (frames 214–243, 274–351) | 62.35 ± 14.79 | 60.07 ± 15.27 | 19.09 ± 5.01 | 15.38 ± 5.70 | 8.60 ± 4.79 |
+| `veil-lift` | Scene 2B shot 5 (frames 96–118) and the three 2A shots | 62.35 ± 14.79 | 60.07 ± 15.27 | 14.21 ± 9.89 | 11.73 ± 9.34 | 7.67 ± 5.72 |
+
+`../design/Colour-Script.csv` gives all 63 shots their lighting and intent over 3,240 planned frames: `veil-inside` for Scenes 3 and 4 and Scene 5 shots 1–16, `veil-lift` for shot 17, `town-full-colour` for shots 18–21. Frames follow the planned times; the script must be re-cut to the real edit before the colour check. `check_colour.py design` and `script --total-frames 3240` both pass. Measured with the separate environment `novel-studio/.venvs/anime-studio-tools` (OpenCV 5.1.0).
+
+**Decision now: READY TO QUOTE once the director locks the plan and the colour targets and waives or supplies the watch scale view.** The quotes stand: Q1 270 credits or Q2 540 credits for the drafts. The remaining uncertainty is about generation: whether Studio keeps the sides, the grey and the reveals in order.

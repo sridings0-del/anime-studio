@@ -12,6 +12,8 @@ Read the [movement card](Movement.md) before assigning strain. A fighter who usu
 
 In a [clinch](Contact.md), stage confidence, panic or composure through a visible choice. Does the fighter wait for pressure to ease, abandon a grip to find support or cling to a failing hold? Show what the opponent feels through the connection before letting them act on it.
 
+During [an escape](Evasion.md), link the eyes, face and guard to timing. Stage an early flinch that gives away the exit, a deliberate wait that preserves range or a frustrated return before the base is settled. Let the rival perceive only what the angle and timing reveal.
+
 ## Direct both sides
 
 1. **Establish a habit in motion.** What do they want to protect? How do they usually look at a target, breathe, carry their hands and finish a familiar movement? Pick an individual habit the audience can recognise at speed. Give the opponent an equally specific objective.

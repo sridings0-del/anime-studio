@@ -10,6 +10,8 @@ Test the preferred sequence against [body mechanics](Mechanics.md). Track the su
 
 Give [close-range contact](Contact.md) a recognisable signature. Record the first defensive surface, preferred distance once connected, what the free hand protects and the habitual exit. Under pressure, repeat one habit and change the option the rival has taken away.
 
+Give each fighter a [defensive movement](Evasion.md) they can repeat under pressure. Compare how far they leave the line, which foot takes weight, how long they stay low and whether they return immediately or take ground first. Change one element after the rival recognises it. Preserve enough of the original rhythm to identify the fighter.
+
 ## 1. Find the person in the movement
 
 Start each fighter independently during [character research](../studio/Character-Research.md). Check the selected version, training, body, equipment, objective, injuries and circumstances. Seek an ordinary exchange, a failed attempt and a response under stress. Prefer comparable tasks. Mark the exact source and moment, who saw it and contrary evidence. A single spectacular exception is weak evidence of a habit.

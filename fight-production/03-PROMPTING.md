@@ -10,6 +10,8 @@ For [a physical strike](Mechanics.md), write a short sequence of visible changes
 
 For [close-quarters shots](Contact.md), state whose anatomical hand touches which visible patch, the opponent’s response, the support that changes and what remains connected at the end. Choose one branch. If the model loses an arm during a turn, isolate that hand change in an overlapping shot and match the other three hands across the join.
 
+For [a near miss](Evasion.md), name the visible tell, the path through the former position, the escaping surface and the floor mark the defender keeps or gives up. Choose one clear gap or one specific brush. Describe what the attacking limb does after passing and who threatens next. Keep timing experiments out of the generation prompt.
+
 For [combat identity](Movement.md), assign each named performer their own step, guard and release rhythm. Replace a style adjective with the movement the viewer should see. Describe which expected action is lost and how that fighter exits. Carry the current supporting side into the next prompt.
 
 For [fatigue or injury](Condition.md), put the incoming breath, anatomical side and unavailable movement in the continuity brief. Translate them into a visible compensation, reduced result and exact outgoing pose. Keep reserve numbers outside the render text unless the current story calls for a display.

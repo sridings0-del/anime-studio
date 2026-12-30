@@ -10,6 +10,8 @@ Check [body mechanics](Mechanics.md) against a fixed reference. Catch sliding su
 
 For [a sustained contact](Contact.md), stop on the last clear frame before overlap, the most obscured drawing and the first clear frame afterwards. Trace all four hands back to their shoulders. Check each open grip, trapped arm, posting hand, release and new footfall. Use the [contact review](Contact-Review.html) to compare declared states on matching frames. Verify them on the selected images. A cut through a clinch cannot restore a hand or erase a landing delay.
 
+Review [evasive movement](Evasion.md) at 1× muted. Trace the old route, first departure, nearest edge and separation through the cut. Check neighbouring surfaces and loose material. Tally a graze once, separately from clean misses and solid hits. Verify the cost, next support, available hand and next credible threat. Flag repeated returns to neutral or a counter that uses an occupied limb.
+
 Check [movement identity](Movement.md) at the first defence, failed follow-up and final reset. Hide appearance and sound cues in a test copy. Ask which performer moved and why. Compare the real gap between attempts with the plan, then verify the lead, guard and unfinished motion at the join. Record an untested reading as unknown.
 
 For [physical deterioration](Condition.md), compare the last supported effort, next usable frame, breath, restricted side and effect reach across each join. Check the event that bought any recovery. The [optional condition check](check_condition.py) replays a written cut against its tactical and acting evidence.

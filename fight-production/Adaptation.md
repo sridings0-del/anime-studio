@@ -22,6 +22,8 @@ Check the counter against [both bodies in motion](Mechanics.md). A visible overr
 
 For a [counter in contact](Contact.md), identify the earlier rival action, the pressure change or sightline that revealed it, the available hand or retained grip and a credible reply to the counter. A tactile cue can precede a visual reveal. Losing one route can make the other fighter’s trapping hand unavailable too.
 
+For [predictive evasion](Evasion.md), show the earlier rival evidence, when the defender could use it and the fresh signal that draws an early departure. Test a false tell or a changed release. A reactive escape needs a cue after the attack starts. Keep what the audience anticipates separate from what the fighter can sense.
+
 ## 1. Keep the fighter recognisable
 
 Start with each [movement card](Movement.md). Distinguish what the opponent can learn from the public tell and what belongs only to the performer. A deliberate break in rhythm should pay off the earlier spacing or cost the fighter a familiar exit.

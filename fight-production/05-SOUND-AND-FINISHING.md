@@ -10,6 +10,8 @@ For [physical contact](Mechanics.md), keep the launch, first touch, material res
 
 Spot a [close exchange](Contact.md) by changes of pressure. Contrast a passing forearm brush, tightened cloth and a shoe searching for purchase. Let the material quieten on release. A saved throw gets the sound of the planted foot. A completed one gets a distinct landing on the observed surface. Check that the same contact has not sounded twice across a cut.
 
+For [a near miss or graze](Evasion.md), trace the passing sound through space. Separate the foot catch from the passing limb. Leave clear air free of hit accents. Give a brush a short sound from the material that actually moved. If the counter hits, spot its contact separately after the escape.
+
 For [signature rhythm](Movement.md), listen to the separation of foot plant, guard contact and reply. A missing follow-up leaves a missing impact. Keep each fighter’s spacing audible under the score. Compare the same cut muted so an accent never has to invent the distinction.
 
 For [cumulative exertion](Condition.md), place breaths against real effort and recovery. Preserve a cut-off exhale over the edit. Match weaker output to the material response and audible tail. Keep distinct breath rhythms for both fighters. Check silence before adding a cue that might reveal a hidden injury.

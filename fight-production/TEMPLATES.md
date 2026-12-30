@@ -26,6 +26,8 @@ Invented premise or departure, protected exit and open decisions:
 Before committing to an answer, identify the first cue the defender can perceive.
 Do not rely on excluded variants, knowledge of the future or an unverified claim.
 
+For a decisive dodge, test the attack against the old route. Show the
+cue, gap or brush and the first support from which a reply is possible.
 When the contact continues, give each hand one job. Carry the same patch
 until the visible release. Test the rival’s answer before choosing the outcome.
 For the critical strike, trace the chain from the floor to the contact surface.
@@ -59,6 +61,24 @@ intentional crossing shown; re-establish geography. Show contact and consequence
 6. Deliver a complete timed scene plan plus minimal pilot proposal for hardest exchange:
 local times, observable actions/framing/sound, exact start/end, one must-survive
 detail and a split plan if model skips it. Do not submit a render yet.
+```
+
+### Evasion and near misses
+
+Use the [evasion guide](Evasion.md) when leaving the line changes either fighter’s options. Copy one card for the important pass and update the observed version on the selected take.
+
+```text
+Project / unit / revision / source step / picture / basis / fps / local frames
+Attacker and surface / intended target / old route / last chance to retarget
+Existing evidence / fresh cue / when perceived / prediction or reaction
+Defender / first departure / slip, duck, weave, step or pivot / cost
+Weight and support / travelling foot / landing mark / compromised ground
+Closest interval / clear, near, graze, intercept or hit / neighbouring surfaces
+Brush patch and local response if present / separation / attack follow-through
+Delayed departure test / strongest rival answer / next threatened route
+Ready times for both / free limb / counter cue and start / independent outcome
+Next credible threat / longest empty interval / unfinished motion at the join
+Angle that shows the gap / sound / FX / evidence / smallest repair
 ```
 
 ### Close-quarters contact
@@ -166,6 +186,7 @@ STATE: [world start; hands, stance, damage, prior ability, terrain].
 RULES: [world map; existing props/weapon counts; power constraints].
 No unexplained mirroring. Movement or camera crosses the axis visibly.
 
+EVASION IF USED — [cue, passing line, exit, visible clearance or brush, next threat].
 CLOSE CONTACT IF USED: [owner and patch, opposing response, changed base, surviving grip].
 SHOTS:
 1 (0.0–X.X): [camera position, scale, height, direction]. [A targets B,
@@ -240,6 +261,7 @@ Never infer authorisation from the template. If a tool changes/denies action, re
 - Where applicable, did the actual cut preserve every condition, revelation, response and protected next event from the research pack? ______.
 - First pass at 1× muted: Who has initiative? Why? What is the reversal? Is the intended consequence clear?
 - Time-stamped distinct attacks: ______ ; landed hits: ______ ; blocks/parries/dodges: ______ ; changes of initiative: ______.
+- Evasion check — real danger, visible cue, clear gap or brush, supported reply and pressure through the exit? ______.
 - Contact check — all four hands accounted for, credible support, release, landing and wait across the join? ______.
 - Idle seconds/longest lock: ______ ; repeated angles: ______ ; deliberate pauses: ______.
 - Cue repeated and changed response visible? ______ ; power rule/payoff legible? ______.

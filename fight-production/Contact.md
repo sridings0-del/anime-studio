@@ -14,6 +14,10 @@ Use this when physical contact changes either fighter’s options. A short excha
 4. **Between drawings**, preserve the contact or show how it changes. During a grip the patches travel together within the material’s give. During a slide the patch migrates. When one hand replaces another, show the overlap on distinct patches, the release and the first independent path. Account for both hands on both fighters.
 5. **On the way out**, follow the weight to a new support. Keep the opponent active through a turn of the shoulder, an attempted step, a change of grip or a decision to disengage. A clean separation can be the payoff. Carry unfinished work across the cut.
 
+### Escape or interception
+
+Follow [the threatened path](Evasion.md) when a fighter slips away or ducks under a hold. Check whether a forearm redirects the attack first, cloth stays caught or a posting hand remains busy. Mark the first independent motion after release. A successful head movement can still leave the return arm trapped. Keep the grip on the sheet until it actually opens.
+
 ### Eight jobs for the animator
 
 | Action | Stage both sides | What the next drawing must earn |

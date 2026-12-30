@@ -12,6 +12,8 @@ Compare each reset with the [physical recovery](Mechanics.md) the drawing requir
 
 For [holding and grappling](Contact.md), charge actual efforts, including resisted turns and attempts to escape. Track grip loss and the condition of the support limb. A sustained struggle is work. After separation keep the later of the physical wait and the contact recovery, with a visible base for the proposed next effort.
 
+For [an evasion](Evasion.md), account for braking, the catch step and any extra effort to rise. Check how repeated escapes change the available range and recovery. Preserve the cost of a brush even when the main blow misses. A breath taken during a pressured weave does not establish a rest interval.
+
 ## Direct the exchange
 
 1. **Show the baseline in motion.** For each fighter choose a signature action. Mark which side initiates, where weight lands, how far the action travels, when breath releases, how much the target moves and how soon the guard returns. Give the opponent a different rhythm and limit.

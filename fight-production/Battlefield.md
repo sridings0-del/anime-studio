@@ -8,6 +8,8 @@ Use this pass when a fighter deliberately changes the arena or when damage chang
 
 For a [contested turn or throw](Contact.md), locate the searching foot and the possible landing on the updated map. Test the catch step against remaining ground. Carry any displacement, debris or lost support into both fighters’ next choices.
 
+For [defensive footwork](Evasion.md), mark both the escape lane and the place the foot must arrive. Test them against the updated debris, safe ground, sightlines and moving hazards. If a miss still wins the centre, start the next attack from there.
+
 ## Place the work in the pipeline
 
 1. **After research, during the timed proposal**, list what each fighter can reach, see and afford before and after the change. Give both a credible way to benefit. Feed the chosen exchange into the existing [Combat Design Review](../studio/Combat-Design-Review.md), particularly intelligence, escalation and environmental consequences.

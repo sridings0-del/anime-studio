@@ -21,6 +21,8 @@ Trace the [kinetic chain](Mechanics.md) through a consequential strike. Give the
 
 When that touch lasts, direct [close-quarters contact](Contact.md) as a single action for two performers. Draw the rival’s best available reply first. Let a parry redirect, a trap deny a return, a clinch shorten the distance or a turn threaten balance. Keep a threatened step alive long enough to decide the outcome. A grip that changes neither fighter’s options needs a clearer purpose.
 
+For [a decisive evasion](Evasion.md), draw the attack through the original route. Show a perceived cue, shift the threatened surface and carry the attacker past it. Put the next threat on the defender’s preferred exit. Let a narrow slip, a low crossing or a change of support answer a different problem each time. A successful dodge can still give away the best ground.
+
 Use [character-specific movement](Movement.md) to solve the same threat independently for each fighter. Stage the preferred combination, an interruption and the choice after a miss. Keep a recognisable part of the original movement when the fighter is forced to change.
 
 For [progressive fatigue and injury](Condition.md), stage one familiar action early and repeat it under pressure. Preserve its identity while changing the preparation, usable range or recovery. Show the alternative the fighter can still perform and what they must give up to do it.

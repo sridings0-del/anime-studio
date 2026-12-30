@@ -46,6 +46,10 @@ These are animation choices. A different technique, shared training, impairment 
 
 Move into [close-quarters choreography](Contact.md) at the first sustained touch. Preserve the strike’s clock and anatomical side. A parry may redirect the incoming glove into a clear gap while the forearm stays connected. Mark the new patch and its release separately. Track the other hand, both supports and the turn into a save or fall. Inspect these contacts beyond the small surface measured by a strike proxy.
 
+### When the receiver leaves the line
+
+Use [evasion and near misses](Evasion.md) to compare the same incoming path against the old route, the escape and a delayed version. Inspect the closest surface, including guard and shoulder. A clean miss needs its own braking motion. A graze is physical contact with a local response and a distinct review category. Trace the defender’s next effort from its actual support.
+
 ## Compare three endings from one launch
 
 Use a digital stand-in. Keep the starting pose, support, approach, actor scale, lens and clock unchanged. Move the receiving surface. Watch an uncut neutral view at real speed, then inspect the key drawings. These proposed frame numbers illustrate a single 24 fps exercise.

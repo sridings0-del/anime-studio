@@ -32,6 +32,8 @@ For [body mechanics](Mechanics.md), compare a neutral profile with an elevated v
 
 For [close contact](Contact.md), let the viewer follow both wrists into their own elbows. Show the gap closing and the first patch of cloth tightening. Keep the joining hand visible through the change of control. Widen before the attempted step, then follow the centre of travel into the landing. Match the same gripping side, patch and floor mark through a reverse.
 
+For [defensive movement](Evasion.md), choose an angle that shows the smallest gap. Check a slip from above and a duck in profile. Let the approach and the trailing edge share the shot. Follow the landing into the reply. If foreshortening makes empty space look like a hit, check the same instant from across the movement before changing the choreography.
+
 For [signature movement](Movement.md), keep the first plant, receiving guard and recovery in the same spatial context. Match the framing of an early and late attempt before testing a closer shot. Protect the instant that distinguishes the two performers even if the camera crosses the axis.
 
 For [diminishing capacity](Condition.md), repeat a landmark, angle and comparable target from the earlier effort. Include the support foot and the shortened result. Hold the compromised side through a reverse. Cut back from a reaction in time to see the delayed recovery.

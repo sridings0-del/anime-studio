@@ -117,3 +117,23 @@ What the rehearsal showed (checked by Kiro on the contact sheet and key frames; 
 `../design/Colour-Script.csv` gives all 63 shots their lighting and intent over 3,240 planned frames: `veil-inside` for Scenes 3 and 4 and Scene 5 shots 1–16, `veil-lift` for shot 17, `town-full-colour` for shots 18–21. Frames follow the planned times; the script must be re-cut to the real edit before the colour check. `check_colour.py design` and `script --total-frames 3240` both pass. Measured with the separate environment `novel-studio/.venvs/anime-studio-tools` (OpenCV 5.1.0).
 
 **Decision now: READY TO QUOTE once the director locks the plan and the colour targets and waives or supplies the watch scale view.** The quotes stand: Q1 270 credits or Q2 540 credits for the drafts. The remaining uncertainty is about generation: whether Studio keeps the sides, the grey and the reveals in order.
+
+## 7. Draft results, 2026-12-30
+
+Six 480p drafts, job and placement verified in the project folders with `resolve_project_assets`. Local copies and one-frame-a-second contact sheets are in `../scenes/takes-scene-3/`, `takes-scene-4/` and `takes-scene-5/` (`r1-A_*`, `r1-B_*`). Measured with `review_takes.py`: length, frame rate and the colour tool's chroma for each second. Checked by Kiro on the contact sheets only. Nobody has watched them at 1x or listened yet, and the speech check was not run.
+
+| Take | Length | Follows the plan | First failure and other faults | Chroma inside the dome (target 2.38 ? 2.71) |
+|---|---|---|---|---|
+| S3 A `f7981f4f` | 44.29 s | Every beat: rush, block and skid, sweep, kick, three cracks, second dagger, bind, release under his arm, handspring, stabs, slit sleeve clearly visible, kerb, step up, gash, apart | Sides swap once in the quarter orbit (6.5 s). Closing close-up (41.5 s on) draws the katana with a round guard and a wrapped grip, off the locked design; the hourglass shows on the blade. REN is near-static from 38.5 s | 2.2?4.7, spikes to 10 on close-ups |
+| S3 B `dce31dda` | 44.71 s | Every beat, with the clearest impact frame (15.5 s) | Sides flip at 20.5 s and 26.5 s. Closing close-up draws a wrapped grip, no hourglass. Orange sparks at 27.5 s to check against "nothing burns". MARA and REN near-static 36.5?41.5 s | 1.0?2.8 most seconds: the greyest |
+| S4 A `18988218` | 44.46 s | Every beat: glow, outline, burst, late guard, hip tear, sink, shadow under him, rise, eye flick, super jump, dome landing, dive, mark, depth ending | Opening close-up draws a wrapped grip. The junction is warmer than the locked grey | 4?8, outside the target |
+| S4 B `62d622e0` | 44.04 s | Every beat; opens on the plain blade with the hourglass glowing purple under his thumb, on model | Junction warmer still | 7?10, outside the target |
+| S5 A `09b390af` | 44.88 s | Throws and recalls, sink, rippling shadows, eyes in the pole's shadow, stumble towards the sun with his shadow behind, rise from his shadow, smile, slow-down, strike, dome lifting, colour back, katana gone, mark fading, LEVEL UP screen, grin | HP 0% screen drawn on her boot instead of her wrist (31.5?32.5 s) | 4?8 until the lift; 20?29 after it (town target 19.09 ? 5.01) |
+| S5 B `3b5329c2` | 44.83 s | From 12.5 s on, every beat, with the clearest slow-down rings and the HP 0% on her wrist | **First 12 s in full colour**: the dome greying is missing. LEVEL UP screen not lit | 13?16 for 0?12 s, then 1?4 |
+
+**Proposed selection (for the director):**
+- **Scene 3: take A.** Sides hold except one orbit, and the damage and kerb read best. End it at about 41.3 s, before the off-model close-up; Scene 4 take B opens on the on-model hourglass close-up, which carries the beat across the join.
+- **Scene 4: take B.** It has the on-model opening and clear beats. Grade the junction towards the locked grey in compositing (repair route 4, free) before the colour check.
+- **Scene 5: take A,** with take B's 31?33 s wrist close-up (HP 0%) spliced over A's boot shot. Both follow the same timed shots, so the insert sits on the same shot boundary.
+
+These are trims, a splice and a grade: no new credits. Re-cut the colour script to the selected lengths before `check_colour.py check`. Then run the check chain (direction, model, motion, technical) per shot, ideally with the director as the independent reviewer for direction and model. Finalizing selected drafts to 1080p is quote Q3 and needs its own approval.

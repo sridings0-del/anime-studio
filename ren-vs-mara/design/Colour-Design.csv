@@ -1,16 +1,16 @@
 project_id,revision,lighting,target,value,tolerance,status,source,approved_by,approved_on
-ren-vs-mara,c1,veil-inside,lightness,56.89,7.61,draft,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",,
-ren-vs-mara,c1,veil-inside,contrast,59.27,17.68,draft,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",,
-ren-vs-mara,c1,veil-inside,chroma,2.38,2.71,draft,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",,
-ren-vs-mara,c1,veil-inside,warmth,1.83,2.50,draft,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",,
-ren-vs-mara,c1,veil-inside,tint,1.22,2.81,draft,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",,
-ren-vs-mara,c1,town-full-colour,lightness,62.35,14.79,draft,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,town-full-colour,contrast,60.07,15.27,draft,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,town-full-colour,chroma,19.09,5.01,draft,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,town-full-colour,warmth,15.38,5.70,draft,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,town-full-colour,tint,8.60,4.79,draft,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,veil-lift,lightness,62.35,14.79,draft,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,veil-lift,contrast,60.07,15.27,draft,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,veil-lift,chroma,14.21,9.89,draft,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,veil-lift,warmth,11.73,9.34,draft,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
-ren-vs-mara,c1,veil-lift,tint,7.67,5.72,draft,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",,
+ren-vs-mara,c1,veil-inside,lightness,56.89,7.61,locked,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-inside,contrast,59.27,17.68,locked,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-inside,chroma,2.38,2.71,locked,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-inside,warmth,1.83,2.50,locked,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-inside,tint,1.22,2.81,locked,"scene2b_edit_v1.mp4 119-142; scene2b_edit_v1.mp4 143-166; scene2b_edit_v1.mp4 167-190; scene2b_edit_v1.mp4 191-226, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,town-full-colour,lightness,62.35,14.79,locked,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,town-full-colour,contrast,60.07,15.27,locked,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,town-full-colour,chroma,19.09,5.01,locked,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,town-full-colour,warmth,15.38,5.70,locked,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,town-full-colour,tint,8.60,4.79,locked,"scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-lift,lightness,62.35,14.79,locked,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-lift,contrast,60.07,15.27,locked,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-lift,chroma,14.21,9.89,locked,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-lift,warmth,11.73,9.34,locked,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30
+ren-vs-mara,c1,veil-lift,tint,7.67,5.72,locked,"scene2b_edit_v1.mp4 96-118; scene2a_edit_v1.mp4 214-243; scene2a_edit_v1.mp4 274-321; scene2a_edit_v1.mp4 322-351, measured 2026-12-30",director,2026-12-30

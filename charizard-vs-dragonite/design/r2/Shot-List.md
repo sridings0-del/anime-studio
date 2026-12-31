@@ -13,6 +13,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r2. Built from the [r2
 **Screen direction.**
 - **Main camera.** Unless a shot says otherwise, the camera looks north. West (the lab) is frame left, east (the stream) is frame right, and the far field lies in depth. Charizard starts frame left and Dragonite frame right, as in the Kling test.
 - **In the air (clip 2)** the line follows the chase. Shot 13 shows them crossing in frame before the camera flies with Charizard in shot 14.
+- **Shot 16** is the one side-on view looking west, so north is frame right and the beam crosses the frame from Dragonite, frame left. Shot 15 has just shown the beam's direction from behind Dragonite, and shot 17 returns to the main camera.
 - **Beams.** Hyper Beam never points at the lab, the windmill, the barn or the footbridge. In shots 15–17 Charizard flies at Dragonite from the north, so the beam goes north across the far field. In shot 33 it goes up into the empty sky. In shots 41–42 it goes down into the trench.
 
 **Carried state.** The torn turf from shot 10 and the trench from shot 17 stay in every later shot of those areas. Charizard is soaked with a small tail flame from shot 23. The flame flares again in shot 30 but stays smaller than at the start. Dragonite keeps its right arm tucked from shot 35.
@@ -38,7 +39,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r2. Built from the [r2
 | 13 | 37.5–41.0 | 900–983 | B7 | The two in the sky over the stream | They cross in frame. Charizard turns and runs in with glowing wings. **Attack 7:** the pass glances off Dragonite's raised arm. | Aerial wide, side-on | Wind, a glancing hit | Charizard turns for another pass |
 | 14 | 41.0–46.0 | 984–1103 | B7 | Charizard diving in again | **Attack 8:** Dragonite rolls away and he overshoots. He makes a long, straight turn back over the far field. | Flying with Charizard | Rushing air | He straightens out, low over the far field |
 | 15 | 46.0–48.0 | 1104–1151 | B8 | Charizard flying straight in, low over the far field | Dragonite lowers its head, antennae twitching. Light gathers at its mouth. | From behind Dragonite, looking north | A rising whine | The light flares |
-| 16 | 48.0–50.5 | 1152–1211 | B8 | The beam firing north | **Attack 9:** Charizard breaks off at the last moment, and the beam passes his wingtip. | Wide, side-on | Beam roar | The beam hits the ground |
+| 16 | 48.0–50.5 | 1152–1211 | B8 | The beam firing north | **Attack 9:** Charizard breaks off at the last moment, and the beam passes his wingtip. | Wide, side-on, looking west, so north is frame right | Beam roar | The beam hits the ground |
 | 17 | 50.5–54.0 | 1212–1295 | B8 | The beam ploughing the far field | It cuts a trench north, ending short of the far fence. The blast sends Charizard tumbling. | High wide, looking north along the trench | Earth tearing, a blast | The beam stops |
 | 18 | 54.0–57.0 | 1296–1367 | B9 | Dragonite frozen in place | It can't move while it recharges. | Medium, steady | Silence, a faint hum | Hold until the freeze reads |
 | 19 | 57.0–58.5 | 1368–1403 | B9 | Charizard recovering in the air | He stares at the frozen Dragonite a beat too long. | Close | His breathing | He dives |

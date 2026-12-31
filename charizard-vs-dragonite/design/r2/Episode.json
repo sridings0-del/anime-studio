@@ -1,0 +1,228 @@
+{
+  "target_ms": 150000,
+  "settings": {
+    "model": "kling_4_5_preview",
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "run_id": "anime_studio-E_8II2DQhRJ65jF3-ffWyeXYDzYcegLfC",
+    "language": "English",
+    "sound": "on"
+  },
+  "shared": {
+    "charizard": "CHARIZARD: orange winged dragon, cream belly, teal wing undersides, tail flame always lit.",
+    "dragonite": "DRAGONITE: big tan dragon, cream belly, small teal wings, two antennae.",
+    "light": "Morning sun throughout: clear sky.",
+    "look": "Hand-drawn 2D anime, with the character designs of the sheet: clean thin digital line, flat cel colour with one hard shadow, bright saturated sky and crisp sunlight; fast moves drawn with smears and speed lines. Green grass, blue stream, white lab; fire is flat orange shapes, wind white curves. No text, subtitles or captions. No glow, bloom or lens flares, no flash frames."
+  },
+  "scenes": [
+    {
+      "id": "clip1",
+      "ms": 37500,
+      "source_ms": 39000,
+      "action": "Dragonite lands and Charizard challenges it; fire, wind and blows end with a Body Press and both take to the air.",
+      "entry": {
+        "charizard": "fresh",
+        "dragonite": "arriving",
+        "ground": "clean"
+      },
+      "exit": {
+        "charizard": "climbing",
+        "dragonite": "climbing",
+        "ground": "torn"
+      },
+      "after": [],
+      "sheet": "sheet1",
+      "prompt": [
+        "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only breathing, roars and sound effects. Wind, wingbeats, roars, roaring fire, heavy hits.",
+        "",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a silent reference sheet. Left column, top to bottom, each with front, back and face views: Charizard, then Dragonite. Right side: the empty ranch, the lab and windmill on the left, a barn ahead, a stream with a footbridge on the right. Hold it for an instant, then hard cut to the film, full frame; never show it again.",
+        "",
+        "39-second hand-drawn anime film fight scene on the ranch behind Professor Oak's lab: Charizard challenges Dragonite, and fire, wind and a Body Press end with both in the air.",
+        "",
+        "CHARACTERS. {charizard} {dragonite} No blood. Damage stays once done. Nobody else anywhere.",
+        "",
+        "EDITING. 12 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. Charizard attacks left to right, Dragonite the other way. {light}",
+        "",
+        "LOOK. {look}",
+        "",
+        "SHOTS.",
+        "1 (0-3.1s) Hard cut from the sheet straight into HIGH ANGLE WIDE, slow PUSH-IN: morning on the empty ranch, the white lab and its windmill on the left, the blue stream and wooden footbridge on the right, the open far field beyond. A huge winged shadow sweeps right across the grass, fast.",
+        "2 (3.1-5.6s) LOW ANGLE, OVER-THE-SHOULDER past Charizard standing by the lab, tail flame burning: he snaps his head up as Dragonite descends past him, lands heavily in the middle of the field with a thud and folds its small wings.",
+        "3 (5.6-7.6s) LOW ANGLE CLOSE-UP on Charizard, the sky behind him: his eyes lock onto Dragonite; he takes one heavy step forward, throws his head back and roars a challenge, his tail flame flaring bright.",
+        "4 (7.6-9.6s) MEDIUM on Dragonite, eye level, LOCKED: it meets the glare calmly, lowers its weight, sets both feet in the grass and waits, arms loose, utterly unbothered.",
+        "5 (9.6-11.1s) LOW ANGLE MEDIUM, fast PUSH-IN: Charizard plants both feet, head drawn back, chest swelling, tail flame flaring; fire bursts from his jaws. Cut on the roar.",
+        "6 (11.1-15.6s) OVER-THE-SHOULDER past Charizard, the camera travelling along the fire: a thick stream of fire blasts across the field and bursts against Dragonite's chest; Dragonite stands and takes it, barely marked, and its eyes narrow as the flames thin out.",
+        "7 (15.6-18.6s) MEDIUM WIDE, Dragonite on the right: its wings beat hard and a white vortex spins up around Charizard, lifting him off his feet and throwing him up into the air, wings flailing, off balance.",
+        "8 (18.6-21.6s) WIDE, TRACKING left to right: Charizard catches the air on the vortex's edge, spreads his wings, and comes out of it in a dive, wings glowing pale white; his Wing Attack slams into Dragonite's shoulder as he passes.",
+        "9 (21.6-24.6s) MEDIUM, low, steady: Charizard lands short and charges on foot, claws glowing white; his Slash cracks against Dragonite's raised left forearm and stops dead, and he is left square in front of it.",
+        "10 (24.6-29.6s) LOW ANGLE, side-on, steady through the contact: Dragonite braces, then throws its whole body forward in a Body Press and slams Charizard flat on his back; he slides through the grass, the turf tearing up in clods behind him.",
+        "11 (29.6-32.6s) LOW ANGLE CLOSE: Charizard pushes himself straight back up out of the torn turf, roaring, his tail flame flaring.",
+        "12 (32.6-39s) WIDE, low, CRANE UP: Charizard takes off in two heavy wingbeats; a white vortex chases him and he slips through its edge, climbing east over the stream as Dragonite lifts off and follows him up into the sky.",
+        "",
+        "TALK. Nobody speaks."
+      ],
+      "lines": []
+    },
+    {
+      "id": "clip2",
+      "ms": 37500,
+      "source_ms": 39000,
+      "action": "The air fight: the first Hyper Beam misses, Charizard sees the freeze, and a Body Press drives him into the stream.",
+      "entry": {
+        "charizard": "climbing",
+        "dragonite": "climbing",
+        "ground": "torn"
+      },
+      "exit": {
+        "charizard": "soaked",
+        "dragonite": "hovering",
+        "ground": "trench"
+      },
+      "after": [],
+      "sheet": "sheet1",
+      "prompt": [
+        "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only breathing, roars and sound effects. Rushing wind, the beam's roar, a splash, steam.",
+        "",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a silent reference sheet. Left column, top to bottom, each with front, back and face views: Charizard, then Dragonite. Right side: the empty ranch, the lab and windmill on the left, a barn ahead, a stream with a footbridge on the right. Hold it for an instant, then hard cut to the film, full frame; never show it again.",
+        "",
+        "39-second hand-drawn anime film fight scene high over the ranch: Dragonite's first Hyper Beam misses and leaves it frozen, and a Body Press drives Charizard into the stream.",
+        "",
+        "CHARACTERS. {charizard} {dragonite} No blood. Damage stays once done. Nobody else anywhere.",
+        "",
+        "EDITING. 12 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. The beam fires north, away from the lab. {light}",
+        "",
+        "LOOK. {look}",
+        "",
+        "SHOTS.",
+        "1 (0-4.1s) Hard cut from the sheet straight into AERIAL MEDIUM two-shot, side-on, high over the stream: Charizard and Dragonite cross in the sky, Charizard passing in front; he banks round, runs back in with his wings glowing pale white, and his pass glances off Dragonite's raised arm with a sharp crack.",
+        "2 (4.1-9.1s) TRACKING, the camera flying alongside Charizard: he dives in again, wings glowing; at the last moment Dragonite rolls away sideways and he shoots past, overshoots by a long way, then makes a long, straight, sweeping turn back, low over the far field.",
+        "3 (9.1-11.1s) From behind Dragonite's shoulder, looking north along the far field: Charizard flies straight at it, low and fast, growing in frame; Dragonite lowers its head, its antennae twitch, and white light gathers at its mouth.",
+        "4 (11.1-13.6s) WIDE, side-on, the lab tiny on the horizon: a straight beam of white light fires from Dragonite's mouth; Charizard sees it coming and breaks off at the last moment, and the beam passes his wingtip, heading north.",
+        "5 (13.6-17.1s) HIGH WIDE looking north along the beam: it ploughs a long, deep trench across the far field, earth exploding upward along its length, and stops short of the far fence; the blast wave knocks Charizard tumbling through the air.",
+        "6 (17.1-20.1s) MEDIUM, LOCKED: Dragonite hangs frozen in mid-air, unable to move at all, the white glow fading from its mouth; only the dust drifts past.",
+        "7 (20.1-21.6s) CLOSE on Charizard righting himself in the air: he stares at the frozen Dragonite a beat too long, eyes wide.",
+        "8 (21.6-23.1s) WIDE from behind Dragonite: Charizard folds his wings and dives straight at it, but it moves again and turns square to face him.",
+        "9 (23.1-27.1s) MEDIUM two-shot in the air: Charizard comes in close and reaches for Dragonite's shoulders with both hands, then hesitates for half a beat, jaw tight; no hand closes, and Dragonite's eyes narrow.",
+        "10 (27.1-32.1s) LOW ANGLE looking up, steady through the contact: Dragonite slams its whole body into him in mid-air, a Body Press that drives him down out of the sky, spinning, towards the stream.",
+        "11 (32.1-35.1s) WIDE, side-on, the wooden footbridge in frame: Charizard crashes into the shallow stream; spray and white steam burst up as he holds his tail high out of the water.",
+        "12 (35.1-39s) CLOSE on his tail flame, shrunk to a small flame but still lit, then TILT UP: he stands up in the water, soaked and dripping, and glares up at Dragonite hovering above.",
+        "",
+        "TALK. Nobody speaks."
+      ],
+      "lines": [],
+      "entry_sources": {
+        "charizard": "agreed",
+        "dragonite": "agreed",
+        "ground": "agreed"
+      }
+    },
+    {
+      "id": "clip3",
+      "ms": 37500,
+      "source_ms": 39000,
+      "action": "Charizard is worn down to one knee, gets up, baits the beam with a straight dive and lands the first Dragon Tail.",
+      "entry": {
+        "charizard": "soaked",
+        "dragonite": "hovering",
+        "ground": "trench"
+      },
+      "exit": {
+        "charizard": "hovering",
+        "dragonite": "hurt",
+        "ground": "trench"
+      },
+      "after": [],
+      "sheet": "sheet1",
+      "prompt": [
+        "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only breathing, roars and sound effects. Wind over water, heavy hits, hard breathing, the beam's roar.",
+        "",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a silent reference sheet. Left column, top to bottom, each with front, back and face views: Charizard, then Dragonite. Right side: the empty ranch, the lab and windmill on the left, a barn ahead, a stream with a footbridge on the right. Hold it for an instant, then hard cut to the film, full frame; never show it again.",
+        "",
+        "39-second hand-drawn anime film fight scene on the ranch: Dragonite wears Charizard down, then he baits its Hyper Beam and lands Dragon Tail while it is frozen.",
+        "",
+        "CHARACTERS. {charizard} {dragonite} No blood. Damage stays once done. Nobody else anywhere.",
+        "",
+        "EDITING. 11 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. The beam goes straight up, away from everything. {light}",
+        "",
+        "LOOK. {look}",
+        "",
+        "SHOTS.",
+        "1 (0-4.6s) Hard cut from the sheet straight into HIGH ANGLE over the stream and footbridge: Dragonite hovers above, wings beating hard; a white vortex spins down over the water and throws a wall of spray around the soaked Charizard standing in the stream below.",
+        "2 (4.6-8.6s) MEDIUM, low, at water level: every time Charizard spreads his wings the spray and wind beat him back down, so he scrambles out of the stream on all fours, claws digging in, and up onto the grassy west bank, dripping.",
+        "3 (8.6-12.1s) MEDIUM WIDE on open ground, the long trench across the far field behind: Dragonite drops out of the sky and lands heavily in front of him, shaking the ground, then braces, both feet planted, eyes on him.",
+        "4 (12.1-15.6s) LOW ANGLE, side-on, steady through the contact: Dragonite throws its weight forward and its Body Press clips Charizard as he turns; he rolls over twice with the blow and comes up beside the trench.",
+        "5 (15.6-18.6s) CLOSE, eye level: Charizard down on one knee in the grass, chest heaving, breathing hard, his tail flame guttering low and flickering; he lifts his head and looks at Dragonite.",
+        "6 (18.6-21.6s) MEDIUM WIDE, OVER-THE-SHOULDER past the waiting Dragonite, which stays still and does not attack: Charizard pushes himself back up and his tail flame flares again, still smaller than before.",
+        "7 (21.6-24.6s) LOW ANGLE looking straight up: Charizard climbs high into the sky in heavy wingbeats until he is a small dark shape high against the clear blue sky, his tail flame a tiny spark.",
+        "8 (24.6-27.6s) From below, past Dragonite's shoulder: Charizard turns over at the top and dives straight down at it, wings folded tight, in a straight line; Dragonite lowers its head and white light gathers at its mouth.",
+        "9 (27.6-30.6s) WIDE: Charizard breaks away sideways just before the beam fires, as if he expected it; the white beam shoots straight up into the empty sky, and Dragonite freezes in place, head still raised, unable to move.",
+        "10 (30.6-34.1s) LOW ANGLE, steady through the contact: Charizard drops beside the frozen Dragonite and spins, his hips turning first, then his chest, and his glowing pale green tail whips last, down onto its right shoulder.",
+        "11 (34.1-39s) MEDIUM: Dragonite slams into the ground and lies still for a moment; then it gets up slowly, its right arm hurt and held tight against its side, and glares at Charizard hovering low nearby, breathing hard.",
+        "",
+        "TALK. Nobody speaks."
+      ],
+      "lines": [],
+      "entry_sources": {
+        "charizard": "agreed",
+        "dragonite": "agreed",
+        "ground": "agreed"
+      }
+    },
+    {
+      "id": "clip4",
+      "ms": 37500,
+      "source_ms": 39000,
+      "action": "Dragonite pins Charizard in the trench and fires point-blank; he escapes, and the second Dragon Tail ends it.",
+      "entry": {
+        "charizard": "hovering",
+        "dragonite": "hurt",
+        "ground": "trench"
+      },
+      "exit": {
+        "charizard": "standing",
+        "dragonite": "flying",
+        "ground": "trench"
+      },
+      "after": [],
+      "sheet": "sheet1",
+      "prompt": [
+        "SOUND. No music of any kind: no score, instruments, drums, singing or drones, first frame to last. Only breathing, roars and sound effects. Heavy hits, the beam's roar, silence, then a roar.",
+        "",
+        "REFERENCE SHEET. The first frame is not part of the film: it is a silent reference sheet. Left column, top to bottom, each with front, back and face views: Charizard, then Dragonite. Right side: the empty ranch, the lab and windmill on the left, a barn ahead, a stream with a footbridge on the right. Hold it for an instant, then hard cut to the film, full frame; never show it again.",
+        "",
+        "39-second hand-drawn anime film fight scene on the ranch: Dragonite pins Charizard in the trench and fires point-blank; he escapes, and his last Dragon Tail wins.",
+        "",
+        "CHARACTERS. {charizard} {dragonite} No blood. Damage stays once done. Nobody else anywhere.",
+        "",
+        "EDITING. 11 shots, hard cuts only, continuity editing: each cut picks up the last move from a new angle. No jump cuts, repeats, fades or black frames. The beam fires down into the trench. {light}",
+        "",
+        "LOOK. {look}",
+        "",
+        "SHOTS.",
+        "1 (0-3.6s) Hard cut from the sheet straight into WIDE, low: Dragonite charges across the field on foot, wings half open, its hurt right arm tucked in against its side, left side leading; Charizard meets it head-on.",
+        "2 (3.6-5.6s) CLOSE two-shot, steady through the contact: Charizard's glowing white claws crack against Dragonite's left forearm and stop; its shoulder check swings at his head and misses as he ducks under it, so close the wind of it ruffles his wings.",
+        "3 (5.6-8.1s) TRACKING: Charizard comes out low past Dragonite, wings glowing pale white, and grazes its hurt right arm on the way out; Dragonite winces, slower on that side, and turns after him.",
+        "4 (8.1-12.1s) LOW ANGLE, steady through the contact: Dragonite braces, left side leading, and its Body Press drives Charizard down into the trench in a burst of earth; he lands flat on the trench floor.",
+        "5 (12.1-16.1s) HIGH ANGLE looking straight down into the narrow trench: Charizard is pinned between its earth walls with no room to spread his wings, tail flame guttering, and the earth walls crumble around him as Dragonite's huge shadow falls over him from above.",
+        "6 (16.1-19.1s) OVER-THE-SHOULDER past Dragonite standing at the trench's edge, looking down at Charizard below: it lowers its head and white light gathers at its mouth, closer than ever.",
+        "7 (19.1-24.1s) LOW ANGLE from the trench floor looking up: the white beam fires down the trench and Charizard launches straight up through its edge, which grazes and scorches his wing; the beam blasts the trench deeper, and Dragonite freezes at the edge, unable to move.",
+        "8 (24.1-27.1s) MEDIUM, steady through the contact: above the frozen Dragonite, Charizard makes his last, shorter spin, hips first, and whips his glowing pale green tail into its chest with everything he has left.",
+        "9 (27.1-30.1s) WIDE: Dragonite topples backwards and falls onto the grass; Charizard lands, still on his feet, breathing hard, scorched and tired, his small tail flame steady. A long beat of silence.",
+        "10 (30.1-33.1s) MEDIUM two-shot: Dragonite gets up slowly, hurt but calm; Charizard lowers his flame and holds his ground; they hold each other's look, with respect, as the dust settles over the trench behind them.",
+        "11 (33.1-39s) WIDE, low, the lab in the distance: Dragonite spreads its wings and flies off towards the lab; Charizard throws his head back and roars a long stream of orange fire straight up into the clear sky.",
+        "",
+        "TALK. Nobody speaks."
+      ],
+      "lines": [],
+      "entry_sources": {
+        "charizard": "agreed",
+        "dragonite": "agreed",
+        "ground": "agreed"
+      }
+    }
+  ],
+  "images": {
+    "sheet1": "a2655d5c-a8fd-4f02-b531-371c93e234c5"
+  },
+  "batch_limit": 12
+}

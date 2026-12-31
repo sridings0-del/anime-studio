@@ -51,6 +51,21 @@ Labels must match what happens, or the record is refused:
 
 These are **provisional**. They rest on the director's verdicts and on episode-wide cut rates, not on measured fights from the three shows he named, because no such measurements could be found (below). On 2026-12-31 the director let them stand (README decision 25 in `charizard-vs-dragonite`). Change a value only with a recorded director decision, then rerun every open fight.
 
+## Motion check on drafts
+
+```
+python -B studio/motion.py DRAFT.mp4 PATH/Flow.json [--json]
+```
+
+`motion.py` measures each whole second of a rendered draft as the mean absolute grey change between frames on a 212×120 copy (0–255). Frames that change by more than 25, or more than six times the median change, are cuts or flashes and are left out. A second under 2.5 is **still**. The flow record supplies the fight window and the declared pauses, so the opening, the aftermath and the pauses may be still. It must match the picture's frame rate and frame count; use an observed record once the cut's timing is known.
+
+| Provisional motion limit | Value | Why this value |
+|---|---|---|
+| Longest still stretch inside the fight, outside declared pauses | ≤ 2 s | The flow check's longest undeclared gap. |
+| Still seconds inside the fight, outside declared pauses | ≤ 10% | Twice the flow check's dead-time share, because a rendered exchange has camera holds and slow frames a plan doesn't. |
+
+On the r2 v1 draft (SHA-256 `711ed41b…`) it finds 59 of 149 seconds still, 43 of them inside the fight (33.6%), and a longest stretch of 8 s (122–130 s), so the draft fails. These limits are calibrated only on that draft and the flow limits. Recheck them against the first v2 drafts, and a person still watches every draft.
+
 ## What the research found (2026-12-31)
 
 The director asked for the standard in *Jujutsu Kaisen*, *Solo Leveling* and *Naruto Shippuden*. Web searches in English and Japanese found no published timing of attacks, gaps or cuts for any fight in those shows. The studio's own rule says summaries can't establish a rate ([Combat Design Review](Combat-Design-Review.md)), so none is claimed here.

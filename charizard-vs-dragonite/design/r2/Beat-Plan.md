@@ -1,6 +1,6 @@
 # Beat plan: r2, design v1
 
-Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: proposal for the director, before the fight cards and the Combat Design Review. All timings are proposed. Only the 5-second Kling test has been rendered. IDs in brackets refer to the [r2 research pack](../../research/r2/pack/05-Board-Brief.md).
+Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: approved by the director on 2026-12-31, before the fight cards and the Combat Design Review. All timings are proposed. Only the 5-second Kling test has been rendered. IDs in brackets refer to the [r2 research pack](../../research/r2/pack/05-Board-Brief.md).
 
 - **Window:** the whole fight, 0.0–150.0 s at 24 fps (3,600 frames), in four clips of 37.5 s.
 - **Cast:** Charizard and Dragonite only. Ash and Lance are inside the lab, off screen, and nobody speaks (README decisions 12 and 16).
@@ -37,7 +37,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: proposal fo
 | B18 | 120.0–128.0 | Dragonite answers on his exit (B2). | It braces | Body Press drives him down into the trench, where he can't turn. | 18. Body Press: lands | Pinned in the trench, tail flame guttering. |
 | B19 | 128.0–136.0 | Dragonite fires a held Hyper Beam point-blank down into the trench (B1): its route to win. | Light gathers, closer than ever | Charizard launches up out of the trench through the beam's edge. | 19. Hyper Beam: grazes him | A direct hit here would have won it for Dragonite. The trench is blasted deeper, and Dragonite is frozen again. |
 | B20 | 136.0–142.0 | Charizard's last Dragon Tail lands in the second recharge (A4). | — | — | 20. Dragon Tail: lands | Dragonite falls and can't go on. |
-| B21 | 142.0–150.0 | Dragonite gets up slowly and accepts the result (B-restraint). Charizard lowers his flame and holds his ground (A-restraint). | — | They hold each other's look. Dragonite flies back towards the lab, and Charizard roars a flame into the sky. | None | Both can still fly. No trainers and no words (world-aftermath). |
+| B21 | 142.0–150.0 | Dragonite gets up slowly and accepts the result (B-restraint). Charizard lowers his flame and holds his ground (A-restraint). | — | They hold each other's look. Dragonite flies off towards the lab, and Charizard roars a flame into the sky. | None | Both can still fly. No trainers and no words (world-aftermath). |
 
 **Strongest alternatives each side declines**
 - **Charizard:** a second Flamethrower, because B3 showed it does too little. Also a grab for a throw: Seismic Toss is out of this version, and a Dragonite once turned his grab around (A-history).
@@ -59,6 +59,7 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: proposal fo
 
 **Pacing comparison.** The comparison is still BW116, *The Fires of a Red-Hot Reunion!*, where Charizard fights Iris's Dragonite (sources S3 and S2). Only summaries exist, so it gives groups of attacks, not a rate: Flamethrower against Flamethrower, Thunder Punch blocked by Wing Attack, Slash colliding with Dragon Rush, and Dragon Tail landing before N stops the fight. Every beat in this plan changes position, health or knowledge.
 
-**Open points for the director**
-1. **The stream (B11–B12):** Charizard lands in the shallow stream and has to keep his tail flame out of the water. It's a proposal: no source shows him in water in this version, but his tail flame is his life signal (A-design).
-2. **Dragonite's exit (B21):** it flies back towards the lab, to Lance, which also shows it can still fly.
+**Director's decisions (2026-12-31)**
+1. **The plan:** approved.
+2. **The stream (B11–B12):** approved. Charizard lands in the shallow stream and has to keep his tail flame out of the water. No source shows him in water in this version, so it stays a proposal resting on his tail flame as his life signal (A-design).
+3. **Dragonite's exit (B21):** approved. It flies off towards the lab, which also shows it can still fly. Lance is never shown or referred to: no figure, voice, outfit, name or caption, in any board, shot or prompt.

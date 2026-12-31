@@ -17,7 +17,7 @@
 3. **Resolution and budget:** draft at 480p, final at 1080p. The credit ceiling is 3000 Higgsfield credits. Every spend still needs its own quote and approval in the [ledger](Ledger.csv).
 4. **Rights and storage:** the film stays unpublished. Text lives in the repo. Generated Pokémon images and video stay out of the public repo.
 5. **Design references:** the director supplied the design references. They are Lance's *Let's Go* concept art, Ash's *Journeys* key art, two Charizard images, a Dragonite model sheet and two anime frames of Professor Oak's Laboratory. These are third-party images, used by the director's decision for this unpublished test only. The uploaded files live in the Higgsfield account.
-6. **Evidence:** the director accepted option 2, a waiver for this project in `canon.py` (commit `4e48c23`). Two agreeing secondary sources from different sites may stand in for an official or primary source. 28 entries in the research pack rest on it.
+6. **Evidence:** the director accepted option 2, a waiver for this project in `canon.py` (commit `74318ff`). Two agreeing secondary sources from different sites may stand in for an official or primary source. 28 entries in the research pack rest on it.
 7. **Final designs:** the director approved all five designs. They are locked in [Design-Pack.csv](design/Design-Pack.csv), and each Higgsfield Element carries its approved image.
    - **Ash:** the director's own sheet, made in Gemini, with no edit. Ash keeps his backpack.
    - **Lance:** v2, in his *Let's Go* outfit. The director chose it over the *Journeys* outfit from *HeartGold and SoulSilver*, a knowing departure from canon.

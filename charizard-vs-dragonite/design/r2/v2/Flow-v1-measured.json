@@ -1,0 +1,345 @@
+{
+  "schema": "fight-flow/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "picture_id": "r2-boards-v1",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 3600,
+  "fighters": [
+    "Ash's Charizard",
+    "Lance's Dragonite"
+  ],
+  "window": {
+    "start": 216,
+    "end": 3300
+  },
+  "actions": [
+    {
+      "id": "v1.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 216,
+      "end": 324,
+      "beat": "shot 5",
+      "what": "Flamethrower (lands)"
+    },
+    {
+      "id": "v1.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 360,
+      "end": 431,
+      "beat": "shot 7",
+      "what": "Twister (lands)"
+    },
+    {
+      "id": "v1.3",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 432,
+      "end": 480,
+      "beat": "shot 8",
+      "what": "Wing Attack (lands)"
+    },
+    {
+      "id": "v1.4",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 504,
+      "end": 520,
+      "beat": "shot 9",
+      "what": "closes on foot"
+    },
+    {
+      "id": "v1.5",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 520,
+      "end": 545,
+      "beat": "shot 9",
+      "what": "Slash (guarded)"
+    },
+    {
+      "id": "v1.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "block",
+      "start": 522,
+      "end": 545,
+      "beat": "shot 9",
+      "what": "left forearm"
+    },
+    {
+      "id": "v1.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 576,
+      "end": 615,
+      "beat": "shot 10",
+      "what": "Body Press (lands)"
+    },
+    {
+      "id": "v1.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 790,
+      "end": 835,
+      "beat": "shot 12",
+      "what": "Twister (misses)"
+    },
+    {
+      "id": "v1.9",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 810,
+      "end": 840,
+      "beat": "shot 12",
+      "what": "slips through its edge"
+    },
+    {
+      "id": "v1.10",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 925,
+      "end": 960,
+      "beat": "shot 13",
+      "what": "Wing Attack (grazes)"
+    },
+    {
+      "id": "v1.11",
+      "fighter": "Lance's Dragonite",
+      "kind": "block",
+      "start": 945,
+      "end": 960,
+      "beat": "shot 13",
+      "what": "raised arm"
+    },
+    {
+      "id": "v1.12",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 984,
+      "end": 1025,
+      "beat": "shot 14",
+      "what": "Wing Attack (misses)"
+    },
+    {
+      "id": "v1.13",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1005,
+      "end": 1030,
+      "beat": "shot 14",
+      "what": "rolls away"
+    },
+    {
+      "id": "v1.14",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1104,
+      "end": 1295,
+      "beat": "shot 15",
+      "what": "Hyper Beam (misses)"
+    },
+    {
+      "id": "v1.15",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1160,
+      "end": 1185,
+      "beat": "shot 16",
+      "what": "breaks off"
+    },
+    {
+      "id": "v1.16",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 1404,
+      "end": 1439,
+      "beat": "shot 20",
+      "what": "dives at Dragonite"
+    },
+    {
+      "id": "v1.17",
+      "fighter": "Ash's Charizard",
+      "kind": "grapple",
+      "start": 1440,
+      "end": 1470,
+      "beat": "shot 21",
+      "what": "reaches; no hand closes"
+    },
+    {
+      "id": "v1.18",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1536,
+      "end": 1580,
+      "beat": "shot 22",
+      "what": "Body Press (lands)"
+    },
+    {
+      "id": "v1.19",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1800,
+      "end": 1860,
+      "beat": "shot 25",
+      "what": "Twister (lands)"
+    },
+    {
+      "id": "v1.20",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2050,
+      "end": 2110,
+      "beat": "shot 27",
+      "what": "Body Press (lands)"
+    },
+    {
+      "id": "v1.21",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2095,
+      "end": 2125,
+      "beat": "shot 28",
+      "what": "rolls with it"
+    },
+    {
+      "id": "v1.22",
+      "fighter": "Ash's Charizard",
+      "kind": "feint",
+      "start": 2376,
+      "end": 2447,
+      "beat": "shot 32",
+      "what": "the bait dive"
+    },
+    {
+      "id": "v1.23",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2390,
+      "end": 2484,
+      "beat": "shot 32",
+      "what": "Hyper Beam (misses)"
+    },
+    {
+      "id": "v1.24",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2448,
+      "end": 2470,
+      "beat": "shot 33",
+      "what": "breaks away"
+    },
+    {
+      "id": "v1.25",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2520,
+      "end": 2570,
+      "beat": "shot 34",
+      "what": "Dragon Tail (lands)"
+    },
+    {
+      "id": "v1.26",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 2700,
+      "end": 2771,
+      "beat": "shot 36",
+      "what": "charges"
+    },
+    {
+      "id": "v1.27",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 2730,
+      "end": 2771,
+      "beat": "shot 36",
+      "what": "meets it head-on"
+    },
+    {
+      "id": "v1.28",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2772,
+      "end": 2792,
+      "beat": "shot 37",
+      "what": "Slash (guarded)"
+    },
+    {
+      "id": "v1.29",
+      "fighter": "Lance's Dragonite",
+      "kind": "block",
+      "start": 2778,
+      "end": 2792,
+      "beat": "shot 37",
+      "what": "left forearm"
+    },
+    {
+      "id": "v1.30",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2788,
+      "end": 2802,
+      "beat": "shot 37",
+      "what": "shoulder check (misses)"
+    },
+    {
+      "id": "v1.31",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2794,
+      "end": 2812,
+      "beat": "shot 37",
+      "what": "slips under"
+    },
+    {
+      "id": "v1.32",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2820,
+      "end": 2845,
+      "beat": "shot 38",
+      "what": "Wing Attack (grazes)"
+    },
+    {
+      "id": "v1.33",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2880,
+      "end": 2915,
+      "beat": "shot 39",
+      "what": "Body Press (lands)"
+    },
+    {
+      "id": "v1.34",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3072,
+      "end": 3230,
+      "beat": "shot 41",
+      "what": "Hyper Beam (grazes)"
+    },
+    {
+      "id": "v1.35",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3180,
+      "end": 3215,
+      "beat": "shot 42",
+      "what": "goes up through the beam's edge"
+    },
+    {
+      "id": "v1.36",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 3264,
+      "end": 3300,
+      "beat": "shot 43",
+      "what": "Dragon Tail (lands)"
+    }
+  ],
+  "breathers": []
+}

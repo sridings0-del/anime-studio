@@ -33,6 +33,10 @@ Keep transformations, movement, positioning throws, voluntary feints, abandoned 
 
 For a timed comparison, cite the work, edition, scene, in/out, counts, sample size and counting method. Report attacks per second as attempts divided by the full window in seconds. Label any active-only rate separately. If only summaries exist, compare the variety and consequences of documented attack groups. Flurries in summaries cannot establish a rate. For original work, test the approved pacing brief and current dramatic objective. Explain any substitute evidence. A missing essential basis means HOLD.
 
+**Flow gate (from `combat-design/v2`).** Counts alone never pass action density. Write the timed plan as exchanges ([template C2](../fight-production/TEMPLATES.md#c2-exchange-plan)), record the same timings as a `fight-flow/v1` record and attach it with `--text`. The review can't release storyboards unless [`flow.py`](Fight-Flow.md) passes it within the house limits on dead time, held pauses, attack rate, one-sided exchanges and each fighter's longest wait. Copy its summary line into `pace.comparison`. A `combat-design/v1` review can still be verified but not released again.
+
+**Independent density reviewer.** The `action_density` decision is made by someone who didn't write the plan. They read the flow report, then watch the timed animatic once at normal speed without sound, and note every moment where nothing happens or one fighter only waits. Name them in `reviewer` and the criterion's evidence. The plan's author can answer findings but can't record that decision. The director's verdict on the picture overrides both.
+
 ## Return a decision
 
 Each test needs its own **evidence** tied to a beat or observed moment and a **next test** that can confirm a pass or verify the smallest repair.

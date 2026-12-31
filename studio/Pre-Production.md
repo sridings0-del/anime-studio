@@ -105,6 +105,8 @@ A board is the ordered plan of shots, action, cuts, durations and sound. A layou
 
 Mark consequential effects on the [cue sheet](vfx/Timing.md) with local frame ranges and a common event ID for dependent changes. Test rough volumes and sightlines before detail. Reserve a separate observed version for the edited take.
 
+**Time the action, not just the shots.** For a fight, the animatic shows each action of the [flow record](Fight-Flow.md) at its own frames: a pose or mark per action, the declared pauses labelled, and any stretch with nothing moving left visibly empty. A board held over several actions doesn't count as timed, because still boards hid r2's dead time from the cold watch (Workflow-Findings 45). Rerun `flow.py` on the boards' timing before quoting.
+
 ## 6. Editorial and sound · Rehearse a whole film [01, 04, 06, 15, 17]
 
 1. Make a silent version with the start and end of each scene and every decision in between. Use rough stills and economical poses in settled sections. Use denser boards or moving stand-ins at high-risk passages. Keep joins, intended pauses and the final reveal. Label local frames and full-film offsets in the work copy only.
@@ -128,6 +130,7 @@ For every material risk identify a reviewer, test, expected observation, actual 
 | Body misses in every angle | Blocking | Path, affected frames, guards, cameras and joins |
 | Body reaches but touch vanishes | Layout | Overlap, eye trace, gap after release, cut boundary |
 | Gesture reads in steps only | Timing | 1× motion, rhythm and remaining runtime |
+| Nothing moves for over 2 s, or one fighter only waits | Combat design, as an exchange plan | Flow record, boards' timing, the draft's observed flow and motion |
 | Touch reads as damage | Performance and sound | Recoil, overlays, colour state, cue and later reveal |
 | Angle works until effects appear | Value and layers | Mask, decay, adjacent light and small display |
 | Proof works, model may drop it | Pilot design | Minimal continuous segment with a verifiable outcome |

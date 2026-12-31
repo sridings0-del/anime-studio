@@ -1,0 +1,228 @@
+"""Fight flow regressions on small generated timelines."""
+import copy
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+import flow
+
+HERE = Path(__file__).resolve().parent
+
+
+def passing(project="p", unit="u", revision="r1", fighters=("a", "b")):
+    """Eight contested exchanges of 36 frames, 14 frames apart, at 24 fps."""
+    a, b = fighters
+    acts = []
+    for k in range(8):
+        t = 24 + 50 * k
+        acts += [dict(id=f"x{k}a", fighter=a, kind="attack", start=t, end=t + 20, beat="B1", what="swing"),
+                 dict(id=f"x{k}b", fighter=b, kind="block", start=t + 8, end=t + 20, beat="B1", what="guard"),
+                 dict(id=f"x{k}c", fighter=b, kind="counter", start=t + 20, end=t + 36, beat="B1", what="reply"),
+                 dict(id=f"x{k}d", fighter=a, kind="evade", start=t + 24, end=t + 36, beat="B1", what="duck")]
+    return dict(schema=flow.SCHEMA, project_id=project, unit_id=unit, revision=revision,
+                picture_id="test-plan", basis="planned", fps="24", total_frames=480,
+                fighters=list(fighters), window=dict(start=24, end=420), actions=acts, breathers=[])
+
+
+def pause(key, start, end):
+    return dict(id=key, start=start, end=end, beat="B1", purpose="reveal", tension="eyes locked")
+
+
+class FlowTests(unittest.TestCase):
+    def setUp(self):
+        self.doc = passing()
+
+    def drop(self, *ks):
+        self.doc["actions"] = [x for x in self.doc["actions"] if int(x["id"][1]) not in ks]
+
+    def act(self, key):
+        return next(x for x in self.doc["actions"] if x["id"] == key)
+
+    def failures(self):
+        return " / ".join(flow.measure(self.doc)[1])
+
+    def broken(self, text):
+        with self.assertRaisesRegex(ValueError, text):
+            flow.measure(self.doc)
+
+    def test_dense_contested_fight_passes(self):
+        m, bad = flow.measure(self.doc)
+        self.assertEqual(bad, [])
+        self.assertEqual((m["attacks"], m["exchanges"], m["contested"], m["one_sided"]), (16, 8, 8, 0))
+        self.assertEqual(m["dead_s"], 0)
+        self.assertEqual(m["waits"]["a"]["seconds"], round(30 / 24, 3))
+        self.assertEqual(flow.verify(self.doc, dict(project_id="p", unit_id="u", revision="r1",
+                                                    subjects=["a", "b"]))["attacks"], 16)
+
+    def test_short_resets_are_not_dead_time(self):
+        m = flow.measure(self.doc)[0]
+        self.assertEqual(m["longest_gap"]["seconds"], round(14 / 24, 3))
+        self.assertEqual(m["quiet_s"], round(70 / 24, 3))  # the 1 s opening is not over 1 s; the end is
+
+    def test_long_gap_fails(self):
+        self.drop(3)
+        self.assertIn("undeclared gap 2.67 s", self.failures())
+
+    def test_declared_pause_covers_a_story_beat(self):
+        self.drop(3)
+        self.doc["breathers"] = [pause("r1", 165, 215)]
+        m, bad = flow.measure(self.doc)
+        self.assertEqual(bad, [])
+        self.assertEqual(m["longest_held"]["seconds"], round(64 / 24, 3))
+
+    def test_chained_pauses_are_one_held_moment(self):
+        self.drop(3, 4)
+        self.doc["breathers"] = [pause("r1", 162, 218), pause("r2", 218, 272)]
+        text = self.failures()
+        self.assertIn("held pause", text)
+        self.assertIn("declared pauses", text)
+
+    def test_pause_cannot_hide_action(self):
+        self.doc["breathers"] = [pause("r1", 30, 60)]
+        self.broken("cannot overlap")
+
+    def test_overlapping_pauses(self):
+        self.drop(3, 4)
+        self.doc["breathers"] = [pause("r1", 162, 220), pause("r2", 218, 272)]
+        self.broken("breathers overlap")
+
+    def test_your_turn_my_turn_fails(self):
+        acts = []
+        for k in range(8):
+            t, who = 24 + 50 * k, "ab"[k % 2]
+            acts += [dict(id=f"t{k}", fighter=who, kind="attack", start=t, end=t + 30, beat="B1", what="hit")]
+        self.doc["actions"] = acts
+        text = self.failures()
+        for part in ("one-sided", "contested", "handovers"):
+            self.assertIn(part, text)
+
+    def test_block_needs_an_attack(self):
+        self.act("x0b").update(start=45, end=47)
+        self.broken("block answers no attack")
+
+    def test_late_counter(self):
+        self.act("x0c").update(start=60, end=70)
+        self.broken("counter answers no attack")
+
+    def test_pursuit_must_lead_somewhere(self):
+        self.doc["actions"].append(dict(id="p1", fighter="a", kind="pursue", start=400, end=410,
+                                        beat="B2", what="closes in"))
+        self.broken("pursuit leads to no attack")
+
+    def test_clash_and_feint_need_a_partner(self):
+        self.act("x0c").update(start=40)
+        self.act("x0a").update(kind="clash")
+        flow.measure(self.doc)
+        self.act("x0c").update(start=44)
+        self.broken("clash meets no attack")
+
+    def test_feint_needs_a_reaction(self):
+        self.act("x1a").update(kind="feint")
+        flow.measure(self.doc)
+        self.act("x1b").update(start=150, end=160)
+        self.act("x1c").update(start=150, end=160)
+        self.broken("feint draws no reaction")
+
+    def passive(self, first):
+        """From exchange `first` on, b only parries and a has nothing to evade."""
+        keep = []
+        for x in self.doc["actions"]:
+            k, part = int(x["id"][1]), x["id"][2]
+            if k >= first and part == "c":
+                x.update(kind="parry", start=x["start"] - 12)
+            if not (k >= first and part == "d"):
+                keep.append(x)
+        self.doc["actions"] = keep
+
+    def test_slow_attacks_fail(self):
+        self.drop(4, 5, 6, 7)
+        self.passive(0)
+        self.assertIn("attacks a second", self.failures())
+
+    def test_long_wait_fails(self):
+        self.passive(2)
+        self.assertIn("b waits 12.92 s", self.failures())
+
+    def test_long_action_and_pursuit(self):
+        self.act("x7d").update(start=300)
+        self.doc["actions"].append(dict(id="p1", fighter="a", kind="pursue", start=300, end=374,
+                                        beat="B2", what="chases"))
+        text = self.failures()
+        self.assertIn("one action lasts 4.58 s", text)
+        self.assertIn("one pursuit lasts 3.08 s", text)
+
+    def test_long_opening_and_aftermath(self):
+        for x in self.doc["actions"]:
+            x["start"] += 100
+            x["end"] += 100
+        self.doc.update(total_frames=800)
+        self.doc["window"].update(start=124, end=520)
+        text = self.failures()
+        self.assertIn("opening 5.17 s", text)
+        self.assertIn("aftermath 11.67 s", text)
+
+    def test_malformed_records(self):
+        cases = [(("schema",), "other", "schema"), (("fps",), 24, "fps"), (("fps",), "0", "timebase"),
+                 (("total_frames",), True, "timebase"), (("basis",), "guess", "basis"),
+                 (("fighters",), ["a", "a"], "fighters"), (("picture_id",), "TBD", "placeholder"),
+                 (("window", "end"), 481, "window")]
+        for path, value, text in cases:
+            doc = copy.deepcopy(self.doc)
+            target = doc
+            for key in path[:-1]:
+                target = target[key]
+            target[path[-1]] = value
+            with self.subTest(path=path), self.assertRaisesRegex(ValueError, text):
+                flow.measure(doc)
+        for change, text in ((dict(fighter="c"), "unknown fighter"), (dict(kind="taunt"), "unknown kind"),
+                             (dict(start=True), "outside"), (dict(end=421), "outside"),
+                             (dict(what="?"), "placeholder"), (dict(id="x1a"), "duplicate")):
+            doc = copy.deepcopy(self.doc)
+            doc["actions"][0].update(change)
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, text):
+                flow.measure(doc)
+        doc = copy.deepcopy(self.doc)
+        doc["actions"][0]["extra"] = 1
+        with self.assertRaisesRegex(ValueError, "extra fields"):
+            flow.measure(doc)
+
+    def test_brief_must_match(self):
+        brief = dict(project_id="p", unit_id="u", revision="r1", subjects=["a", "b"])
+        for key, value in (("revision", "r2"), ("subjects", ["b", "a"])):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "differ"):
+                flow.verify(self.doc, {**brief, key: value})
+        self.drop(3)
+        with self.assertRaisesRegex(ValueError, "Flow check failed"):
+            flow.verify(self.doc, brief)
+
+    def test_duplicate_json_key(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "flow.json"
+            path.write_text('{"schema": 1, "schema": 2}', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "duplicate JSON key"):
+                flow.read(path)
+
+    def test_cli(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "flow.json"
+
+            def run(*extra):
+                path.write_text(json.dumps(self.doc), encoding="utf-8")
+                return subprocess.run([sys.executable, "-I", "-B", str(HERE / "flow.py"), str(path), *extra],
+                                      capture_output=True, text=True, env=dict(os.environ))
+            ok = run()
+            self.assertEqual(ok.returncode, 0, ok.stderr)
+            self.assertIn("PASS", ok.stdout)
+            self.assertEqual(json.loads(run("--json").stdout)["failures"], [])
+            self.drop(3)
+            bad = run()
+            self.assertEqual(bad.returncode, 1)
+            self.assertIn("Flow check failed", bad.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()

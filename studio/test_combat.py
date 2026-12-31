@@ -1,5 +1,6 @@
 """Combat review regressions using only generated fixtures and temporary indexes."""
 import copy
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -11,6 +12,18 @@ import unittest
 import canon
 import combat
 from test_canon import sample
+import test_flow
+
+
+def flow_for(brief, **change):
+    doc = test_flow.passing(brief["project_id"], brief["unit_id"], brief["revision"], tuple(brief["subjects"]))
+    doc.update(change)
+    return doc
+
+
+def write(path, data):
+    path.write_bytes(canon.dump(data).encode("utf-8"))
+    return path
 
 
 def completed(brief, study):
@@ -33,9 +46,14 @@ class CombatTests(unittest.TestCase):
         self.pages = canon.compile_pack(self.raw, self.study)
         self.brief = json.loads(self.pages["Handoff.json"])
         self.record = completed(self.brief, self.study)
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tmp = Path(tmp.name)
+        self.flow = write(self.tmp / "flow.json", flow_for(self.brief))
 
-    def output(self, record):
-        return combat.board_input(self.brief, self.study, record, "review.json")
+    def output(self, record, texts=None):
+        return combat.board_input(self.brief, self.study, record, "review.json",
+                                  [self.flow] if texts is None else texts)
 
     def test_pass_preserves_scope_and_never_grants_payment(self):
         out = self.output(self.record)
@@ -44,7 +62,8 @@ class CombatTests(unittest.TestCase):
         for key in ("project_id", "unit_id", "revision", "subjects", "format", "next_step", "continuity"):
             self.assertEqual(out[key], self.brief[key])
         self.assertEqual(out["references"][:-1], self.brief["references"])
-        self.assertEqual(out["references"][-1]["id"], "combat-pass-" + canon.fingerprint([self.record, {}]))
+        digest = {"flow.json": hashlib.sha256(self.flow.read_bytes()).hexdigest()}
+        self.assertEqual(out["references"][-1]["id"], "combat-pass-" + canon.fingerprint([self.record, digest]))
         self.assertEqual(self.brief, json.loads(self.pages["Handoff.json"]))
         with self.assertRaises(ValueError):
             canon.intake(out)
@@ -133,32 +152,80 @@ class CombatTests(unittest.TestCase):
 
             put("selection.json", self.raw)
             put("study.json", self.study)
+            put("flow.json", flow_for(self.brief))
             for name, data in self.pages.items():
                 (root/name).write_bytes(data.encode("utf-8"))
             call("new")
             call("new", ok=False)
-            call("check", "--out", "board.json", ok=False)
+            self.assertEqual(json.loads((root/"review.json").read_text())["schema"], combat.SCHEMA)
+            call("check", "--text", "flow.json", "--out", "board.json", ok=False)
             self.assertFalse((root/"board.json").exists())
             put("review.json", self.record)
-            self.assertIn("PASS", call("check", "--out", "board.json"))
-            call("check", "--out", "board.json", ok=False)
-            call("check", "--verify", "board.json")
+            self.assertIn("Attach exactly one", call("check", "--out", "board.json", ok=False))
+            self.assertIn("PASS", call("check", "--text", "flow.json", "--out", "board.json"))
+            call("check", "--text", "flow.json", "--out", "board.json", ok=False)
+            call("check", "--text", "flow.json", "--verify", "board.json")
             plan = root/"plan.md"
             plan.write_text("opening movement")
-            call("check", "--text", "plan.md", "--out", "with-plan.json")
-            call("check", "--text", "plan.md", "--verify", "with-plan.json")
+            call("check", "--text", "flow.json", "--text", "plan.md", "--out", "with-plan.json")
+            call("check", "--text", "flow.json", "--text", "plan.md", "--verify", "with-plan.json")
             plan.write_text("different movement")
-            call("check", "--text", "plan.md", "--verify", "with-plan.json", ok=False)
-            call("check", "--verify", "with-plan.json", ok=False)
+            call("check", "--text", "flow.json", "--text", "plan.md", "--verify", "with-plan.json", ok=False)
+            call("check", "--text", "flow.json", "--verify", "with-plan.json", ok=False)
+            slow = flow_for(self.brief)
+            slow["actions"] = slow["actions"][:12] + slow["actions"][16:]
+            put("flow.json", slow)
+            self.assertIn("Flow check failed", call("check", "--text", "flow.json", "--verify", "board.json",
+                                                    ok=False))
+            put("flow.json", flow_for(self.brief))
             self.record["reviewer"] = "new reviewer"
             put("review.json", self.record)
-            call("check", "--verify", "board.json", ok=False)
+            call("check", "--text", "flow.json", "--verify", "board.json", ok=False)
             self.record["criteria"]["action_density"]["decision"] = "REWORK"
             put("review.json", self.record)
             self.assertIn("REWORK", call("check", "--out", "another.json", ok=False))
             self.assertFalse((root/"another.json").exists())
             (root/"02-Fighter-A.md").write_text("foreign")
             self.assertIn("differs", call("check", ok=False))
+
+    def test_flow_gate(self):
+        with self.assertRaisesRegex(ValueError, "Attach exactly one"):
+            self.output(self.record, texts=[])
+        with self.assertRaisesRegex(ValueError, "Attach exactly one"):
+            self.output(self.record, texts=[self.flow, write(self.tmp / "again.json", flow_for(self.brief))])
+        other = write(self.tmp / "other.json", flow_for(self.brief, revision="r9"))
+        with self.assertRaisesRegex(ValueError, "different project"):
+            self.output(self.record, texts=[other])
+        slow = flow_for(self.brief)
+        slow["actions"] = slow["actions"][:12] + slow["actions"][16:]
+        with self.assertRaisesRegex(ValueError, "undeclared gap"):
+            self.output(self.record, texts=[write(self.tmp / "slow.json", slow)])
+        notes = self.tmp / "cards.json"
+        notes.write_text('{"schema": "other"}')
+        self.assertEqual(self.output(self.record, texts=[self.flow, notes])["source_step"], combat.STAGE)
+
+    def test_legacy_review_verifies_but_cannot_release(self):
+        old = dict(self.record, schema=combat.LEGACY)
+        board = self.output(old, texts=[])
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write(root / "selection.json", self.raw)
+            write(root / "study.json", self.study)
+            write(root / "review.json", old)
+            write(root / "board.json", board)
+            for name, data in self.pages.items():
+                (root/name).write_bytes(data.encode("utf-8"))
+
+            def call(*extra):
+                return subprocess.run([sys.executable, "-I", "-B", str(canon.HERE/"combat.py"), "check",
+                    "Handoff.json", "review.json", "--selection", "selection.json", "--study", "study.json",
+                    *extra], cwd=root, capture_output=True, text=True,
+                    env=dict(os.environ, ANIME_STUDIO_INDEX=str(root/"index.db")))
+            self.assertEqual(call("--verify", "board.json").returncode, 0)
+            refused = call("--out", "again.json")
+            self.assertEqual(refused.returncode, 1)
+            self.assertIn("verified but not released", refused.stderr)
+            self.assertFalse((root/"again.json").exists())
 
     def test_correct_ids_do_not_hide_copied_prose(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -215,6 +215,22 @@ Repeat for every significant beat. Tag setups, repeats, reveals, payoffs, abilit
 
 For a consequential effect, attach the current [design card](../studio/vfx/Design.md) or [cue rows](../studio/vfx/Timing.md). Keep observed timing separate. Link the event to sound using its ID.
 
+## C2. Exchange plan
+
+Time the fight as exchanges, not turns. An exchange is a run of actions in which both fighters do something: one attacks, the other guards, evades or counters, and the initiative can change inside it. Between exchanges a reset lasts under 2 s. A story pause is declared, lasts at most 4 s and says what keeps the threat alive.
+
+| ID | Time (s) | Beat | Exchange | What happens, in order (fighter, kind, action, outcome) | What changes |
+|---|---|---|---|---|---|
+| X1 | | | | A attacks: … (guarded); B parries: …; B counters: … (lands); A evades: … | |
+| R1 | | | **Pause:** | Purpose. *Holds because* … | — |
+
+Kinds are `attack`, `counter`, `clash`, `feint`, `grapple`, `block`, `parry`, `evade` and `pursue`. Taking a hit, getting up, roaring, staring and landing are not actions. Write the same timings as a `fight-flow/v1` record and run [`studio/flow.py`](../studio/Fight-Flow.md) before the combat review. Charizard vs Dragonite's [r2 v2 plan](../charizard-vs-dragonite/design/r2/v2/Beat-Plan.md) is a worked example.
+
+Check each exchange before timing the next:
+- Does the defender do something, or only receive?
+- Does any exchange end with the same fighter waiting for the other to finish?
+- Would a viewer notice a stretch with nothing moving?
+
 ## D. Render manifest and approval
 
 ```yaml

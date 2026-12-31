@@ -21,7 +21,7 @@ The director's name goes in `signed_by` in the tracker, `approved_by` in the des
 | Stage | Prepares | Checks | Approves |
 |---|---|---|---|
 | `brief` | The director, or an agent mapping the director's words | The receiving agent restates it | Director |
-| `research`, `combat-review` | Research agent | Fight director, in combat review | Director, where the story changes |
+| `research`, `combat-review` | Research agent | Fight director, in combat review. Action density by a reviewer who didn't write the plan, with the [flow check](Fight-Flow.md) | Director, where the story changes |
 | `design` | Design librarian and colour designer | Pack and colour checks | Director locks |
 | `boards`, `layout` | Preparing agent | Direction check | Director |
 | `pilot`, `generate` | Preparing agent, after a quote | Check chain on the results | Director approves the quote first |
@@ -36,6 +36,8 @@ The director's name goes in `signed_by` in the tracker, `approved_by` in the des
 | `publish` | Director | — | Director |
 
 **Independent checks (proposed).** The direction, on-model and motion checks need judgement, so someone other than the preparer signs them: another agent or the director. A preparer may sign the technical check and the measured colour and delivery results, because the tools produce the evidence.
+
+**Density and flow (required, README decision 24 in `charizard-vs-dragonite`).** The agent that wrote a fight plan never records its `action_density` decision. A separate reviewer does: another agent session started for that purpose (with the director's go-ahead for any workflow) or the director. They see the flow report and the timed animatic, not the author's reasoning, and they check every draft's motion the same way.
 
 ## Current assignments
 

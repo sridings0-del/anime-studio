@@ -1,0 +1,70 @@
+# Fight flow check
+
+`flow.py` measures dead time and turn-taking in one fight's timed action list and fails it over the house limits. From `combat-design/v2`, a combat review can't release storyboards unless exactly one passing `fight-flow/v1` record is attached with `--text` (README decision 24 in `charizard-vs-dragonite`). Older `combat-design/v1` reviews can still be verified but not released again.
+
+It exists because the Charizard vs Dragonite r2 drafts passed every check and the director still found "a tremendous amount of dead time" and a "your turn, my turn" rhythm (Workflow-Findings 45). The old review recorded attack counts but had no limit that could fail.
+
+## Run it
+
+```
+python -B studio/flow.py PATH/Flow.json          # report, then PASS or the failures
+python -B studio/flow.py PATH/Flow.json --json   # the same measurements as JSON
+```
+
+Run it on the timed plan before the combat review, on the boards' timing before quoting, and on an observed record of each draft (`basis: observed`, timed from the picture) before any 1080p decision.
+
+## The record
+
+Header: `schema` (`fight-flow/v1`), `project_id`, `unit_id`, `revision`, `picture_id`, `basis` (`planned` or `observed`), `fps` as text, `total_frames`, `fighters` (the brief's subjects, in order) and `window` (`start` and `end` frames of the fight itself; the picture before it is the opening and after it the aftermath).
+
+Each **action** has `id`, `fighter`, `kind`, `start` and `end` (frames, end exclusive), `beat` and `what`. An action runs from its first visible wind-up to its follow-through. Kinds:
+- **Offence:** `attack`, `counter`, `clash`, `feint`, `grapple`.
+- **Defence:** `block`, `parry`, `evade`.
+- **Movement:** `pursue`, closing in to attack.
+
+Taking a hit, getting up, roaring, staring, landing, turning without a target and a recharge freeze are not actions. A **breather** is a declared pause, with `id`, `start`, `end`, `beat`, `purpose` and `tension` (what keeps the threat alive while nobody moves).
+
+Labels must match what happens, or the record is refused:
+- A block, parry or evade overlaps an opponent's attack or pursuit.
+- A counter starts during an opponent's attack or within 0.5 s of its end.
+- A clash overlaps an opponent's attack, counter or clash.
+- A feint draws an opponent action within 0.5 s of its end.
+- A pursuit leads to the pursuer's own attack within 1 s of its end.
+- A breather never overlaps an action.
+
+## Provisional house limits
+
+| Limit | Value | Why this value |
+|---|---|---|
+| Opening before the fight window | ≤ 4.0 s | One average TV cut (see the research below): establish the place, then fight. |
+| Aftermath after the fight window | ≤ 8.0 s | Two average cuts for the result and the exit. |
+| Longest undeclared gap with no action | ≤ 2.0 s | Half a held moment. A reset longer than this reads as nothing happening. |
+| Undeclared dead time (no-action stretches over 1 s) | ≤ 5% of the window | Dead time should be a mistake, not a rhythm. |
+| Longest held moment (a no-action stretch containing a breather) | ≤ 4.0 s | One average cut. Touching pauses count as one. |
+| Declared breathers | ≤ 15% of the window | Room for four or five story pauses in 2:30. |
+| Attacks per second over the window | ≥ 0.4 | 1.6 times the faster of the two fights the director rejected as slow: Ren vs Mara at 0.25 and CvD r2 at 0.13. |
+| One-sided exchanges | ≤ 40% | The director's "your turn, my turn" verdict. An exchange is a run of actions less than 0.25 s apart. |
+| Contested exchanges (both fighters attack) | ≥ 40% | The same verdict, from the other side. |
+| One-sided exchanges that hand over to the other side | ≤ 2 | The exact "your turn, my turn" pattern. |
+| A fighter's longest wait without an own attack, breathers removed | ≤ 10.0 s | CvD r2 had Charizard wait 37.8 s on this measure. |
+| Longest single action; longest pursuit | ≤ 4.0 s; ≤ 3.0 s | One long action can't cover a gap. |
+
+These are **provisional**. They rest on the director's verdicts and on episode-wide cut rates, not on measured fights from the three shows he named, because no such measurements could be found (below). Change a value only with a recorded director decision, then rerun every open fight.
+
+## What the research found (2026-12-31)
+
+The director asked for the standard in *Jujutsu Kaisen*, *Solo Leveling* and *Naruto Shippuden*. Web searches in English and Japanese found no published timing of attacks, gaps or cuts for any fight in those shows. The studio's own rule says summaries can't establish a rate ([Combat Design Review](Combat-Design-Review.md)), so none is claimed here.
+
+What the sources do support:
+- **Episode cut budgets.** A TV episode is drawn as roughly 300 cuts ([Kurashi Data](https://kurashidata.com/1170)), 250–350 ([AnimaTime glossary](https://animatime.com/docs/getting-started/glossary)) or 200–400 ([Entalent](https://entalent.jp/articles/animation-genga-douga-difference/)). Over about 22 minutes that is about 4–5 s a cut across the whole episode, dialogue included. One vendor uses 4 s a cut ([ScreenWeaver](https://www.screenweaver.ai/anime-script-writing)), and a blog notes *Your Name*'s 3.9 s average as faster than usual ([Ameblo](https://ameblo.jp/mangetsuhakase/entry-12224845026.html)). These sources are weak and only set the scale.
+- **Action cuts faster and moves more.** Across 160 English-language films from 1935 to 2010, shots got shorter and motion increased, and in recent films shorter shots carry proportionally more motion ([Cutting et al., 2011](https://journals.sagepub.com/doi/10.1068/i0441aap)). Pace can be measured as shot duration, motion and luminance ([Cutting, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5256470/)). Shot lengths in action films drop sharply in the climaxes ([Cutting et al., act structure](https://www.academia.edu/610782/How_Act_Structure_Sculpts_Shot_Lengths_and_Shot_Transitions_in_Hollywood_Film)). For scale, Hollywood features of 1930–1960 averaged 8–11 s a shot (David Bordwell, in a [University of Chicago copy](https://ochre.lib.uchicago.edu/ochre/v2/ochre.php?load&uuid=948d2612-c745-4a15-8e35-3b72878dc4a7); see also his [intensified continuity post](https://www.davidbordwell.net/blog/2007/05/27/intensified-continuity-revisited/)).
+- ***Jujutsu Kaisen* #41 (Sukuna vs Mahoraga).** Reviewers faulted the broadcast version for weak flow between cuts, few pauses and a fight whose turning points were hard to follow. The Blu-ray replaced about 11 s with about 80 s of mostly new animation that adds a feint, a forced block and short stops where both fighters look for an opening ([Game Rant](https://gamerant.com/jujutsu-kaisen-sukuna-vs-mahoraga-blu-ray-analysis/); [We Got This Covered](https://wegotthiscovered.com/anime/jujutsu-kaisen-sukuna-vs-mahoragas-blu-ray-extended-scene-explained/); [AniTrendz](https://anitrendz.net/news/2024/03/04/episodes-41-to-44-of-jujutsu-kaisen-to-be-screened-in-japanese-theaters-with-corrections-extra-footage/)). The lesson cuts both ways: no dead time, but pauses that carry tension and a readable arc. Hence capped, declared breathers rather than none.
+- ***Solo Leveling* #11–12 (Jinwoo vs Igris).** One review calls episode 11 essentially one extended fight ([Anime News Network](https://www.animenewsnetwork.com/review/solo-leveling/episode-11/.209230)), and another praises its pace for alternating fast scenes with explanatory ones ([Anime Corner](https://animecorner.me/solo-leveling-episode-11-a-legendary-battle/)). The producers used Sony's mocopi motion capture for the mob fight in both episodes ([CBR](https://www.cbr.com/solo-leveling-anime-most-complex-fight-scene-trick-reveal/)). No timing is published.
+- ***Naruto Shippuden* #167 (Naruto vs Pain).** Atsushi Wakabayashi storyboarded and directed it ([MyAnimeList](https://myanimelist.net/people/10805/)). Critics describe it as ambitious and unrestrained, and divisive for that ([Sakuga Powah](https://sakugapowah.wordpress.com/2012/07/19/naruto-shippuden/)). No timing is published.
+- **Cinemetrics** holds user-submitted shot timings, including some Japanese films ([Cinemetrics](https://cinemetrics.uchicago.edu/)), but nothing was found for these three shows.
+
+Content was rephrased for compliance with licensing restrictions.
+
+## Making the limits measured
+
+To replace the provisional values with measured ones, time the reference fights themselves (work, edition, scene in and out, counts and counting method, as the combat review requires). The studio never downloads or rips episodes. The director can supply clips he is entitled to use, or time a fight while it plays on his own service, and the studio fills a `basis: observed` record from those timings.

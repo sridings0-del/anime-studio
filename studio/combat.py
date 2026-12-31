@@ -13,11 +13,14 @@ if __name__ == "__main__":
 
 import canon
 import carryover
+import flow
 
 CRITERIA = ("action_density", "signature_techniques", "combat_intelligence",
             "power_escalation", "environmental_consequences", "character_potential")
 STAGE = "combat-design-review"
 ROLE = "combat-design-pass"
+SCHEMA = "combat-design/v2"  # v2 releases need a passing fight-flow record (README decision 24)
+LEGACY = "combat-design/v1"  # older reviews can still be verified, but not released again
 
 
 def research(path, selection, study_path):
@@ -40,7 +43,7 @@ def research(path, selection, study_path):
 
 
 def blank(brief, study):
-    return dict(schema="combat-design/v1", **{k: brief[k] for k in canon.IDENTITY},
+    return dict(schema=SCHEMA, **{k: brief[k] for k in canon.IDENTITY},
                 input_sha256=canon.fingerprint([brief, study]), design_version="", reviewer="",
                 scope_and_intent="", research_check="HOLD",
                 pace=dict(seconds=None, first_threat_s=None, attacks=None, strikes=None,
@@ -60,7 +63,8 @@ def assess(brief, study, review):
     """Return blocking findings. Editorial judgement belongs to the named reviewer."""
     expected = blank(brief, study)
     canon.keys(review, expected, "combat review")
-    for key in ("schema", *canon.IDENTITY, "input_sha256"):
+    canon.require(review["schema"] in (SCHEMA, LEGACY), "Wrong or stale combat review at schema")
+    for key in (*canon.IDENTITY, "input_sha256"):
         canon.require(review[key] == expected[key], f"Wrong or stale combat review at {key}")
     for key in ("design_version", "reviewer", "scope_and_intent"):
         complete(review[key], key)
@@ -105,10 +109,24 @@ def assess(brief, study, review):
     return {k: v for k, v in decisions.items() if v != "PASS"}
 
 
+def flow_gate(brief, texts):
+    """A v2 action-density pass needs exactly one attached fight-flow record within the house limits."""
+    records = []
+    for path in texts:
+        if Path(path).suffix.lower() == ".json":
+            doc = flow.read(path)
+            if isinstance(doc, dict) and doc.get("schema") == flow.SCHEMA:
+                records.append(doc)
+    canon.require(len(records) == 1, f"Attach exactly one {flow.SCHEMA} record with --text for a {SCHEMA} review")
+    return flow.verify(records[0], brief)
+
+
 def board_input(brief, study, review, filename, texts=()):
     blocked = assess(brief, study, review)
     if blocked:
         raise ValueError("No storyboard release. " + ", ".join(f"{k} {v}" for k, v in blocked.items()))
+    if review["schema"] == SCHEMA:
+        flow_gate(brief, texts)
     doc = copy.deepcopy(brief)
     doc["source_step"] = STAGE
     if "fight" not in doc["scope"]:
@@ -157,6 +175,12 @@ def main():
             for key, decision in blocked.items():
                 print(f"{key} — {decision}")
             raise ValueError("No storyboard release. Resolve the findings and recheck.")
+        if record["schema"] == SCHEMA:
+            pace = flow_gate(brief, args.text)
+            print(f"Flow PASS: {pace['attacks']} attacks, {pace['attack_rate']} a second, "
+                  f"dead time {pace['dead_s']} s, longest gap {pace['longest_gap']['seconds']} s.")
+        elif args.out:
+            raise ValueError(f"A {LEGACY} review can be verified but not released. Start a fresh review.")
         if target:
             data = canon.dump(board_input(brief, study, record, args.record.name, args.text)).encode("utf-8")
             if args.verify:

@@ -1,5 +1,7 @@
 # Pre-production decision record: review 3
 
+**Status: closed for now (2026-12-30).** Every render of these characters was refused and refunded, so the project stopped before the first draft. See the [README](README.md).
+
 **Project / unit / revision:** `charizard-vs-dragonite` / `battle` / r1 · **Source step:** combat-design-review · **Next step:** pilot (the first paid draft pass)
 **Date / reviewer:** 2026-12-29 / Kiro (preparing agent and reviewer in one pass; no independent reviewer)
 **Recommendation: READY FOR THE DRAFT PASS.** The design pack passes `check_pack.py --ready` since the director locked plan v3 on 2026-12-30. The draft-pass quote (L2) is already approved (L4), and 65.50 credits of it remain. The director keeps Greninja for now (finding 25).

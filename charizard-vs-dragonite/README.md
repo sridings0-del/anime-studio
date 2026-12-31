@@ -1,6 +1,6 @@
 # Charizard vs Dragonite
 
-**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r1 · **Stage:** pre-production (designs and location plan locked)
+**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r1 · **Stage:** closed for now (2026-12-30), before the first draft
 
 ## Director's brief (2026-12-29)
 
@@ -33,8 +33,12 @@
 10. **Greninja (2026-12-30):** the director keeps it for now, a knowing departure from canon (Workflow-Findings 25).
 11. **New fight rules (2026-12-30):** the director chose to apply the four fight modules added on GitHub (movement, body mechanics, condition and psychology) before the drafts. See the [fight cards](design/Fight-Cards.md).
 
-## Holds
+## Status: closed for now (2026-12-30)
 
-- **Draft route.** Higgsfield's safety system refused both opening reference sheets on 2026-12-30, then the Kling draft that opened on the director's own sheet (Workflow-Findings 29-31). All were refunded. The director chose to try rendering the clips in another tool himself, from [the compiled prompts](design/prompts) and the sheets. Clip 1 still needs its sheet ([Sheet-Prompts.md](design/Sheet-Prompts.md)).
-- **1080p finalise.** Quote L3 (155 credits) needs its own approval after the drafts.
+The director closed the project for now. Higgsfield refused every render of these characters: the design sheets, the opening reference sheets and the Kling draft, all refunded. The other tools the director tried refused them too (Workflow-Findings 29-31).
+
+- **Done:** research under the evidence waiver, three combat reviews, boards v3 and location plan v3, eight locked designs, the fight cards for the four new fight modules, and two compiled clip prompts.
+- **Not done:** both drafts, footage review, the flash and colour checks on real frames, the 1080p final, music, mix and delivery.
+- **Credits:** net spend 8.75 of the 74.25 approved (L4). Quote L3 (155 credits for the 1080p final) was never approved. A restart needs a fresh quote and approval.
+- **To resume:** a render route that accepts these characters, then clip 1's sheet ([Sheet-Prompts.md](design/Sheet-Prompts.md)) and the drafts from [the compiled prompts](design/prompts).
 Research: [research/sources.md](research/sources.md) and [research/pack](research/pack). Test findings: [Workflow-Findings.md](Workflow-Findings.md).

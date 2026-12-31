@@ -568,34 +568,36 @@ STARTS = [0, 60, 120, 168, 216, 252, 360, 432, 504, 576, 696, 768,
 BUILDERS = [globals()[f"p{n:02d}"] for n in range(1, 47)]
 
 
-def panels():
+def panels(clean=False):
     ends = STARTS[1:] + [TOTAL]
     for n, (builder, a, b) in enumerate(zip(BUILDERS, STARTS, ends), start=1):
         img, text = builder()
-        yield f"s{n:02d}", b - a, caption(img, f"Shot {n}", (a, b - 1), text)
+        yield f"s{n:02d}", b - a, img if clean else caption(img, f"Shot {n}", (a, b - 1), text)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ffmpeg", default=shutil.which("ffmpeg"))
     args = parser.parse_args()
-    out = HERE / "v1"
-    out.mkdir(exist_ok=True)
-    rows, total = [], 0
-    for name, frames, img in panels():
-        img.save(out / f"{name}.png")
-        rows.append((name, frames))
-        total += frames
-    assert total == TOTAL, total
-    assert len(rows) == 46, len(rows)
-    concat = out / "animatic.txt"
-    concat.write_text("".join(f"file '{n}.png'\nduration {f / FPS:.6f}\n" for n, f in rows)
-                      + f"file '{rows[-1][0]}.png'\n", encoding="utf-8", newline="\n")
-    if args.ffmpeg:
-        subprocess.run([args.ffmpeg, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
-                        "-vf", f"fps={FPS},format=yuv420p", "-frames:v", str(TOTAL), "-c:v", "libx264", "-crf", "20",
-                        str(out / f"animatic-{VERSION}.mp4")], check=True)
-    print(f"{len(rows)} panels, {total} frames ({total / FPS:.1f} s)")
+    # The work copy carries shot, time and action labels. The screening copy has none, for a cold read.
+    for folder, clean, film in (("v1", False, f"animatic-{VERSION}.mp4"), ("v1-clean", True, f"animatic-{VERSION}-clean.mp4")):
+        out = HERE / folder
+        out.mkdir(exist_ok=True)
+        rows, total = [], 0
+        for name, frames, img in panels(clean):
+            img.save(out / f"{name}.png")
+            rows.append((name, frames))
+            total += frames
+        assert total == TOTAL, total
+        assert len(rows) == 46, len(rows)
+        concat = out / "animatic.txt"
+        concat.write_text("".join(f"file '{n}.png'\nduration {f / FPS:.6f}\n" for n, f in rows)
+                          + f"file '{rows[-1][0]}.png'\n", encoding="utf-8", newline="\n")
+        if args.ffmpeg:
+            subprocess.run([args.ffmpeg, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
+                            "-vf", f"fps={FPS},format=yuv420p", "-frames:v", str(TOTAL), "-c:v", "libx264", "-crf", "20",
+                            str(out / film)], check=True)
+        print(f"{folder}: {len(rows)} panels, {total} frames ({total / FPS:.1f} s)")
 
 
 if __name__ == "__main__":

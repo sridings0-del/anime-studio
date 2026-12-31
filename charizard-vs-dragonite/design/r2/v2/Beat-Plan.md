@@ -1,6 +1,6 @@
 # Beat plan: r2, design v2 (exchange plan)
 
-Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: **proposal for the director**. It replaces the timing of [design v1](../Beat-Plan.md) after the director's draft review (README decisions 23 and 24) and keeps v1's story, cast, place, fire, winner and ending. Nothing here is approved, reviewed or rendered. All times are proposed, at 24 fps over 150.0 s (3,600 frames). [Flow.json](Flow.json) holds the same timings for `studio/flow.py`, and [Flow-Report.md](Flow-Report.md) compares them with v1.
+Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: **approved by the director on 2026-12-31**, including the tail catch and the tail-on-tail clash (README decision 25). The independent density review, fight cards and Combat Design Review are still to come. It replaces the timing of [design v1](../Beat-Plan.md) after the director's draft review (README decisions 23 and 24) and keeps v1's story, cast, place, fire, winner and ending. Nothing here is reviewed or rendered yet. All times are proposed, at 24 fps over 150.0 s (3,600 frames). [Flow.json](Flow.json) holds the same timings for `studio/flow.py`, and [Flow-Report.md](Flow-Report.md) compares them with v1.
 
 **Kept from v1:** Charizard and Dragonite only; nobody speaks; Lance is never shown or referred to. The ranch, the stream and footbridge, the trench. Fire fails in the opening, then the slam on the torn turf, the first Hyper Beam miss and the freeze Charizard discovers, the grab he hesitates over, the stream landing, the low point, the bait, the Dragon Tail on the right shoulder, the hurt arm, the pin in the trench, the held beam that would have won it for Dragonite, the second Dragon Tail, and Dragonite flying off towards the lab. No second Flamethrower, and still only three Hyper Beams and two Dragon Tails.
 
@@ -63,3 +63,8 @@ Project `charizard-vs-dragonite`, unit `battle`, revision r2. Stage: **proposal 
 **Strongest alternatives each side declines** (unchanged from v1): Charizard never tries a second Flamethrower or Seismic Toss; Dragonite never opens with Hyper Beam and stops firing on cue once he has seen the freeze.
 
 **Risk.** Each exchange packs three to six strikes into three or four seconds. The video model may render fewer. The draft motion check and the observed flow record (README decision 24) are there to catch that before the 1080p decision.
+
+**Director's decisions (2026-12-31)**
+1. **The plan:** approved, including Dragonite catching Charizard's tail below the flame (X4, X11) and the tail-on-tail clash (X23b).
+2. **The limits:** the provisional house limits in `studio/Fight-Flow.md` stand.
+3. **Review:** a separate reviewer session checks density and flow before the combat review.

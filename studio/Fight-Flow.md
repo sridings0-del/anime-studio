@@ -49,7 +49,7 @@ Labels must match what happens, or the record is refused:
 | A fighter's longest wait without an own attack, breathers removed | ≤ 10.0 s | CvD r2 had Charizard wait 37.8 s on this measure. |
 | Longest single action; longest pursuit | ≤ 4.0 s; ≤ 3.0 s | One long action can't cover a gap. |
 
-These are **provisional**. They rest on the director's verdicts and on episode-wide cut rates, not on measured fights from the three shows he named, because no such measurements could be found (below). Change a value only with a recorded director decision, then rerun every open fight.
+These are **provisional**. They rest on the director's verdicts and on episode-wide cut rates, not on measured fights from the three shows he named, because no such measurements could be found (below). On 2026-12-31 the director let them stand (README decision 25 in `charizard-vs-dragonite`). Change a value only with a recorded director decision, then rerun every open fight.
 
 ## What the research found (2026-12-31)
 

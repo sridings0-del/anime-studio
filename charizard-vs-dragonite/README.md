@@ -48,6 +48,10 @@
 22. **Fight plan (2026-12-31):** the director approved the [r2 beat plan](design/r2/Beat-Plan.md): 21 beats in four clips of 37.5 s, including Charizard's fall into the stream and Dragonite flying off towards the lab at the end. Lance is never shown or referred to in the film: no figure, voice, outfit, name or caption.
 23. **Draft review (2026-12-31):** the director rated the characters' animation and consistency excellent, and the effects good. He accepts the flashing in every effect, not only the fire. The main problem is fight density and flow: long dead stretches where nothing happens, and a "your turn, my turn" rhythm that kills tension. He says all his fights suffer from this, and the workflow should have caught it. No 1080p final for now.
 24. **Fixing the flow (2026-12-31):** the director approved the four workflow fixes in Workflow-Findings 45: a flow check that can fail, exchange-based templates, an independent reviewer for density and flow, and a timed animatic with a motion check on drafts. He asked for the thresholds to come from research into fights in *Jujutsu Kaisen*, *Solo Leveling* and *Naruto Shippuden*. That research found no published timing for those fights, so the limits in `studio/Fight-Flow.md` are provisional until he confirms them or reference fights are timed (Workflow-Findings 46). This fight is then reworked under the new rules, and the director sees the new dead time against the old before any credits are spent.
+25. **The v2 exchange plan (2026-12-31):** shown the dead time of v1 against the v2 plan (89.4 s against 24.4 s with no action for over 1 s, and 67.9 s against none undeclared, from `design/r2/v2/Flow-Report.md`), the director decided:
+    1. **Limits:** the provisional house limits stand.
+    2. **Plan:** [design v2](design/r2/v2/Beat-Plan.md) is approved, including Dragonite catching Charizard's tail below the flame and the tail-on-tail clash.
+    3. **Review:** a separate reviewer session checks density and flow before the combat review. No credits are spent before the quote.
 
 ## Status of r1: closed (2026-12-30)
 

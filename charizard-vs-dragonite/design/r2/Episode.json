@@ -61,7 +61,10 @@
         "",
         "TALK. Nobody speaks."
       ],
-      "lines": []
+      "lines": [],
+      "folder_id": "c34629a2-cab5-40e5-9204-3bd51192fedf",
+      "status": "sent",
+      "job_id": "c2f477bf-e350-48d1-8e93-e0c52ce110d8"
     },
     {
       "id": "clip2",
@@ -110,11 +113,14 @@
         "TALK. Nobody speaks."
       ],
       "lines": [],
+      "folder_id": "c34629a2-cab5-40e5-9204-3bd51192fedf",
+      "status": "sent",
       "entry_sources": {
         "charizard": "agreed",
         "dragonite": "agreed",
         "ground": "agreed"
-      }
+      },
+      "job_id": "070a5850-3337-4163-8ef7-c2dcb36ddaba"
     },
     {
       "id": "clip3",
@@ -162,11 +168,14 @@
         "TALK. Nobody speaks."
       ],
       "lines": [],
+      "folder_id": "c34629a2-cab5-40e5-9204-3bd51192fedf",
+      "status": "sent",
       "entry_sources": {
         "charizard": "agreed",
         "dragonite": "agreed",
         "ground": "agreed"
-      }
+      },
+      "job_id": "e9ebc038-9092-47a5-ad58-eb69992b6147"
     },
     {
       "id": "clip4",
@@ -214,11 +223,14 @@
         "TALK. Nobody speaks."
       ],
       "lines": [],
+      "folder_id": "c34629a2-cab5-40e5-9204-3bd51192fedf",
+      "status": "sent",
       "entry_sources": {
         "charizard": "agreed",
         "dragonite": "agreed",
         "ground": "agreed"
-      }
+      },
+      "job_id": "ac2a13a0-7f40-409d-a714-2077d6ed72b0"
     }
   ],
   "images": {

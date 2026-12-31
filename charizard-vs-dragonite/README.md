@@ -1,6 +1,6 @@
 # Charizard vs Dragonite
 
-**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r2 · **Stage:** r2 ready to quote (2026-12-31): the [decision record](design/r2/Decision-Record.md) and four compiled clip prompts are done, and the 480p drafts wait for approval. r1 closed on 2026-12-30, before the first draft
+**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r2 · **Stage:** r2 drafts rendered (2026-12-31): the four 480p clips are joined into one 150 s draft in the Higgsfield folder "r2 drafts", waiting for the director's review (Workflow-Findings 43-44). r1 closed on 2026-12-30, before the first draft
 
 ## Director's brief (2026-12-29)
 

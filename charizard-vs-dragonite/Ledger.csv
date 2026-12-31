@@ -18,3 +18,6 @@ charizard-vs-dragonite,L18,2026-12-30,balance,2334.76,,,,,,Higgsfield balance to
 charizard-vs-dragonite,L19,2026-12-31,quote,1.75,battle,,,,Kiro,,Sheet check for the two-Pokemon redo: one opening sheet with only Charizard and Dragonite and the ranch (gpt_image_2_6 medium 2k 16:9) at 1.75; price from the estimate tool on 2026-12-30 (unchanged)
 charizard-vs-dragonite,L20,2026-12-31,approval,1.75,battle,,,L19,director,chat 2026-12-31: '4. yes' to the 1.75-credit sheet check,Refunded automatically if the safety system refuses it
 charizard-vs-dragonite,L21,2026-12-31,spend,1.75,battle,,446a5445-4947-4c6e-808d-236193ebde4e,L20,Kiro,,Sheet check passed: GPT Image 2.6 drew Charizard and Dragonite and the ranch; Higgsfield job 2026-12-31 09:59 UTC
+charizard-vs-dragonite,L22,2026-12-31,quote,5,battle,,,,Kiro,,Kling test for r2: one 5 s draft at 480p (kling_4_5_preview draft) opening on the two-Pokemon sheet with its props row painted out; price from the estimate tool on 2026-12-31
+charizard-vs-dragonite,L23,2026-12-31,approval,5,battle,,,L22,director,chat 2026-12-31: 'run the kling test',Refunded automatically if the safety system refuses it
+charizard-vs-dragonite,L24,2026-12-31,spend,5,battle,,21163983-44e3-4283-bd2e-000e9b232c3a,L23,Kiro,,Kling test for r2: 5 s at 480p opening on the two-Pokemon sheet (upload a2655d5c)

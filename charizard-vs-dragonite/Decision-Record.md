@@ -1,6 +1,6 @@
 # Pre-production decision record: review 3
 
-**Status: closed for now (2026-12-30).** Every render of these characters was refused and refunded, so the project stopped before the first draft. See the [README](README.md).
+**Status: r1 closed (2026-12-30).** Every render of these characters was refused and refunded, so r1 stopped before the first draft. Revision r2, with only the two Pokémon, reopened the project on 2026-12-31. It needs its own review before its drafts. See the [README](README.md).
 
 **Project / unit / revision:** `charizard-vs-dragonite` / `battle` / r1 · **Source step:** combat-design-review · **Next step:** pilot (the first paid draft pass)
 **Date / reviewer:** 2026-12-29 / Kiro (preparing agent and reviewer in one pass; no independent reviewer)

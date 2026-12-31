@@ -38,7 +38,9 @@
 12. **Cast:** still Ash's Charizard and Lance's Dragonite, with the trainers off screen and not in the video. Ash's supporting cast is out too.
 13. **Place:** the ranch behind Professor Oak's lab, as locked.
 14. **Format:** about 2 min 30 s, 480p drafts until the director is happy, then 1080p for the final.
-15. **Sheet check:** approved at 1.75 credits (L19, L20). GPT Image 2.6 drew an opening sheet with only Charizard, Dragonite and the ranch ([the sheet](design/sheets/two_pokemon_sheet_446a5445.png), on this PC only). It had refused both sheets with the human cast. Kling hasn't been tried with the two Pokémon yet.
+15. **Sheet check:** approved at 1.75 credits (L19, L20). GPT Image 2.6 drew an opening sheet with only Charizard, Dragonite and the ranch ([the sheet](design/sheets/two_pokemon_sheet_446a5445.png), on this PC only). It had refused both sheets with the human cast. Kiro painted out the props row the sheet template adds (upload `a2655d5c`, in the Higgsfield folder Takes).
+16. **Voices and names (2026-12-31):** the trainers aren't heard either, so nobody speaks. Prompts call the two "Charizard" and "Dragonite" to save characters. The research and checks still name them "Ash's Charizard" and "Lance's Dragonite".
+17. **Kling test (2026-12-31):** approved at 5 credits (L22, L23). Kling 4.5 rendered a 5-second, two-shot test from the painted sheet (job `21163983`, L24, [the prompt](design/prompts/r2-kling-test.txt)), so the video route works for the two Pokémon. The finished clip, 4.46 s, is in the Higgsfield folder "r2 tests". It failed the flash check in the fire blast (Workflow-Findings 36 and 37).
 
 ## Status of r1: closed (2026-12-30)
 

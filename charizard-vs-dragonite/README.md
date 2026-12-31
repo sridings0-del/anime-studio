@@ -1,6 +1,6 @@
 # Charizard vs Dragonite
 
-**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r1 · **Stage:** closed for now (2026-12-30), before the first draft
+**Project:** `charizard-vs-dragonite` · **Unit:** `battle` · **Revision:** r2 · **Stage:** r2 planning (reopened 2026-12-31). r1 closed on 2026-12-30, before the first draft
 
 ## Director's brief (2026-12-29)
 
@@ -33,7 +33,14 @@
 10. **Greninja (2026-12-30):** the director keeps it for now, a knowing departure from canon (Workflow-Findings 25).
 11. **New fight rules (2026-12-30):** the director chose to apply the four fight modules added on GitHub (movement, body mechanics, condition and psychology) before the drafts. See the [fight cards](design/Fight-Cards.md).
 
-## Status: closed for now (2026-12-30)
+## Revision r2 (2026-12-31)
+
+12. **Cast:** still Ash's Charizard and Lance's Dragonite, with the trainers off screen and not in the video. Ash's supporting cast is out too.
+13. **Place:** the ranch behind Professor Oak's lab, as locked.
+14. **Format:** about 2 min 30 s, 480p drafts until the director is happy, then 1080p for the final.
+15. **Sheet check:** approved at 1.75 credits (L19, L20). GPT Image 2.6 drew an opening sheet with only Charizard, Dragonite and the ranch ([the sheet](design/sheets/two_pokemon_sheet_446a5445.png), on this PC only). It had refused both sheets with the human cast. Kling hasn't been tried with the two Pokémon yet.
+
+## Status of r1: closed (2026-12-30)
 
 The director closed the project for now. Higgsfield refused every render of these characters: the design sheets, the opening reference sheets and the Kling draft, all refunded. The other tools the director tried refused them too (Workflow-Findings 29-31).
 

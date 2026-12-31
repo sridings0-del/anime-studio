@@ -1,0 +1,114 @@
+{
+  "schema": "studio-input/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "character-research",
+  "next_step": "pilot",
+  "intent": "Test the whole studio workflow with a one-on-one Pokémon battle that the director will compare with the Pokémon anime.",
+  "scope": [
+    "fight",
+    "effects",
+    "action"
+  ],
+  "audience": "The director, judging the result against the Pokémon anime.",
+  "format": {
+    "fps": 24,
+    "aspect": "16:9",
+    "target_frames": 3600,
+    "offset_frames": 0
+  },
+  "story": "Ash's Charizard faces Lance's Dragonite one on one on the ranch behind Professor Oak's Laboratory, in Pokémon Journeys after Ash becomes Monarch. Their trainers are off screen. The two Pokémon fight on their own and choose their own moves, to prove once and for all which of them is the strongest. The winner is open.\ninsertion · Pokémon the Series anime, Pokémon Journeys: The Series, English dub names. Films, games, manga, Origins and Generations are excluded. · Heroes Unite! (JN135), opening: Ash home at Professor Oak's Laboratory after winning the Masters Eight. → Heroes Unite! (JN135), later the same day: Ash meets Goh and Chloe in Vermilion City.\nPremise boundary — None to established events. The meeting itself is invented and never presented as official.\nOutcome boundary — Open. No winner is supplied, so each side has a route to win.\nA · Ash's Charizard · Journeys, the Charicific Valley veteran living at Oak's lab · Welcomes Ash home at Oak's Laboratory (JN135). → Goes with Ash to see Squirtle (A Squad's Worth of Passion!).\nB · Lance's Dragonite · Journeys, Lance's ace after the Masters Eight · Watches Ash's final against Leon with Lance (A Flood of Torrential Gains!). → No later appearance in the checked sources.\nA-motive (reading) — He watched Ash's Masters Eight matches from the lab without fighting. The sight of a Dragonite sets off an instant rivalry: he and Iris's Dragonite glared at each other and wanted to fight. He wants to prove he is the strongest against a Champion's ace.\nA-knowledge (reading) — He lost to Drake's Dragonite at close range and was recalled before Pikachu beat it during its Hyper Beam recharge. From the lab he watched Ash's matches, not Lance's. No source shows him seeing a Hyper Beam recharge or Lance's Dragonite in battle.\nB-motive (reading) — Lance's ace since Johto and the Pokémon he leads with, beaten in the Masters Eight. Challenged by the Monarch's oldest powerhouse, it accepts, to show a Champion's ace is still the strongest.\nB-knowledge (reading) — In the Masters Eight its first Hyper Beam gave Aurorus a free Blizzard while it recharged, and its last was evaded and punished while it couldn't move. So it knows the recharge is the opening opponents wait for. No source shows it seeing Charizard battle.\nworld-trigger (proposal) — That day Lance flies to Oak's Laboratory to congratulate the new Monarch. While the trainers talk inside, Charizard sees Dragonite on the ranch and challenges it, and Dragonite accepts. Nobody calls the moves.\nworld-stakes (reading) — No title or prize, and nobody watching. Pride only: the Monarch's oldest powerhouse against a Champion's ace, to settle once and for all which is the strongest. In BW116 the trainers turned a rivalry like this into a battle and N called it off; here nobody stops it.\nBoard proposal — Can Ash's Charizard, who missed the Masters Eight, prove he is stronger than a Champion's Dragonite that shrugs off his fire and hides its one weakness?\nMust read — Dragonite frozen in a Hyper Beam recharge as Charizard's glowing tail comes down.",
+  "subjects": [
+    "Ash's Charizard",
+    "Lance's Dragonite"
+  ],
+  "locations": [
+    "The ranch behind Professor Oak's Laboratory in Pallet Town, as approved in the design pack (ranch v2)."
+  ],
+  "rules": [
+    "world-rule — Type matchups decide damage, and Dragon moves hit Dragonite super-effectively. Hyper Beam leaves its user immobile while it recharges."
+  ],
+  "visual_direction": "The Pokémon Journeys anime look. Drafts at 480p, final at 1080p.",
+  "audio_direction": "Nobody speaks: no trainer voices and no words. Pokémon roars and breathing, wind and effects. Original score only.",
+  "continuity": {
+    "mode": "new",
+    "source_id": "",
+    "entry": "",
+    "exit": ""
+  },
+  "references": [
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-01",
+      "role": "canon-story",
+      "locator": "01-Story.md",
+      "revision": "r2"
+    },
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-02",
+      "role": "canon-fighter-a",
+      "locator": "02-Fighter-A.md",
+      "revision": "r2"
+    },
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-03",
+      "role": "canon-fighter-b",
+      "locator": "03-Fighter-B.md",
+      "revision": "r2"
+    },
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-04",
+      "role": "canon-matchup",
+      "locator": "04-Matchup.md",
+      "revision": "r2"
+    },
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-05",
+      "role": "canon-board-brief",
+      "locator": "05-Board-Brief.md",
+      "revision": "r2"
+    },
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-06",
+      "role": "canon-evidence",
+      "locator": "06-Evidence.md",
+      "revision": "r2"
+    },
+    {
+      "project_id": "charizard-vs-dragonite",
+      "id": "canon-07",
+      "role": "canon-review",
+      "locator": "07-Review.md",
+      "revision": "r2"
+    }
+  ],
+  "constraints": [
+    "Director waiver: two agreeing secondary sources from different sites may stand in for an official or primary source in this project.",
+    "Ash, Lance and Ash's other Pokémon stay off screen, and nobody speaks.",
+    "Credit ceiling: 3000 Higgsfield credits for the whole project. Every paid run still needs its own quote and approval.",
+    "Fan work, unpublished. Generated Pokémon images and video stay out of the public repo.",
+    "Read 05-Board-Brief.md, 01–04 and 07-Review.md before boarding. Use 06-Evidence.md for verification only.",
+    "Preserve — Ash stays Monarch. No title or Pokémon changes hands. Both Pokémon end fit for their later appearances, and Ash still leaves to meet Goh that day.",
+    "Audience through — Ash's homecoming at the lab in JN135. Nothing later is assumed.",
+    "Hold back — Keep the winner unclear until the last exchange. Charizard shows he has understood the recharge only when he baits the beam.",
+    "Exit check — Both can still fly. Ash still leaves to meet Goh that day. No title or Pokémon changes hands.",
+    "Use only researched capabilities under the stated conditions. Recheck after costs.",
+    "A · A1 · Flamethrower (available) — A clear line of sight, on the ground or in the air. / No measured range. Dragonite can take it head-on. / It holds him in a straight line while he fires.",
+    "A · A2 · Wing Attack (available) — A fast pass at close range. / It blocked Thunder Punch from Iris's Dragonite. / He has to come close.",
+    "A · A3 · Slash (available) — Within claw reach. / It collided with Dragon Rush and left both standing. / Close range.",
+    "A · A4 · Dragon Tail (available) — A spin at close range. / It sent Iris's Dragonite into the ground and hurt its arm. / He has to be within tail reach and commit to the spin.",
+    "B · B1 · Hyper Beam (available) — A clear shot. / A screen weakened it against Aurorus. / Dragonite cannot move while it recharges afterwards, even after a miss.",
+    "B · B2 · Body Press (available) — Close range. / It hit Aurorus super-effectively. / It has to close in.",
+    "B · B3 · Twister (available) — Mid-range, in the open. / It finished Aurorus and beat two Fearow at once. / Dragonite stays in place while it builds.",
+    "Omit — Leave Seismic Toss out of this version.",
+    "Omit — Leave any Ice-type move out of this version."
+  ],
+  "unknowns": [],
+  "panels": []
+}

@@ -43,6 +43,8 @@
 17. **Kling test (2026-12-31):** approved at 5 credits (L22, L23). Kling 4.5 rendered a 5-second, two-shot test from the painted sheet (job `21163983`, L24, [the prompt](design/prompts/r2-kling-test.txt)), so the video route works for the two Pokémon. The finished clip, 4.46 s, is in the Higgsfield folder "r2 tests". It failed the flash check in the fire blast (Workflow-Findings 36 and 37).
 18. **Fire (2026-12-31):** the director loved the test's fire and keeps it as rendered, so the r2 prompts keep the test's fire description. It fails the house flash rule, a seizure-safety limit (Workflow-Findings 37). The film stays unpublished, and the delivery check still blocks any upload until the flashing is fixed.
 19. **Why they fight (2026-12-31):** to prove once and for all which of them is the strongest. They fight on their own and choose their own moves, as Kiro proposed.
+20. **Evidence waiver for r2 (2026-12-31):** the director renewed it with the same wording, because the research rules need a new waiver for each revision. 31 entries in the [r2 research pack](research/r2/pack) rest on it.
+21. **Winner (2026-12-31):** the director accepted Kiro's proposal. The research leaves the outcome open, so each side keeps a route to win, and the fight plan has Charizard win, with Dragonite one direct hit from winning until the end.
 
 ## Status of r1: closed (2026-12-30)
 

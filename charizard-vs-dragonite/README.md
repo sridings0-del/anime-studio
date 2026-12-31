@@ -41,6 +41,8 @@
 15. **Sheet check:** approved at 1.75 credits (L19, L20). GPT Image 2.6 drew an opening sheet with only Charizard, Dragonite and the ranch ([the sheet](design/sheets/two_pokemon_sheet_446a5445.png), on this PC only). It had refused both sheets with the human cast. Kiro painted out the props row the sheet template adds (upload `a2655d5c`, in the Higgsfield folder Takes).
 16. **Voices and names (2026-12-31):** the trainers aren't heard either, so nobody speaks. Prompts call the two "Charizard" and "Dragonite" to save characters. The research and checks still name them "Ash's Charizard" and "Lance's Dragonite".
 17. **Kling test (2026-12-31):** approved at 5 credits (L22, L23). Kling 4.5 rendered a 5-second, two-shot test from the painted sheet (job `21163983`, L24, [the prompt](design/prompts/r2-kling-test.txt)), so the video route works for the two Pokémon. The finished clip, 4.46 s, is in the Higgsfield folder "r2 tests". It failed the flash check in the fire blast (Workflow-Findings 36 and 37).
+18. **Fire (2026-12-31):** the director loved the test's fire and keeps it as rendered, so the r2 prompts keep the test's fire description. It fails the house flash rule, a seizure-safety limit (Workflow-Findings 37). The film stays unpublished, and the delivery check still blocks any upload until the flashing is fixed.
+19. **Why they fight (2026-12-31):** to prove once and for all which of them is the strongest. They fight on their own and choose their own moves, as Kiro proposed.
 
 ## Status of r1: closed (2026-12-30)
 

@@ -46,6 +46,7 @@
 20. **Evidence waiver for r2 (2026-12-31):** the director renewed it with the same wording, because the research rules need a new waiver for each revision. 31 entries in the [r2 research pack](research/r2/pack) rest on it.
 21. **Winner (2026-12-31):** the director accepted Kiro's proposal. The research leaves the outcome open, so each side keeps a route to win, and the fight plan has Charizard win, with Dragonite one direct hit from winning until the end.
 22. **Fight plan (2026-12-31):** the director approved the [r2 beat plan](design/r2/Beat-Plan.md): 21 beats in four clips of 37.5 s, including Charizard's fall into the stream and Dragonite flying off towards the lab at the end. Lance is never shown or referred to in the film: no figure, voice, outfit, name or caption.
+23. **Draft review (2026-12-31):** the director rated the characters' animation and consistency excellent, and the effects good. He accepts the flashing in every effect, not only the fire. The main problem is fight density and flow: long dead stretches where nothing happens, and a "your turn, my turn" rhythm that kills tension. He says all his fights suffer from this, and the workflow should have caught it. No 1080p final for now.
 
 ## Status of r1: closed (2026-12-30)
 

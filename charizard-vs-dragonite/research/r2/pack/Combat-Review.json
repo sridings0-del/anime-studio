@@ -1,0 +1,70 @@
+{
+  "schema": "combat-design/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "character-research",
+  "input_sha256": "8adcba1b8016e241289a5d6dfdd58c1048305fa04a08fb8f8887a5f5b7a333e0",
+  "design_version": "r2 beat plan design v1 with fight cards v1 (design/r2/Beat-Plan.md, design/r2/Fight-Cards.md and design/r2/Movement.json, 2026-12-31). Approved by the director; proposed timings; no boards yet; only a 5 s test rendered.",
+  "reviewer": "Kiro, as fight director and reviewer in one pass. Proposed evidence only. The director reviews the boards and the final cut.",
+  "scope_and_intent": "The whole fight, 0-150 s. The viewer should end understanding that Charizard proved he is the stronger by finding the one weakness Dragonite tried to hide, and that the two respect each other.",
+  "research_check": "PASS",
+  "pace": {
+    "seconds": 150,
+    "first_threat_s": 9.0,
+    "attacks": 20,
+    "strikes": 13,
+    "landed": 7,
+    "guarded": 2,
+    "offensive_specials": 19,
+    "comparison": "BW116, The Fires of a Red-Hot Reunion! (S3, S2): four documented attack groups, each with a visible result, before N stops the fight. Summaries only, so no rate is derived. The plan's 20 attacks in 150 s give a planned rate of 0.13 a second over the full window. Of the 4 strikes that don't land or get guarded, 2 are grazes and 2 are clear misses."
+  },
+  "fighters": [
+    {
+      "subject": "Ash's Charizard",
+      "signature_id": "A4",
+      "use_and_response": "B16 and B20: Dragon Tail lands only inside a Hyper Beam recharge that Charizard forced or survived. Dragonite answers the first by closing in to stop him circling and pinning him in the trench (B17-B18).",
+      "adjustment": "B3: Flamethrower barely marks Dragonite, so he closes in. B5 and B10: Body Press punishes close range and the hesitated grab. B8-B9: he sees the freeze but can't reach it, so he baits the beam with a straight dive (B15).",
+      "limit_and_cost": "He must come within tail reach and commit to the spin. Close range costs him four Body Press hits, the stream costs him most of his flame, and by B19 he has one climb and one spin left."
+    },
+    {
+      "subject": "Lance's Dragonite",
+      "signature_id": "B1",
+      "use_and_response": "B8, B16 and B19: Hyper Beam is fired only at a committed line. Each miss or graze freezes it, and Charizard answers the second and third freezes with Dragon Tail.",
+      "adjustment": "B9: it sees Charizard stare at the freeze and stops firing on cue (B10-B14), herding him with Twister and Body Press instead. B17: with its right arm hurt, it closes in, leading with the left side, and stakes the fight on a point-blank beam (B18-B19).",
+      "limit_and_cost": "Every Hyper Beam leaves it immobile while it recharges (S7, S8). Missing twice and grazing once costs it the fight."
+    }
+  ],
+  "criteria": {
+    "action_density": {
+      "decision": "PASS",
+      "evidence": "First threat at 9.0 s, after the 9 s set-up of place and challenge (B1-B2). Bursts: B3-B6 (6 attacks in 28.5 s), B7-B10 (4 in 31.5 s), B12-B13 (2 in 15 s) and B16-B20 (8 in 40 s). The quiet stretches each carry a decision: B9 the discovery, B11 the stream, B14 the low point, B15 the bait dive and B21 the ending, 41 s of 150 with no attack. Momentum turns at B8-B9 (the first miss and the discovery), B10 (Dragonite stops firing on cue), B16 (the baited beam) and B19 (the escape from the pin). The comparison, BW116, is summary-only, so no rate is claimed.",
+      "next_test": "At timed boards and drafts, count attacks in the same 0-150 s window and compare with this plan. Check B9, B14 and B15 hold attention when muted, and that each recharge freeze lasts long enough to read."
+    },
+    "signature_techniques": {
+      "decision": "PASS",
+      "evidence": "Charizard's Dragon Tail (A4) wins only inside a recharge (B16, B20). His home route, a Wing Attack pass, a turn and Dragon Tail, is denied in B4, B7 and B17, so the spin comes only as the punish route, hips first with the tail whipping last. Dragonite's Hyper Beam (B1) is held for a committed line (B8, B16, B19). Its home route, Twister then the beam, changes to the pin after the arm injury: Body Press into the trench, then a point-blank beam. Each keeps a trait under load: Charizard his climb-and-circle reset, Dragonite its long still waits.",
+      "next_test": "At boards and drafts, check the glowing tail and the gathering light each read in one frame, with sound off."
+    },
+    "combat_intelligence": {
+      "decision": "PASS",
+      "evidence": "Charizard: the fire barely marks Dragonite (B3), so he closes in, and Body Press punishes that (B5). He sees the freeze after the first miss (B8-B9) but can't reach it, so he baits the beam with a straight dive (B15-B16). Dragonite: it reads his stare at the freeze (B9) and stops firing on cue (B10-B14). Hurt in B16, it closes in to stop him circling and pins him in the trench so the held beam can't miss (B17-B19). Each side refuses a credible alternative: Dragonite firing early at a circling target, Charizard a second Flamethrower or a grab for a throw. Both act only on what they have seen: no source shows Charizard knowing the recharge before B8 (A-knowledge).",
+      "next_test": "At boards, make each clue visible on screen: the barely marked chest in B3, the freeze and the stare in B9, the tucked right arm in B17 and the trench walls in B18."
+    },
+    "power_escalation": {
+      "decision": "PASS",
+      "evidence": "Charizard moves from fire, to Wing Attack passes, to Slash and a grab, to a straight dive that risks a direct hit, to a launch through the beam's edge. Dragonite moves from taking hits, to Twister and Body Press, to withholding Hyper Beam, to a point-blank held beam. Costs accumulate: four Body Press hits and the stream shrink Charizard's flame until he has one spin left, and the hurt arm slows Dragonite's slams. B19 risks Charizard's defeat and B16 risks Dragonite's.",
+      "next_test": "At boards, check each escalation is caused by the previous failure and costs something visible."
+    },
+    "environmental_consequences": {
+      "decision": "PASS",
+      "evidence": "Before: open ranch, with the lab and windmill to the west, the stream and footbridge to the east, the barn north-west outside the far fence and the empty far field to the north. B5's Body Press tears up the turf. B8's missed beam ploughs a trench north across the far field, ending short of the far fence. The stream soaks Charizard and shrinks his flame (B11), and Twister's spray over it keeps him from climbing (B12). B18 uses the trench to take away his turning room, so in B19 he can only launch straight up. The lab, windmill, barn and footbridge are never in the line of fire, and B16's beam goes up into empty sky.",
+      "next_test": "At layout, place the torn turf and the trench consistently in every later shot, and check that no beam points at the lab, windmill, barn or footbridge."
+    },
+    "character_potential": {
+      "decision": "PASS",
+      "evidence": "Charizard uses his strongest answer to a Dragon type (A4), his main ranged move (A1), Wing Attack and Slash. Seismic Toss and Overheat are unresolved and omitted. Dragonite uses Hyper Beam, Body Press and Twister, which it used in the Masters Eight. Its Wing Attack, Whirlwind, Thunder Wave and Dragon Claw are unresolved for this version, and Dynamax is excluded because Pallet Town has no Power Spot. With the flame low Charizard still has one Dragon Tail, and with the arm hurt Dragonite still has the held beam. Restraint: neither fights to injure (A-restraint, B-restraint), and Dragonite waits rather than strike him while he is down (B14).",
+      "next_test": "At boards, check that no excluded or unresolved move appears, that no beam points at the lab, windmill, barn or footbridge, and that Lance never appears and is never referred to."
+    }
+  }
+}

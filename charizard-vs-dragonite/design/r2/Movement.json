@@ -1,0 +1,164 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "character-research",
+  "fps": "24",
+  "fighters": [
+    {
+      "fighter": "Ash's Charizard",
+      "finding": "A-movement",
+      "signature": "A4",
+      "footwork": "Fights from the air. A short run and one heavy wingbeat lift him; he lands on both feet in a skid, with the tail as a counterweight.",
+      "defence": "Turns away in the air instead of guarding. On the ground he takes a hit on the chest and shoulders and rolls with it.",
+      "rhythm": "Two efforts close together, then a climb: a pass, a tight turn and a strike, then height again.",
+      "reset": "Climbs out of reach and circles with the wings spread wide before the next pass.",
+      "tell": "Before fire his head draws back and his chest swells. Before a dive the tail flame flares and the wings fold.",
+      "pressure": "Pride pulls him back to close range after a hit. With nobody to call him off, frustration shows as a tight jaw and a restless tail, and he commits a beat too early.",
+      "injury": "With the tail flame low he shortens the climb and saves his wingbeats for one last effort.",
+      "fatigue": "He drops the second pass and turns the climb into a glide.",
+      "fatigue_at": 3,
+      "options": [
+        {
+          "id": "home",
+          "moves": [
+            "A2",
+            "A4"
+          ],
+          "gaps": [
+            [
+              24,
+              72
+            ]
+          ],
+          "retain": "rhythm",
+          "action": "A Wing Attack pass, a tight turn round the opponent and a spinning Dragon Tail.",
+          "if_denied": "He overshoots, climbs and circles instead of forcing the spin.",
+          "cost": "The turn brings him inside Body Press range for half a second."
+        },
+        {
+          "id": "close",
+          "moves": [
+            "A3"
+          ],
+          "gaps": [],
+          "retain": "footwork",
+          "action": "Lands short and closes on foot for Slash, his old habit.",
+          "if_denied": "Takes off again from the ground he lands on.",
+          "cost": "On the ground he can't turn away, so a slam lands in full."
+        },
+        {
+          "id": "range",
+          "moves": [
+            "A1"
+          ],
+          "gaps": [],
+          "retain": "tell",
+          "action": "Flamethrower from range, planted on both feet.",
+          "if_denied": "Closes in through the air.",
+          "cost": "The fire barely marks a Dragon type."
+        },
+        {
+          "id": "punish",
+          "moves": [
+            "A4"
+          ],
+          "gaps": [],
+          "retain": "reset",
+          "action": "Drops in on a frozen opponent and spins into Dragon Tail, then climbs away.",
+          "if_denied": "Climbs and circles again.",
+          "cost": "He has to come within tail reach to land it."
+        }
+      ]
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "finding": "B-movement",
+      "signature": "B1",
+      "footwork": "Plants both feet and holds the middle of the field. It hovers only to reposition and closes in only to slam.",
+      "defence": "Takes a hit square on the chest, or blocks with a forearm, without giving ground.",
+      "rhythm": "Long, still waits broken by one fully committed effort.",
+      "reset": "Settles back onto both feet with the wings half folded and watches.",
+      "tell": "Lowers its head and its antennae twitch before Hyper Beam. Light gathers at the mouth.",
+      "pressure": "Its own calm keeps it patient. Under pressure it herds the opponent instead of chasing, and once it has seen him read the freeze it holds the beam back.",
+      "injury": "Keeps the stiff right arm tucked and slams with the left side leading.",
+      "fatigue": "Fires from the ground instead of rising first.",
+      "fatigue_at": 2,
+      "options": [
+        {
+          "id": "home",
+          "moves": [
+            "B3",
+            "B1"
+          ],
+          "gaps": [
+            [
+              48,
+              300
+            ]
+          ],
+          "retain": "rhythm",
+          "action": "Twister pins the opponent at range, then a held Hyper Beam once the line is certain.",
+          "if_denied": "It keeps holding the beam and watches.",
+          "cost": "Every beam leaves it frozen while it recharges."
+        },
+        {
+          "id": "answer",
+          "moves": [
+            "B2"
+          ],
+          "gaps": [],
+          "retain": "defence",
+          "action": "Guards a close attack with the forearm, or waits out a hesitation, then slams with Body Press.",
+          "if_denied": "Steps back to the middle distance.",
+          "cost": "It has to let the attacker close first."
+        },
+        {
+          "id": "beam",
+          "moves": [
+            "B1"
+          ],
+          "gaps": [],
+          "retain": "tell",
+          "action": "Lowers the head and fires Hyper Beam at a committed target.",
+          "if_denied": "Holds it and watches.",
+          "cost": "It stays frozen in the recharge."
+        },
+        {
+          "id": "herd",
+          "moves": [
+            "B3",
+            "B2"
+          ],
+          "gaps": [
+            [
+              96,
+              240
+            ]
+          ],
+          "retain": "reset",
+          "action": "Twister drives a soaked opponent out of the stream onto open ground, then it lands and slams.",
+          "if_denied": "Hovers over the water and waits.",
+          "cost": "It has to come down to the ground to slam."
+        },
+        {
+          "id": "pin",
+          "moves": [
+            "B2",
+            "B1"
+          ],
+          "gaps": [
+            [
+              96,
+              288
+            ]
+          ],
+          "retain": "footwork",
+          "action": "Body Press drives the opponent down into the trench, then a held Hyper Beam point-blank.",
+          "if_denied": "Fires early from range.",
+          "cost": "It stays frozen after the beam, standing right over him."
+        }
+      ]
+    }
+  ]
+}

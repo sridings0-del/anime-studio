@@ -1,0 +1,211 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "boards",
+  "picture_id": "r2-boards-v1",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 3600,
+  "design_ref": "combat-pass-399b426927e9d1b27bad33115b9013d56b36f926076836cf67fd46ab012d760c",
+  "performances": [
+    {
+      "fighter": "Ash's Charizard",
+      "stakes": "To prove he is stronger than a Champion's ace",
+      "baseline": "Proud and restless: a tight jaw, a flaring tail and a roar before he commits",
+      "entry": {
+        "feeling": "Proud and eager",
+        "carry": "A full tail flame and a point to prove"
+      },
+      "turns": [
+        {
+          "decision": "A-discover",
+          "before": {
+            "feeling": "Proud and eager",
+            "carry": "A full tail flame and a point to prove"
+          },
+          "after": {
+            "feeling": "Surprised, then intent",
+            "carry": "The freeze on his mind"
+          },
+          "pressure": "Dragonite freezes after its miss",
+          "impulse": "Go for it while it can't move",
+          "display": "Open interest he doesn't hide",
+          "face": "His eyes fix on the frozen Dragonite a beat too long",
+          "face_frame": 1380,
+          "body": "He folds his wings and dives",
+          "body_frame": 1404,
+          "tell": "K11",
+          "response": "B-withhold",
+          "alternative": "Keep his distance and hide what he has seen"
+        },
+        {
+          "decision": "A-grab",
+          "before": {
+            "feeling": "Surprised, then intent",
+            "carry": "The freeze on his mind"
+          },
+          "after": {
+            "feeling": "Frustrated",
+            "carry": "Winded from the slam and angry at his hesitation"
+          },
+          "pressure": "It moves again before he gets there",
+          "impulse": "Grab it and hold it down",
+          "display": "Anger he can't hide",
+          "face": "His jaw tightens as it turns to face him",
+          "face_frame": 1445,
+          "body": "Both hands reach for its shoulders, then stop for half a beat",
+          "body_frame": 1480,
+          "tell": "",
+          "response": "",
+          "alternative": "Strike and climb away instead of grabbing"
+        },
+        {
+          "decision": "A-bait",
+          "before": {
+            "feeling": "Frustrated",
+            "carry": "Winded from the slam and angry at his hesitation"
+          },
+          "after": {
+            "feeling": "Calm and set on one plan",
+            "carry": "Tired, saving a smaller flame for the dive"
+          },
+          "pressure": "Down on one knee while Dragonite waits",
+          "impulse": "Get up and end it",
+          "display": "A straight, committed dive he wants it to believe",
+          "face": "He looks up at Dragonite and his breathing steadies",
+          "face_frame": 2230,
+          "body": "He climbs, turns over and dives straight down",
+          "body_frame": 2380,
+          "tell": "K17",
+          "response": "B-fire2",
+          "alternative": "Stay down and rest"
+        },
+        {
+          "decision": "A-finish",
+          "before": {
+            "feeling": "Calm and set on one plan",
+            "carry": "Tired, saving a smaller flame for the dive"
+          },
+          "after": {
+            "feeling": "Spent but certain",
+            "carry": "Scorched and tired, with a small steady flame"
+          },
+          "pressure": "Dragonite frozen again within reach, his strength almost gone",
+          "impulse": "One last effort",
+          "display": "None: all effort",
+          "face": "His eyes stay on the frozen Dragonite",
+          "face_frame": 3210,
+          "body": "A shorter spin than before, the tail whipping last",
+          "body_frame": 3264,
+          "tell": "",
+          "response": "",
+          "alternative": "Climb away and wait"
+        }
+      ],
+      "exit": {
+        "feeling": "Spent but certain",
+        "carry": "Scorched and tired, with a small steady flame"
+      }
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "stakes": "To show a Champion's ace is still the strongest",
+      "baseline": "Calm and still between efforts: a level gaze and planted feet",
+      "entry": {
+        "feeling": "Calm and confident",
+        "carry": "Unhurt and at full strength"
+      },
+      "turns": [
+        {
+          "decision": "B-take",
+          "before": {
+            "feeling": "Calm and confident",
+            "carry": "Unhurt and at full strength"
+          },
+          "after": {
+            "feeling": "Assured",
+            "carry": "Barely marked by the fire"
+          },
+          "pressure": "Charizard's fire is coming",
+          "impulse": "Show it can take the hit",
+          "display": "Calm, on purpose",
+          "face": "A level gaze at the gathering fire",
+          "face_frame": 222,
+          "body": "It sets its feet and takes the fire on its chest",
+          "body_frame": 300,
+          "tell": "K03",
+          "response": "A-close",
+          "alternative": "Dodge and fire back"
+        },
+        {
+          "decision": "B-withhold",
+          "before": {
+            "feeling": "Assured",
+            "carry": "Barely marked by the fire"
+          },
+          "after": {
+            "feeling": "Wary",
+            "carry": "The recharge on its mind"
+          },
+          "pressure": "He saw the freeze",
+          "impulse": "Never give him that opening again",
+          "display": "Calm on the surface",
+          "face": "Its eyes follow his stare as the freeze ends",
+          "face_frame": 1390,
+          "body": "It turns to face him, square on",
+          "body_frame": 1430,
+          "tell": "K12",
+          "response": "A-grab",
+          "alternative": "Fire again while he is close"
+        },
+        {
+          "decision": "B-wait",
+          "before": {
+            "feeling": "Wary",
+            "carry": "The recharge on its mind"
+          },
+          "after": {
+            "feeling": "Respectful",
+            "carry": "Still unhurt, waiting on him"
+          },
+          "pressure": "He is down on one knee",
+          "impulse": "Finish him now",
+          "display": "Patience and respect",
+          "face": "It watches him without moving",
+          "face_frame": 2150,
+          "body": "It stays planted and lets him get up",
+          "body_frame": 2200,
+          "tell": "K16",
+          "response": "A-bait",
+          "alternative": "Fire the beam while he is down"
+        },
+        {
+          "decision": "B-close",
+          "before": {
+            "feeling": "Respectful",
+            "carry": "Still unhurt, waiting on him"
+          },
+          "after": {
+            "feeling": "Pained and determined",
+            "carry": "A hurt right arm, tucked in"
+          },
+          "pressure": "The Dragon Tail hurt its right arm",
+          "impulse": "Get in close before he can circle",
+          "display": "Pain it tries to hide",
+          "face": "It winces and holds the arm",
+          "face_frame": 2620,
+          "body": "It charges with the right arm tucked, left side leading",
+          "body_frame": 2710,
+          "tell": "K20",
+          "response": "A-slip",
+          "alternative": "Hold the middle and wait"
+        }
+      ],
+      "exit": {
+        "feeling": "Pained and determined",
+        "carry": "A hurt right arm, tucked in"
+      }
+    }
+  ]
+}

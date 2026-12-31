@@ -1,0 +1,898 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "boards",
+  "picture_id": "r2-boards-v1",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 3600,
+  "design_ref": "combat-pass-399b426927e9d1b27bad33115b9013d56b36f926076836cf67fd46ab012d760c",
+  "fighters": [
+    {
+      "name": "Ash's Charizard",
+      "signature": "Dragon Tail at close range",
+      "limit": "Has to come within tail reach",
+      "entry": {
+        "belief": "He is the stronger, and his fire will show it",
+        "tactic": "Open with Flamethrower at range"
+      },
+      "exit": {
+        "belief": "He proved he is the stronger",
+        "tactic": "Stand down and hold his ground"
+      }
+    },
+    {
+      "name": "Lance's Dragonite",
+      "signature": "Hyper Beam held until the line is certain",
+      "limit": "Immobile while it recharges",
+      "entry": {
+        "belief": "It can take whatever Charizard has",
+        "tactic": "Take the first hit to show its strength"
+      },
+      "exit": {
+        "belief": "Charizard earned the win",
+        "tactic": "Accept the result and fly off"
+      }
+    }
+  ],
+  "clues": [
+    {
+      "id": "K01",
+      "exchange": "B2",
+      "source": "Lance's Dragonite",
+      "signal": "lands-and-waits",
+      "frame": 190,
+      "seen_by": {
+        "Ash's Charizard": 192,
+        "Lance's Dragonite": 190
+      },
+      "viewer_frame": 190,
+      "evidence": "Shot 4: Dragonite sets its feet and waits"
+    },
+    {
+      "id": "K02",
+      "exchange": "X1",
+      "source": "Ash's Charizard",
+      "signal": "flamethrower-windup",
+      "frame": 220,
+      "seen_by": {
+        "Ash's Charizard": 220,
+        "Lance's Dragonite": 222
+      },
+      "viewer_frame": 220,
+      "evidence": "Shot 5: Charizard's chest swells"
+    },
+    {
+      "id": "K03",
+      "exchange": "X1",
+      "source": "Lance's Dragonite",
+      "signal": "takes-fire-unmarked",
+      "frame": 300,
+      "seen_by": {
+        "Ash's Charizard": 300,
+        "Lance's Dragonite": 300
+      },
+      "viewer_frame": 300,
+      "evidence": "Shot 6: the fire lands and Dragonite stands"
+    },
+    {
+      "id": "K04",
+      "exchange": "X4",
+      "source": "Ash's Charizard",
+      "signal": "rides-vortex-then-wing-attack",
+      "frame": 470,
+      "seen_by": {
+        "Ash's Charizard": 470,
+        "Lance's Dragonite": 470
+      },
+      "viewer_frame": 470,
+      "evidence": "Shots 7-8"
+    },
+    {
+      "id": "K05",
+      "exchange": "X3",
+      "source": "Ash's Charizard",
+      "signal": "slash-closes",
+      "frame": 520,
+      "seen_by": {
+        "Ash's Charizard": 520,
+        "Lance's Dragonite": 522
+      },
+      "viewer_frame": 520,
+      "evidence": "Shot 9: claws glowing, closing on foot"
+    },
+    {
+      "id": "K06",
+      "exchange": "X3",
+      "source": "Lance's Dragonite",
+      "signal": "body-press-at-close-range",
+      "frame": 600,
+      "seen_by": {
+        "Ash's Charizard": 600,
+        "Lance's Dragonite": 600
+      },
+      "viewer_frame": 600,
+      "evidence": "Shot 10"
+    },
+    {
+      "id": "K07",
+      "exchange": "B7",
+      "source": "Lance's Dragonite",
+      "signal": "rolls-away-from-pass",
+      "frame": 1040,
+      "seen_by": {
+        "Ash's Charizard": 1040,
+        "Lance's Dragonite": 1040
+      },
+      "viewer_frame": 1040,
+      "evidence": "Shot 14: he overshoots"
+    },
+    {
+      "id": "K08",
+      "exchange": "B8",
+      "source": "Ash's Charizard",
+      "signal": "flies-straight-in",
+      "frame": 1110,
+      "seen_by": {
+        "Ash's Charizard": 1110,
+        "Lance's Dragonite": 1112
+      },
+      "viewer_frame": 1110,
+      "evidence": "Shot 15: low over the far field"
+    },
+    {
+      "id": "K09",
+      "exchange": "B8-beam",
+      "source": "Lance's Dragonite",
+      "signal": "hyper-beam-misses",
+      "frame": 1180,
+      "seen_by": {
+        "Ash's Charizard": 1180,
+        "Lance's Dragonite": 1180
+      },
+      "viewer_frame": 1180,
+      "evidence": "Shot 16: the beam passes his wingtip"
+    },
+    {
+      "id": "K10",
+      "exchange": "B9",
+      "source": "Lance's Dragonite",
+      "signal": "recharge-freeze",
+      "frame": 1300,
+      "seen_by": {
+        "Ash's Charizard": 1370,
+        "Lance's Dragonite": 1300
+      },
+      "viewer_frame": 1300,
+      "evidence": "Shots 18-19: frozen, seen as he recovers"
+    },
+    {
+      "id": "K11",
+      "exchange": "B9-stare",
+      "source": "Ash's Charizard",
+      "signal": "stares-at-the-freeze",
+      "frame": 1380,
+      "seen_by": {
+        "Ash's Charizard": 1380,
+        "Lance's Dragonite": 1385
+      },
+      "viewer_frame": 1380,
+      "evidence": "Shot 19: a beat too long"
+    },
+    {
+      "id": "K12",
+      "exchange": "B9-move",
+      "source": "Lance's Dragonite",
+      "signal": "moves-again",
+      "frame": 1430,
+      "seen_by": {
+        "Ash's Charizard": 1430,
+        "Lance's Dragonite": 1430
+      },
+      "viewer_frame": 1430,
+      "evidence": "Shot 20: it turns to face him"
+    },
+    {
+      "id": "K13",
+      "exchange": "B10",
+      "source": "Lance's Dragonite",
+      "signal": "body-press-out-of-the-air",
+      "frame": 1560,
+      "seen_by": {
+        "Ash's Charizard": 1560,
+        "Lance's Dragonite": 1560
+      },
+      "viewer_frame": 1560,
+      "evidence": "Shot 22"
+    },
+    {
+      "id": "K14",
+      "exchange": "B11",
+      "source": "Ash's Charizard",
+      "signal": "soaked-flame-low",
+      "frame": 1740,
+      "seen_by": {
+        "Ash's Charizard": 1740,
+        "Lance's Dragonite": 1745
+      },
+      "viewer_frame": 1740,
+      "evidence": "Shot 24: small flame, glaring up"
+    },
+    {
+      "id": "K15",
+      "exchange": "B13",
+      "source": "Lance's Dragonite",
+      "signal": "body-press-clips-him",
+      "frame": 2100,
+      "seen_by": {
+        "Ash's Charizard": 2100,
+        "Lance's Dragonite": 2100
+      },
+      "viewer_frame": 2100,
+      "evidence": "Shot 28"
+    },
+    {
+      "id": "K16",
+      "exchange": "B14",
+      "source": "Lance's Dragonite",
+      "signal": "waits-instead-of-striking",
+      "frame": 2200,
+      "seen_by": {
+        "Ash's Charizard": 2210,
+        "Lance's Dragonite": 2200
+      },
+      "viewer_frame": 2200,
+      "evidence": "Shots 29-30"
+    },
+    {
+      "id": "K17",
+      "exchange": "X2",
+      "source": "Ash's Charizard",
+      "signal": "straight-dive",
+      "frame": 2380,
+      "seen_by": {
+        "Ash's Charizard": 2380,
+        "Lance's Dragonite": 2385
+      },
+      "viewer_frame": 2380,
+      "evidence": "Shot 32: the straight dive"
+    },
+    {
+      "id": "K18",
+      "exchange": "X2-beam",
+      "source": "Lance's Dragonite",
+      "signal": "beam-into-empty-sky-and-freeze",
+      "frame": 2460,
+      "seen_by": {
+        "Ash's Charizard": 2460,
+        "Lance's Dragonite": 2460
+      },
+      "viewer_frame": 2460,
+      "evidence": "Shot 33"
+    },
+    {
+      "id": "K19",
+      "exchange": "X2-payoff",
+      "source": "Ash's Charizard",
+      "signal": "dragon-tail-in-recharge",
+      "frame": 2560,
+      "seen_by": {
+        "Ash's Charizard": 2560,
+        "Lance's Dragonite": 2560
+      },
+      "viewer_frame": 2560,
+      "evidence": "Shot 34"
+    },
+    {
+      "id": "K20",
+      "exchange": "B17",
+      "source": "Lance's Dragonite",
+      "signal": "charges-arm-tucked",
+      "frame": 2710,
+      "seen_by": {
+        "Ash's Charizard": 2712,
+        "Lance's Dragonite": 2710
+      },
+      "viewer_frame": 2710,
+      "evidence": "Shot 36"
+    },
+    {
+      "id": "K21",
+      "exchange": "B17-pass",
+      "source": "Ash's Charizard",
+      "signal": "wing-attack-on-hurt-arm",
+      "frame": 2840,
+      "seen_by": {
+        "Ash's Charizard": 2840,
+        "Lance's Dragonite": 2840
+      },
+      "viewer_frame": 2840,
+      "evidence": "Shot 38"
+    },
+    {
+      "id": "K22",
+      "exchange": "B18",
+      "source": "Lance's Dragonite",
+      "signal": "body-press-into-trench",
+      "frame": 2900,
+      "seen_by": {
+        "Ash's Charizard": 2900,
+        "Lance's Dragonite": 2900
+      },
+      "viewer_frame": 2900,
+      "evidence": "Shot 39"
+    },
+    {
+      "id": "K23",
+      "exchange": "B19",
+      "source": "Lance's Dragonite",
+      "signal": "held-beam-point-blank",
+      "frame": 3090,
+      "seen_by": {
+        "Ash's Charizard": 3092,
+        "Lance's Dragonite": 3090
+      },
+      "viewer_frame": 3090,
+      "evidence": "Shot 41: light gathers"
+    },
+    {
+      "id": "K24",
+      "exchange": "B19-graze",
+      "source": "@world",
+      "signal": "beam-grazes-and-dragonite-freezes",
+      "frame": 3200,
+      "seen_by": {
+        "Ash's Charizard": 3200,
+        "Lance's Dragonite": 3200
+      },
+      "viewer_frame": 3200,
+      "evidence": "Shot 42"
+    },
+    {
+      "id": "K25",
+      "exchange": "B20",
+      "source": "Ash's Charizard",
+      "signal": "last-dragon-tail",
+      "frame": 3290,
+      "seen_by": {
+        "Ash's Charizard": 3290,
+        "Lance's Dragonite": 3290
+      },
+      "viewer_frame": 3290,
+      "evidence": "Shot 43"
+    },
+    {
+      "id": "K26",
+      "exchange": "B21",
+      "source": "Lance's Dragonite",
+      "signal": "accepts-the-result",
+      "frame": 3420,
+      "seen_by": {
+        "Ash's Charizard": 3420,
+        "Lance's Dragonite": 3420
+      },
+      "viewer_frame": 3420,
+      "evidence": "Shot 45"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "A-fire",
+      "fighter": "Ash's Charizard",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "K01",
+      "prediction": "Fire will mark it",
+      "commit": 216,
+      "axis": "range",
+      "before": {
+        "belief": "He is the stronger, and his fire will show it",
+        "tactic": "Open with Flamethrower at range"
+      },
+      "action": "Flamethrower from range, planted on both feet",
+      "result": "K03",
+      "cost": "Shows Dragonite his fire first",
+      "alternative": "Close in at once with Wing Attack",
+      "after": {
+        "belief": "Fire won't decide this",
+        "tactic": "Close in through the air"
+      }
+    },
+    {
+      "id": "B-take",
+      "fighter": "Lance's Dragonite",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "K02",
+      "prediction": "His fire won't hurt much",
+      "commit": 224,
+      "axis": "guard",
+      "before": {
+        "belief": "It can take whatever Charizard has",
+        "tactic": "Take the first hit to show its strength"
+      },
+      "action": "Stands still and takes the Flamethrower",
+      "result": "K03",
+      "cost": "Gives Charizard the first hit",
+      "alternative": "Fire Hyper Beam straight back",
+      "after": {
+        "belief": "His fire can't hurt it much",
+        "tactic": "Pin him at range with Twister"
+      }
+    },
+    {
+      "id": "B-pin",
+      "fighter": "Lance's Dragonite",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "K03",
+      "prediction": "Twister will hold him off",
+      "commit": 360,
+      "axis": "range",
+      "before": {
+        "belief": "His fire can't hurt it much",
+        "tactic": "Pin him at range with Twister"
+      },
+      "action": "Twister at mid-range",
+      "result": "K04",
+      "cost": "It stays in place while the wind builds",
+      "alternative": "Close in and slam at once",
+      "after": {
+        "belief": "Range alone won't hold him",
+        "tactic": "Let him come close, then slam"
+      }
+    },
+    {
+      "id": "A-close",
+      "fighter": "Ash's Charizard",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "K03",
+      "prediction": "He can get through on the vortex's edge",
+      "commit": 440,
+      "axis": "range",
+      "before": {
+        "belief": "Fire won't decide this",
+        "tactic": "Close in through the air"
+      },
+      "action": "Rides the vortex's edge and comes out with Wing Attack",
+      "result": "K04",
+      "cost": "Brings him within Body Press range",
+      "alternative": "Climb out of the vortex and circle",
+      "after": {
+        "belief": "He can reach it",
+        "tactic": "Press in on foot with Slash"
+      }
+    },
+    {
+      "id": "A-slash",
+      "fighter": "Ash's Charizard",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "K04",
+      "prediction": "Slash will get through",
+      "commit": 504,
+      "axis": "target",
+      "before": {
+        "belief": "He can reach it",
+        "tactic": "Press in on foot with Slash"
+      },
+      "action": "Lands short and closes on foot for Slash",
+      "result": "K06",
+      "cost": "On the ground he can't turn away",
+      "alternative": "Wing Attack on the pass instead of landing",
+      "after": {
+        "belief": "It punishes him at close range",
+        "tactic": "Stay in the air and pass with Wing Attack"
+      }
+    },
+    {
+      "id": "B-press",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "K05",
+      "prediction": "He'll commit within reach",
+      "commit": 576,
+      "axis": "commitment",
+      "before": {
+        "belief": "Range alone won't hold him",
+        "tactic": "Let him come close, then slam"
+      },
+      "action": "Guards the Slash with its forearm, then Body Press",
+      "result": "K06",
+      "cost": "It has to let him close first",
+      "alternative": "Step back to the middle distance",
+      "after": {
+        "belief": "He keeps coming back up",
+        "tactic": "Wait for a straight line and fire the beam"
+      }
+    },
+    {
+      "id": "A-passes",
+      "fighter": "Ash's Charizard",
+      "kind": "revision",
+      "prior": [
+        "K04"
+      ],
+      "trigger": "K06",
+      "prediction": "A pass from the air will land",
+      "commit": 780,
+      "axis": "route",
+      "before": {
+        "belief": "It punishes him at close range",
+        "tactic": "Stay in the air and pass with Wing Attack"
+      },
+      "action": "Takes off and makes Wing Attack passes",
+      "result": "K07",
+      "cost": "Each pass ends in a long, straight turn back",
+      "alternative": "Stay on the ground and fight close",
+      "after": {
+        "belief": "A pass won't catch it",
+        "tactic": "Turn back and run in again"
+      }
+    },
+    {
+      "id": "B-fire",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "K08",
+      "prediction": "A straight line can't dodge",
+      "commit": 1150,
+      "axis": "commitment",
+      "before": {
+        "belief": "He keeps coming back up",
+        "tactic": "Wait for a straight line and fire the beam"
+      },
+      "action": "Fires Hyper Beam at Charizard flying straight in",
+      "result": "K09",
+      "cost": "It freezes in the recharge, even after a miss",
+      "alternative": "Hold the beam and roll away again",
+      "after": {
+        "belief": "He can dodge a beam he sees coming",
+        "tactic": "Fire only when he can't turn"
+      }
+    },
+    {
+      "id": "A-discover",
+      "fighter": "Ash's Charizard",
+      "kind": "probe",
+      "prior": [],
+      "trigger": "K10",
+      "prediction": "It can't move while it's like that",
+      "commit": 1404,
+      "axis": "timing",
+      "before": {
+        "belief": "A pass won't catch it",
+        "tactic": "Turn back and run in again"
+      },
+      "action": "Dives at the frozen Dragonite",
+      "result": "K12",
+      "cost": "He arrives after it can move again",
+      "alternative": "Keep his distance and watch the freeze",
+      "after": {
+        "belief": "The beam leaves it frozen for a moment",
+        "tactic": "Get hold of it before it fires again"
+      }
+    },
+    {
+      "id": "B-withhold",
+      "fighter": "Lance's Dragonite",
+      "kind": "revision",
+      "prior": [
+        "K09"
+      ],
+      "trigger": "K11",
+      "prediction": "He'll go for the freeze if it fires",
+      "commit": 1440,
+      "axis": "resource",
+      "before": {
+        "belief": "He can dodge a beam he sees coming",
+        "tactic": "Fire only when he can't turn"
+      },
+      "action": "Holds the beam back and meets his grab with Body Press",
+      "result": "K13",
+      "cost": "It gives up its strongest move",
+      "alternative": "Fire again while he's close",
+      "after": {
+        "belief": "He has seen the freeze",
+        "tactic": "Hold the beam and slam him instead"
+      }
+    },
+    {
+      "id": "A-grab",
+      "fighter": "Ash's Charizard",
+      "kind": "revision",
+      "prior": [
+        "K06"
+      ],
+      "trigger": "K12",
+      "prediction": "He can hold it before it fires",
+      "commit": 1450,
+      "axis": "target",
+      "before": {
+        "belief": "The beam leaves it frozen for a moment",
+        "tactic": "Get hold of it before it fires again"
+      },
+      "action": "Reaches for its shoulders and hesitates for half a beat",
+      "result": "K13",
+      "cost": "The hesitation gives Dragonite the slam",
+      "alternative": "Strike and climb away instead of grabbing",
+      "after": {
+        "belief": "Close range still costs him",
+        "tactic": "Draw the beam out and dodge it"
+      }
+    },
+    {
+      "id": "B-herd",
+      "fighter": "Lance's Dragonite",
+      "kind": "exploit",
+      "prior": [
+        "K13"
+      ],
+      "trigger": "K14",
+      "prediction": "Wet, he can't climb through the wind",
+      "commit": 1800,
+      "axis": "route",
+      "before": {
+        "belief": "He has seen the freeze",
+        "tactic": "Hold the beam and slam him instead"
+      },
+      "action": "Twister over the stream, then lands and slams",
+      "result": "K15",
+      "cost": "It has to come down to the ground to slam",
+      "alternative": "Hover over the water and wait",
+      "after": {
+        "belief": "He is worn down",
+        "tactic": "Fire when he commits to a straight line"
+      }
+    },
+    {
+      "id": "B-wait",
+      "fighter": "Lance's Dragonite",
+      "kind": "revision",
+      "prior": [
+        "K14"
+      ],
+      "trigger": "K15",
+      "prediction": "He will get up and come again",
+      "commit": 2190,
+      "axis": "timing",
+      "before": {
+        "belief": "He is worn down",
+        "tactic": "Fire when he commits to a straight line"
+      },
+      "action": "Stays planted and waits while he is down",
+      "result": "K16",
+      "cost": "It gives him time to get up",
+      "alternative": "Fire the beam at him while he is down",
+      "after": {
+        "belief": "He is down but not beaten",
+        "tactic": "Wait for him to get up and commit"
+      }
+    },
+    {
+      "id": "A-bait",
+      "fighter": "Ash's Charizard",
+      "kind": "bait",
+      "prior": [
+        "K10"
+      ],
+      "trigger": "K16",
+      "prediction": "It will fire if he looks committed",
+      "commit": 2304,
+      "axis": "commitment",
+      "before": {
+        "belief": "Close range still costs him",
+        "tactic": "Draw the beam out and dodge it"
+      },
+      "action": "Climbs high and dives in a straight line",
+      "result": "K18",
+      "cost": "He risks a direct hit",
+      "alternative": "Circle and wait for it to tire",
+      "after": {
+        "belief": "It fires when he looks committed",
+        "tactic": "Strike it while it's frozen"
+      }
+    },
+    {
+      "id": "B-fire2",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "K17",
+      "prediction": "He can't turn out of that dive",
+      "commit": 2440,
+      "axis": "commitment",
+      "before": {
+        "belief": "He is down but not beaten",
+        "tactic": "Wait for him to get up and commit"
+      },
+      "action": "Fires Hyper Beam up at the diving Charizard",
+      "result": "K18",
+      "cost": "It freezes within tail reach",
+      "alternative": "Hold the beam and step aside",
+      "after": {
+        "belief": "He wanted the beam",
+        "tactic": "Close in so he can't circle away"
+      }
+    },
+    {
+      "id": "A-strike",
+      "fighter": "Ash's Charizard",
+      "kind": "exploit",
+      "prior": [
+        "K10"
+      ],
+      "trigger": "K18",
+      "prediction": "It can't move to stop the tail",
+      "commit": 2520,
+      "axis": "timing",
+      "before": {
+        "belief": "It fires when he looks committed",
+        "tactic": "Strike it while it's frozen"
+      },
+      "action": "Spins down into Dragon Tail on the frozen Dragonite",
+      "result": "K19",
+      "cost": "He has to come within tail reach",
+      "alternative": "Climb away and bait it again",
+      "after": {
+        "belief": "Dragon Tail hurts it",
+        "tactic": "Keep away from its slams"
+      }
+    },
+    {
+      "id": "B-close",
+      "fighter": "Lance's Dragonite",
+      "kind": "revision",
+      "prior": [
+        "K18"
+      ],
+      "trigger": "K19",
+      "prediction": "Close in and he can't circle",
+      "commit": 2700,
+      "axis": "range",
+      "before": {
+        "belief": "He wanted the beam",
+        "tactic": "Close in so he can't circle away"
+      },
+      "action": "Charges with the right arm tucked, then Body Press",
+      "result": "K22",
+      "cost": "It leads with its weaker side",
+      "alternative": "Hold the middle and wait",
+      "after": {
+        "belief": "He's pinned where he can't turn",
+        "tactic": "Fire the held beam point-blank"
+      }
+    },
+    {
+      "id": "A-slip",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "prior": [],
+      "trigger": "K20",
+      "prediction": "It can't turn fast on its right side",
+      "commit": 2780,
+      "axis": "route",
+      "before": {
+        "belief": "Dragon Tail hurts it",
+        "tactic": "Keep away from its slams"
+      },
+      "action": "Slips under the shoulder check and grazes the hurt arm",
+      "result": "K21",
+      "cost": "He stays low and close as it turns",
+      "alternative": "Climb straight out of reach",
+      "after": {
+        "belief": "Its right side is slow",
+        "tactic": "Slip out on its right side"
+      }
+    },
+    {
+      "id": "B-held-beam",
+      "fighter": "Lance's Dragonite",
+      "kind": "exploit",
+      "prior": [
+        "K09"
+      ],
+      "trigger": "K22",
+      "prediction": "In the trench he can't dodge",
+      "commit": 3080,
+      "axis": "range",
+      "before": {
+        "belief": "He's pinned where he can't turn",
+        "tactic": "Fire the held beam point-blank"
+      },
+      "action": "Fires the held beam point-blank down into the trench",
+      "result": "K24",
+      "cost": "It stays frozen right over him",
+      "alternative": "Slam him again instead of firing",
+      "after": {
+        "belief": "He got out through the beam's edge",
+        "tactic": "Brace for his last strike"
+      }
+    },
+    {
+      "id": "A-escape",
+      "fighter": "Ash's Charizard",
+      "kind": "revision",
+      "prior": [
+        "K09"
+      ],
+      "trigger": "K23",
+      "prediction": "He can get out through the edge",
+      "commit": 3150,
+      "axis": "route",
+      "before": {
+        "belief": "Its right side is slow",
+        "tactic": "Slip out on its right side"
+      },
+      "action": "Launches straight up through the beam's edge",
+      "result": "K24",
+      "cost": "The beam grazes him",
+      "alternative": "Brace and take it in the trench",
+      "after": {
+        "belief": "It's frozen again within reach",
+        "tactic": "Finish it with Dragon Tail"
+      }
+    },
+    {
+      "id": "A-finish",
+      "fighter": "Ash's Charizard",
+      "kind": "exploit",
+      "prior": [
+        "K19"
+      ],
+      "trigger": "K24",
+      "prediction": "One Dragon Tail will end it",
+      "commit": 3264,
+      "axis": "timing",
+      "before": {
+        "belief": "It's frozen again within reach",
+        "tactic": "Finish it with Dragon Tail"
+      },
+      "action": "His last Dragon Tail in the second recharge",
+      "result": "K25",
+      "cost": "His last effort",
+      "alternative": "Climb away and wait",
+      "after": {
+        "belief": "He proved he is the stronger",
+        "tactic": "Stand down and hold his ground"
+      }
+    },
+    {
+      "id": "B-yield",
+      "fighter": "Lance's Dragonite",
+      "kind": "revision",
+      "prior": [
+        "K24"
+      ],
+      "trigger": "K25",
+      "prediction": "It can't go on",
+      "commit": 3400,
+      "axis": "resource",
+      "before": {
+        "belief": "He got out through the beam's edge",
+        "tactic": "Brace for his last strike"
+      },
+      "action": "Gets up slowly and accepts the result",
+      "result": "K26",
+      "cost": "It concedes the contest",
+      "alternative": "Try one more beam",
+      "after": {
+        "belief": "Charizard earned the win",
+        "tactic": "Accept the result and fly off"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "bait": "A-bait",
+      "offer": "K17",
+      "response": "K18",
+      "branch": "taken",
+      "follow": "A-strike"
+    }
+  ]
+}

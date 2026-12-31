@@ -1,0 +1,787 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "boards",
+  "picture_id": "r2-boards-v1",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 3600,
+  "design_ref": "combat-pass-399b426927e9d1b27bad33115b9013d56b36f926076836cf67fd46ab012d760c",
+  "fighters": [
+    {
+      "fighter": "Ash's Charizard",
+      "rules": {
+        "power": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "frames_per_point": 24,
+        "moves": {
+          "A1": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 60
+          },
+          "A2": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 60
+          },
+          "A3": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 20
+          },
+          "A4": {
+            "cost": 2,
+            "minimum": 2,
+            "reset": 60
+          },
+          "climb": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "evade": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 20
+          },
+          "dive": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 50
+          },
+          "grab": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 40
+          },
+          "scramble": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 20
+          },
+          "launch": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 30
+          }
+        }
+      },
+      "entry": {
+        "reserve": 9,
+        "breath": "even, rested at the lab",
+        "support": "both feet on the grass by the lab",
+        "wait": 0,
+        "injuries": {}
+      },
+      "events": [
+        {
+          "kind": "act",
+          "frame": 216,
+          "decision": "A-fire",
+          "move": "A1",
+          "output": 2,
+          "adjustment": "Opens from range with both feet planted",
+          "breath": "a long exhale with the fire",
+          "support": "both feet planted",
+          "evidence": "Shot 5"
+        },
+        {
+          "kind": "act",
+          "frame": 440,
+          "decision": "A-close",
+          "move": "A2",
+          "output": 3,
+          "adjustment": "Rides the vortex's edge and comes out in a Wing Attack pass",
+          "breath": "a quick breath at the top of the vortex",
+          "support": "airborne",
+          "evidence": "Shots 7-8"
+        },
+        {
+          "kind": "act",
+          "frame": 504,
+          "decision": "A-slash",
+          "move": "A3",
+          "output": 2,
+          "adjustment": "Lands short and closes on foot for Slash",
+          "breath": "breath held into the claws",
+          "support": "lands on both feet",
+          "evidence": "Shot 9"
+        },
+        {
+          "kind": "act",
+          "frame": 780,
+          "decision": "A-passes",
+          "move": "climb",
+          "output": 0,
+          "adjustment": "Takes off and climbs east over the stream",
+          "breath": "deep breaths between wingbeats",
+          "support": "airborne, climbing",
+          "evidence": "Shot 12"
+        },
+        {
+          "kind": "act",
+          "frame": 920,
+          "decision": "",
+          "move": "A2",
+          "output": 2,
+          "adjustment": "First Wing Attack pass, glancing off the raised arm",
+          "breath": "a sharp breath on the pass",
+          "support": "airborne",
+          "evidence": "Shot 13"
+        },
+        {
+          "kind": "act",
+          "frame": 1000,
+          "decision": "",
+          "move": "A2",
+          "output": 2,
+          "adjustment": "Second pass; Dragonite rolls away and he overshoots",
+          "breath": "breath held through the dive",
+          "support": "airborne",
+          "evidence": "Shot 14"
+        },
+        {
+          "kind": "rest",
+          "frame": 1108,
+          "start": 1061,
+          "gain": 2,
+          "price": "The long, straight turn back gives Dragonite a line",
+          "breath": "breath settles in the turn",
+          "support": "airborne, gliding",
+          "evidence": "Shot 14: the long turn back"
+        },
+        {
+          "kind": "act",
+          "frame": 1170,
+          "decision": "",
+          "move": "evade",
+          "output": 1,
+          "adjustment": "Breaks off from the beam at the last moment",
+          "breath": "a gasp as the beam passes",
+          "support": "airborne, banking hard",
+          "evidence": "Shot 16"
+        },
+        {
+          "kind": "rest",
+          "frame": 1371,
+          "start": 1300,
+          "gain": 2,
+          "price": "He recovers from the tumble instead of attacking the freeze",
+          "breath": "breath steadies as he rights himself",
+          "support": "airborne, recovering",
+          "evidence": "Shots 18-19"
+        },
+        {
+          "kind": "act",
+          "frame": 1404,
+          "decision": "A-discover",
+          "move": "dive",
+          "output": 1,
+          "adjustment": "Dives at the frozen Dragonite",
+          "breath": "breath held in the dive",
+          "support": "airborne, diving",
+          "evidence": "Shot 20"
+        },
+        {
+          "kind": "act",
+          "frame": 1460,
+          "decision": "A-grab",
+          "move": "grab",
+          "output": 1,
+          "adjustment": "Reaches for its shoulders and hesitates for half a beat",
+          "breath": "a caught breath",
+          "support": "airborne, close in",
+          "evidence": "Shot 21"
+        },
+        {
+          "kind": "injury",
+          "frame": 1560,
+          "clue": "K13",
+          "id": "winded",
+          "limit": {
+            "site": "chest",
+            "sign": "his breath comes short after the slam",
+            "blocks": [],
+            "cap": 3,
+            "delay": 10
+          },
+          "breath": "winded by the Body Press",
+          "support": "falling towards the stream",
+          "evidence": "Shot 22"
+        },
+        {
+          "kind": "injury",
+          "frame": 1740,
+          "clue": "K14",
+          "id": "soaked-flame",
+          "limit": {
+            "site": "tail flame",
+            "sign": "the tail flame burns small after the stream",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          },
+          "breath": "dripping, breathing hard",
+          "support": "standing in the shallow stream",
+          "evidence": "Shot 24"
+        },
+        {
+          "kind": "rest",
+          "frame": 1799,
+          "start": 1745,
+          "gain": 2,
+          "price": "He stands in the water while Dragonite gets above him",
+          "breath": "breath slows as he glares up",
+          "support": "standing in the shallow stream",
+          "evidence": "Shot 24"
+        },
+        {
+          "kind": "act",
+          "frame": 1900,
+          "decision": "",
+          "move": "scramble",
+          "output": 1,
+          "adjustment": "Scrambles out of the spray onto the west bank",
+          "breath": "short, hard breaths",
+          "support": "on all fours, then on his feet",
+          "evidence": "Shot 26"
+        },
+        {
+          "kind": "injury",
+          "frame": 2100,
+          "clue": "K15",
+          "id": "battered",
+          "limit": {
+            "site": "ribs",
+            "sign": "he favours his left side",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          },
+          "breath": "the wind knocked out of him",
+          "support": "rolling beside the trench",
+          "evidence": "Shot 28"
+        },
+        {
+          "kind": "rest",
+          "frame": 2231,
+          "start": 2160,
+          "gain": 2,
+          "price": "He stays down while Dragonite waits",
+          "breath": "heavy breaths, slowing",
+          "support": "down on one knee",
+          "evidence": "Shot 29"
+        },
+        {
+          "kind": "act",
+          "frame": 2304,
+          "decision": "A-bait",
+          "move": "dive",
+          "output": 1,
+          "adjustment": "Climbs high and dives in a straight line",
+          "breath": "breath held through the dive",
+          "support": "airborne, diving",
+          "evidence": "Shots 31-32"
+        },
+        {
+          "kind": "act",
+          "frame": 2520,
+          "decision": "A-strike",
+          "move": "A4",
+          "output": 2,
+          "adjustment": "Spins in the recharge and lands Dragon Tail",
+          "breath": "a sharp exhale on the spin",
+          "support": "airborne, spinning",
+          "evidence": "Shot 34"
+        },
+        {
+          "kind": "rest",
+          "frame": 2699,
+          "start": 2604,
+          "gain": 2,
+          "price": "He hovers while Dragonite gets up",
+          "breath": "breath steadies",
+          "support": "hovering low",
+          "evidence": "Shot 35"
+        },
+        {
+          "kind": "act",
+          "frame": 2800,
+          "decision": "A-slip",
+          "move": "evade",
+          "output": 1,
+          "adjustment": "Slips under the shoulder check",
+          "breath": "breath held",
+          "support": "low, close in",
+          "evidence": "Shot 37"
+        },
+        {
+          "kind": "act",
+          "frame": 2840,
+          "decision": "",
+          "move": "A2",
+          "output": 1,
+          "adjustment": "His Wing Attack grazes the hurt arm on the way out",
+          "breath": "a sharp breath on the pass",
+          "support": "airborne, low",
+          "evidence": "Shot 38"
+        },
+        {
+          "kind": "act",
+          "frame": 3150,
+          "decision": "A-escape",
+          "move": "launch",
+          "output": 1,
+          "adjustment": "Launches straight up out of the trench through the beam's edge",
+          "breath": "a gasp as the beam grazes him",
+          "support": "airborne, climbing",
+          "evidence": "Shot 42"
+        },
+        {
+          "kind": "injury",
+          "frame": 3200,
+          "clue": "K24",
+          "id": "grazed",
+          "limit": {
+            "site": "left wing edge",
+            "sign": "the wing edge is scorched where the beam grazed it",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          },
+          "breath": "a gasp",
+          "support": "airborne above the frozen Dragonite",
+          "evidence": "Shot 42"
+        },
+        {
+          "kind": "act",
+          "frame": 3264,
+          "decision": "A-finish",
+          "move": "A4",
+          "output": 2,
+          "adjustment": "Comes down with his last, shorter Dragon Tail",
+          "breath": "a long final exhale",
+          "support": "lands on his feet beside Dragonite",
+          "evidence": "Shot 43"
+        },
+        {
+          "kind": "act",
+          "frame": 3500,
+          "decision": "",
+          "move": "A1",
+          "output": 1,
+          "adjustment": "Roars a flame into the sky",
+          "breath": "a roar with the last of his fire",
+          "support": "on his feet, head thrown back",
+          "evidence": "Shot 46"
+        }
+      ],
+      "exit": {
+        "reserve": 1,
+        "breath": "a roar with the last of his fire",
+        "support": "on his feet, head thrown back",
+        "wait": 0,
+        "injuries": {
+          "winded": {
+            "site": "chest",
+            "sign": "his breath comes short after the slam",
+            "blocks": [],
+            "cap": 3,
+            "delay": 10
+          },
+          "soaked-flame": {
+            "site": "tail flame",
+            "sign": "the tail flame burns small after the stream",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          },
+          "battered": {
+            "site": "ribs",
+            "sign": "he favours his left side",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          },
+          "grazed": {
+            "site": "left wing edge",
+            "sign": "the wing edge is scorched where the beam grazed it",
+            "blocks": [],
+            "cap": 2,
+            "delay": 0
+          }
+        }
+      }
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "rules": {
+        "power": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "frames_per_point": 24,
+        "moves": {
+          "brace": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "B3": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 80
+          },
+          "B2": {
+            "cost": 1,
+            "minimum": 2,
+            "reset": 50
+          },
+          "hold": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "roll": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 10
+          },
+          "B1": {
+            "cost": 2,
+            "minimum": 3,
+            "reset": 230
+          },
+          "wait": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "charge": {
+            "cost": 1,
+            "minimum": 1,
+            "reset": 30
+          },
+          "yield": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          },
+          "fly": {
+            "cost": 0,
+            "minimum": 0,
+            "reset": 0
+          }
+        }
+      },
+      "entry": {
+        "reserve": 7,
+        "breath": "calm",
+        "support": "landed in the middle of the field",
+        "wait": 0,
+        "injuries": {}
+      },
+      "events": [
+        {
+          "kind": "act",
+          "frame": 224,
+          "decision": "B-take",
+          "move": "brace",
+          "output": 0,
+          "adjustment": "Stands still and takes the Flamethrower on the chest",
+          "breath": "a slow, calm breath",
+          "support": "both feet planted mid-field",
+          "evidence": "Shot 6"
+        },
+        {
+          "kind": "act",
+          "frame": 360,
+          "decision": "B-pin",
+          "move": "B3",
+          "output": 2,
+          "adjustment": "Beats its wings into a Twister",
+          "breath": "steady",
+          "support": "both feet planted",
+          "evidence": "Shot 7"
+        },
+        {
+          "kind": "act",
+          "frame": 576,
+          "decision": "B-press",
+          "move": "B2",
+          "output": 3,
+          "adjustment": "Guards the Slash with the forearm and slams with Body Press",
+          "breath": "a grunt on contact",
+          "support": "drops its full weight onto Charizard",
+          "evidence": "Shot 10"
+        },
+        {
+          "kind": "act",
+          "frame": 800,
+          "decision": "",
+          "move": "B3",
+          "output": 2,
+          "adjustment": "Sends Twister after the climbing Charizard",
+          "breath": "steady",
+          "support": "both feet planted, then airborne",
+          "evidence": "Shot 12"
+        },
+        {
+          "kind": "rest",
+          "frame": 1030,
+          "start": 881,
+          "gain": 3,
+          "price": "Follows him up instead of attacking",
+          "breath": "calm",
+          "support": "airborne, following",
+          "evidence": "Shots 12-14"
+        },
+        {
+          "kind": "act",
+          "frame": 1040,
+          "decision": "",
+          "move": "roll",
+          "output": 0,
+          "adjustment": "Rolls away from the second pass",
+          "breath": "calm",
+          "support": "airborne, rolling",
+          "evidence": "Shot 14"
+        },
+        {
+          "kind": "act",
+          "frame": 1150,
+          "decision": "B-fire",
+          "move": "B1",
+          "output": 3,
+          "adjustment": "Fires Hyper Beam north at Charizard flying straight in",
+          "breath": "a long roar through the beam",
+          "support": "airborne, braced",
+          "evidence": "Shots 15-17"
+        },
+        {
+          "kind": "act",
+          "frame": 1440,
+          "decision": "B-withhold",
+          "move": "hold",
+          "output": 0,
+          "adjustment": "Holds the beam back as he closes",
+          "breath": "slow",
+          "support": "airborne, square on",
+          "evidence": "Shot 21"
+        },
+        {
+          "kind": "act",
+          "frame": 1540,
+          "decision": "",
+          "move": "B2",
+          "output": 3,
+          "adjustment": "Body Press out of the air into the grabbing Charizard",
+          "breath": "a grunt on contact",
+          "support": "airborne, driving down",
+          "evidence": "Shot 22"
+        },
+        {
+          "kind": "act",
+          "frame": 1800,
+          "decision": "B-herd",
+          "move": "B3",
+          "output": 2,
+          "adjustment": "Twister over the stream",
+          "breath": "harder breaths",
+          "support": "hovering over the stream",
+          "evidence": "Shot 25"
+        },
+        {
+          "kind": "act",
+          "frame": 2080,
+          "decision": "",
+          "move": "B2",
+          "output": 2,
+          "adjustment": "Lands and Body Press clips Charizard as he turns",
+          "breath": "a grunt on contact",
+          "support": "lands on open ground",
+          "evidence": "Shots 27-28"
+        },
+        {
+          "kind": "act",
+          "frame": 2190,
+          "decision": "B-wait",
+          "move": "wait",
+          "output": 0,
+          "adjustment": "Stays planted while he is down",
+          "breath": "slow breaths",
+          "support": "both feet planted",
+          "evidence": "Shots 29-30"
+        },
+        {
+          "kind": "rest",
+          "frame": 2302,
+          "start": 2201,
+          "gain": 4,
+          "price": "Gives Charizard time to get up and climb",
+          "breath": "gathers itself",
+          "support": "both feet planted",
+          "evidence": "Shots 29-31"
+        },
+        {
+          "kind": "act",
+          "frame": 2440,
+          "decision": "B-fire2",
+          "move": "B1",
+          "output": 3,
+          "adjustment": "Fires Hyper Beam up at the diving Charizard",
+          "breath": "a roar through the beam",
+          "support": "both feet braced, head up",
+          "evidence": "Shots 32-33"
+        },
+        {
+          "kind": "injury",
+          "frame": 2560,
+          "clue": "K19",
+          "id": "right-arm-hurt",
+          "limit": {
+            "site": "right arm",
+            "sign": "holds the right arm tucked against its side",
+            "blocks": [],
+            "cap": 3,
+            "delay": 8
+          },
+          "breath": "a pained gasp in the recharge",
+          "support": "frozen, then knocked to the ground",
+          "evidence": "Shot 34"
+        },
+        {
+          "kind": "act",
+          "frame": 2710,
+          "decision": "B-close",
+          "move": "charge",
+          "output": 1,
+          "adjustment": "Charges with the right arm tucked, left side leading",
+          "breath": "hard breaths",
+          "support": "running, wings half open",
+          "evidence": "Shot 36"
+        },
+        {
+          "kind": "act",
+          "frame": 2900,
+          "decision": "",
+          "move": "B2",
+          "output": 2,
+          "adjustment": "Body Press, left side leading, drives him into the trench",
+          "breath": "a grunt on contact",
+          "support": "lands at the trench's edge",
+          "evidence": "Shot 39"
+        },
+        {
+          "kind": "rest",
+          "frame": 3075,
+          "start": 2959,
+          "gain": 3,
+          "price": "Stands over the trench and gathers the beam",
+          "breath": "draws a long breath as light gathers",
+          "support": "braced at the trench's edge",
+          "evidence": "Shots 40-41"
+        },
+        {
+          "kind": "act",
+          "frame": 3080,
+          "decision": "B-held-beam",
+          "move": "B1",
+          "output": 3,
+          "adjustment": "Fires the held beam point-blank down into the trench",
+          "breath": "a roar through the beam",
+          "support": "braced at the trench's edge",
+          "evidence": "Shots 41-42"
+        },
+        {
+          "kind": "injury",
+          "frame": 3290,
+          "clue": "K25",
+          "id": "spent",
+          "limit": {
+            "site": "whole body",
+            "sign": "falls and can't go on fighting",
+            "blocks": [
+              "B1",
+              "B2",
+              "B3",
+              "charge"
+            ],
+            "cap": 0,
+            "delay": 0
+          },
+          "breath": "a long, spent exhale",
+          "support": "falls to the ground",
+          "evidence": "Shots 43-44"
+        },
+        {
+          "kind": "act",
+          "frame": 3400,
+          "decision": "B-yield",
+          "move": "yield",
+          "output": 0,
+          "adjustment": "Gets up slowly and accepts the result",
+          "breath": "slow, steady breaths",
+          "support": "on its feet, wings low",
+          "evidence": "Shot 45"
+        },
+        {
+          "kind": "act",
+          "frame": 3500,
+          "decision": "",
+          "move": "fly",
+          "output": 0,
+          "adjustment": "Spreads its wings and flies off towards the lab",
+          "breath": "slow, steady breaths",
+          "support": "airborne, flying away",
+          "evidence": "Shot 46"
+        }
+      ],
+      "exit": {
+        "reserve": 3,
+        "breath": "slow, steady breaths",
+        "support": "airborne, flying away",
+        "wait": 0,
+        "injuries": {
+          "right-arm-hurt": {
+            "site": "right arm",
+            "sign": "holds the right arm tucked against its side",
+            "blocks": [],
+            "cap": 3,
+            "delay": 8
+          },
+          "spent": {
+            "site": "whole body",
+            "sign": "falls and can't go on fighting",
+            "blocks": [
+              "B1",
+              "B2",
+              "B3",
+              "charge"
+            ],
+            "cap": 0,
+            "delay": 0
+          }
+        }
+      }
+    }
+  ]
+}

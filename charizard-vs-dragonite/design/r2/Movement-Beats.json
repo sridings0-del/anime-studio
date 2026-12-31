@@ -1,0 +1,163 @@
+{
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "source_step": "boards",
+  "picture_id": "r2-boards-v1",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 3600,
+  "design_ref": "combat-pass-399b426927e9d1b27bad33115b9013d56b36f926076836cf67fd46ab012d760c",
+  "fighters": [
+    {
+      "fighter": "Ash's Charizard",
+      "entry": {
+        "lead": "left foot",
+        "guard": "arms low, wings half open",
+        "phase": "standing, tail flame full"
+      },
+      "beats": [
+        {
+          "option": "range",
+          "decisions": [
+            "A-fire"
+          ],
+          "visible_frame": 220,
+          "evidence": "Shot 5: head drawn back, chest swelling, both feet planted",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "home",
+          "decisions": [
+            "A-close"
+          ],
+          "visible_frame": 460,
+          "evidence": "Shots 7-8: the Wing Attack pass off the vortex's edge",
+          "interrupted": "Dragonite's guard and slam deny the turn, so he lands short for Slash instead of spinning into Dragon Tail",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "close",
+          "decisions": [
+            "A-slash"
+          ],
+          "visible_frame": 520,
+          "evidence": "Shot 9: lands short and closes on foot",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "punish",
+          "decisions": [
+            "A-strike"
+          ],
+          "visible_frame": 2530,
+          "evidence": "Shot 34: the hips turn first and the tail whips last",
+          "interrupted": "",
+          "injury": "soaked-flame",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "punish",
+          "decisions": [
+            "A-finish"
+          ],
+          "visible_frame": 3264,
+          "evidence": "Shot 43: a shorter spin, his last effort",
+          "interrupted": "",
+          "injury": "soaked-flame",
+          "fatigue": false,
+          "pressure": "A-finish"
+        }
+      ],
+      "exit": {
+        "lead": "both feet",
+        "guard": "arms low",
+        "phase": "standing down, flame lowered"
+      }
+    },
+    {
+      "fighter": "Lance's Dragonite",
+      "entry": {
+        "lead": "both feet",
+        "guard": "forearms raised",
+        "phase": "landed, wings folding"
+      },
+      "beats": [
+        {
+          "option": "home",
+          "decisions": [
+            "B-pin"
+          ],
+          "visible_frame": 370,
+          "evidence": "Shot 7: wingbeats and spinning wind, feet planted",
+          "interrupted": "Charizard rides the vortex's edge and comes out with Wing Attack, so there is no line for the beam",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "answer",
+          "decisions": [
+            "B-press"
+          ],
+          "visible_frame": 580,
+          "evidence": "Shots 9-10: the forearm guard, then the whole body forward",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "beam",
+          "decisions": [
+            "B-fire"
+          ],
+          "visible_frame": 1120,
+          "evidence": "Shot 15: the head lowers and the antennae twitch",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "beam",
+          "decisions": [
+            "B-fire2"
+          ],
+          "visible_frame": 2400,
+          "evidence": "Shot 32: the head lowers as he dives",
+          "interrupted": "",
+          "injury": "",
+          "fatigue": false,
+          "pressure": ""
+        },
+        {
+          "option": "beam",
+          "decisions": [
+            "B-held-beam"
+          ],
+          "visible_frame": 3090,
+          "evidence": "Shot 41: light gathers over the trench, right arm tucked",
+          "interrupted": "",
+          "injury": "right-arm-hurt",
+          "fatigue": false,
+          "pressure": ""
+        }
+      ],
+      "exit": {
+        "lead": "none",
+        "guard": "wings spread",
+        "phase": "flying off towards the lab"
+      }
+    }
+  ]
+}

@@ -610,7 +610,7 @@
       ],
       "trigger": "K12",
       "prediction": "He can hold it before it fires",
-      "commit": 1450,
+      "commit": 1460,
       "axis": "target",
       "before": {
         "belief": "The beam leaves it frozen for a moment",
@@ -752,7 +752,7 @@
       ],
       "trigger": "K19",
       "prediction": "Close in and he can't circle",
-      "commit": 2700,
+      "commit": 2710,
       "axis": "range",
       "before": {
         "belief": "He wanted the beam",
@@ -774,7 +774,7 @@
       "prior": [],
       "trigger": "K20",
       "prediction": "It can't turn fast on its right side",
-      "commit": 2780,
+      "commit": 2800,
       "axis": "route",
       "before": {
         "belief": "Dragon Tail hurts it",

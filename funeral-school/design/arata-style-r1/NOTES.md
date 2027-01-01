@@ -2,7 +2,7 @@
 
 Project `funeral-school` · unit `arata-style-r1` · revision r1 · source: the director's request of 2027-01-01 ("use the prompt to start generating some character sheet options to see if we can lock in a style")
 
-**Status: waiting for the director's pick. Nothing is locked.** These are style tests, not design-pack items.
+**Status: the director favoured A (Dark Sakuga) on 2027-01-01. Nothing is locked.** These are style tests, not design-pack items. The work continues in [round 2](../arata-style-r2/NOTES.md).
 
 ## Where it lives in Higgsfield
 

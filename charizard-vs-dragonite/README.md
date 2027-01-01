@@ -52,6 +52,7 @@
     1. **Limits:** the provisional house limits stand.
     2. **Plan:** [design v2](design/r2/v2/Beat-Plan.md) is approved, including Dragonite catching Charizard's tail below the flame and the tail-on-tail clash.
     3. **Review:** a separate reviewer session checks density and flow before the combat review. No credits are spent before the quote.
+26. **Dragonite's defence and the v2.1 plan (2027-01-01):** writing the fight cards showed that v2 had Dragonite guard 23 times and dodge 17, against the research reading that it fights with heavy offence, almost no defence, and lets attacks land when it can take them (B-temperament). The director decided on a less extreme change than the one proposed: Dragonite stays active and tries to avoid attacks, but because it is hardy it knows it can absorb a blow and strike even while being hit. It takes the hit each time, and doing so several times takes its toll. Kiro read "still active" as keeping its chases and close-ins. [Design v2.1](design/r2/v2/Beat-Plan.md) applies this (9 absorbed blows, numbered in a toll column, 3 guards kept from v1's approved images) and answers the independent density review of v2, which returned REWORK ([Density-Review.md](design/r2/v2/Density-Review.md)). The director asked for v2.1 to go back to the same reviewer for the density decision. The motion limits in `studio/Fight-Flow.md` stand provisionally, as he raised no objection.
 
 ## Status of r1: closed (2026-12-30)
 

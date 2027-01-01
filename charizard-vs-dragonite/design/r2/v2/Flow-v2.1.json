@@ -1,0 +1,2295 @@
+{
+  "schema": "fight-flow/v1",
+  "project_id": "charizard-vs-dragonite",
+  "unit_id": "battle",
+  "revision": "r2",
+  "picture_id": "r2-plan-v2.1",
+  "basis": "planned",
+  "fps": "24",
+  "total_frames": 3600,
+  "fighters": [
+    "Ash's Charizard",
+    "Lance's Dragonite"
+  ],
+  "window": {
+    "start": 90,
+    "end": 3414
+  },
+  "actions": [
+    {
+      "id": "X1.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 90,
+      "end": 174,
+      "beat": "B2-B4",
+      "what": "Flamethrower: his chest swells, then fire pours from his jaws (lands; not very effective)"
+    },
+    {
+      "id": "X1.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 138,
+      "end": 179,
+      "beat": "B2-B4",
+      "what": "chooses to take the fire and walks forward through it at him"
+    },
+    {
+      "id": "X1.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 179,
+      "end": 212,
+      "beat": "B2-B4",
+      "what": "Twister at close range as the fire dies (lands)"
+    },
+    {
+      "id": "X1.4",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 184,
+      "end": 212,
+      "beat": "B2-B4",
+      "what": "catches the vortex's edge with his wings and rides it up"
+    },
+    {
+      "id": "X1.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 210,
+      "end": 232,
+      "beat": "B2-B4",
+      "what": "Wing Attack out of the vortex across its shoulder (lands)"
+    },
+    {
+      "id": "X1.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 215,
+      "end": 232,
+      "beat": "B2-B4",
+      "what": "turns its shoulder away, a fraction late"
+    },
+    {
+      "id": "X1.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 232,
+      "end": 248,
+      "beat": "B2-B4",
+      "what": "tail sweep as he passes (misses)"
+    },
+    {
+      "id": "X1.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 234,
+      "end": 251,
+      "beat": "B2-B4",
+      "what": "drops under the tail"
+    },
+    {
+      "id": "X2.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 258,
+      "end": 277,
+      "beat": "B4",
+      "what": "Wing Attack, a fast pass from range (misses)"
+    },
+    {
+      "id": "X2.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 265,
+      "end": 277,
+      "beat": "B4",
+      "what": "banks its shoulder out of the way"
+    },
+    {
+      "id": "X2.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 277,
+      "end": 306,
+      "beat": "B4",
+      "what": "Twister after him as he banks (misses)"
+    },
+    {
+      "id": "X2.4",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 282,
+      "end": 306,
+      "beat": "B4",
+      "what": "weaves out of the vortex's path"
+    },
+    {
+      "id": "X2.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 306,
+      "end": 323,
+      "beat": "B4",
+      "what": "Wing Attack back in through its edge (misses)"
+    },
+    {
+      "id": "X2.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 311,
+      "end": 323,
+      "beat": "B4",
+      "what": "sways back, and the wing passes under its chin"
+    },
+    {
+      "id": "X2.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 323,
+      "end": 340,
+      "beat": "B4",
+      "what": "tail sweep as he lands (misses)"
+    },
+    {
+      "id": "X2.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 328,
+      "end": 340,
+      "beat": "B4",
+      "what": "skids under it"
+    },
+    {
+      "id": "X2b.1",
+      "fighter": "Ash's Charizard",
+      "kind": "feint",
+      "start": 342,
+      "end": 356,
+      "beat": "B4-B5",
+      "what": "fakes a dash to its right"
+    },
+    {
+      "id": "X2b.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 347,
+      "end": 359,
+      "beat": "B4-B5",
+      "what": "steps to cut him off"
+    },
+    {
+      "id": "X2b.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 359,
+      "end": 373,
+      "beat": "B4-B5",
+      "what": "forearm swing at where he should be (misses)"
+    },
+    {
+      "id": "X2b.4",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 361,
+      "end": 373,
+      "beat": "B4-B5",
+      "what": "already gone the other way"
+    },
+    {
+      "id": "X2b.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 373,
+      "end": 388,
+      "beat": "B4-B5",
+      "what": "Slash at its open flank (grazes)"
+    },
+    {
+      "id": "X2b.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 388,
+      "end": 404,
+      "beat": "B4-B5",
+      "what": "tail sweep (guarded)"
+    },
+    {
+      "id": "X2b.7",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 392,
+      "end": 404,
+      "beat": "B4-B5",
+      "what": "forearm"
+    },
+    {
+      "id": "X2b.8",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 404,
+      "end": 419,
+      "beat": "B4-B5",
+      "what": "Wing Attack from point-blank (misses)"
+    },
+    {
+      "id": "X2b.9",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 409,
+      "end": 419,
+      "beat": "B4-B5",
+      "what": "steps back out of reach"
+    },
+    {
+      "id": "X3.1",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 428,
+      "end": 443,
+      "beat": "B5",
+      "what": "circles to its left, fast and low"
+    },
+    {
+      "id": "X3.2",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 443,
+      "end": 452,
+      "beat": "B5",
+      "what": "Slash at its blind side (misses)"
+    },
+    {
+      "id": "X3.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 445,
+      "end": 452,
+      "beat": "B5",
+      "what": "sways away from it"
+    },
+    {
+      "id": "X3.4",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 455,
+      "end": 464,
+      "beat": "B5",
+      "what": "Slash back the other way (misses)"
+    },
+    {
+      "id": "X3.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 457,
+      "end": 464,
+      "beat": "B5",
+      "what": "steps back"
+    },
+    {
+      "id": "X3.6",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 467,
+      "end": 479,
+      "beat": "B5",
+      "what": "a third Slash, low at its hip (misses)"
+    },
+    {
+      "id": "X3.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 472,
+      "end": 488,
+      "beat": "B5",
+      "what": "sways off the third and cuts in with a tail sweep at his legs (misses)"
+    },
+    {
+      "id": "X3.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 474,
+      "end": 488,
+      "beat": "B5",
+      "what": "hops the tail"
+    },
+    {
+      "id": "X3.9",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 488,
+      "end": 503,
+      "beat": "B5",
+      "what": "kicks off its tail into its chest (lands, and it doesn't budge)"
+    },
+    {
+      "id": "X3.10",
+      "fighter": "Lance's Dragonite",
+      "kind": "grapple",
+      "start": 503,
+      "end": 517,
+      "beat": "B5",
+      "what": "lunging grab for his leg as he springs away (misses)"
+    },
+    {
+      "id": "X3.11",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 505,
+      "end": 517,
+      "beat": "B5",
+      "what": "spins out of reach"
+    },
+    {
+      "id": "X4.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 522,
+      "end": 541,
+      "beat": "B5",
+      "what": "Wing Attack across its back on a low pass (lands)"
+    },
+    {
+      "id": "X4.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 539,
+      "end": 558,
+      "beat": "B5",
+      "what": "takes the hit and catches his tail below the flame as he goes by"
+    },
+    {
+      "id": "X4.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 544,
+      "end": 558,
+      "beat": "B5",
+      "what": "twists against the grip"
+    },
+    {
+      "id": "X4.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 558,
+      "end": 577,
+      "beat": "B5",
+      "what": "swings him by the tail into the ground (lands)"
+    },
+    {
+      "id": "X4.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 577,
+      "end": 592,
+      "beat": "B5",
+      "what": "Slash at its wrist from the ground (grazes; it lets go)"
+    },
+    {
+      "id": "X4.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 582,
+      "end": 592,
+      "beat": "B5",
+      "what": "pulls its hand back"
+    },
+    {
+      "id": "X5.1",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 604,
+      "end": 618,
+      "beat": "B5",
+      "what": "dashes straight in, both claws glowing"
+    },
+    {
+      "id": "X5.2",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 618,
+      "end": 632,
+      "beat": "B5",
+      "what": "Slash, right claw (guarded)"
+    },
+    {
+      "id": "X5.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "block",
+      "start": 623,
+      "end": 632,
+      "beat": "B5",
+      "what": "left forearm"
+    },
+    {
+      "id": "X5.4",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 635,
+      "end": 649,
+      "beat": "B5",
+      "what": "Slash, left claw (misses)"
+    },
+    {
+      "id": "X5.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 640,
+      "end": 649,
+      "beat": "B5",
+      "what": "sways back from it"
+    },
+    {
+      "id": "X5.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 649,
+      "end": 666,
+      "beat": "B5",
+      "what": "forearm smash at his head (misses)"
+    },
+    {
+      "id": "X5.7",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 652,
+      "end": 666,
+      "beat": "B5",
+      "what": "ducks under it"
+    },
+    {
+      "id": "X5.8",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 666,
+      "end": 680,
+      "beat": "B5",
+      "what": "rising Slash (grazes its chest)"
+    },
+    {
+      "id": "X5.9",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 678,
+      "end": 707,
+      "beat": "B5",
+      "what": "lets the claw rake its chest and Body Presses him through it (lands)"
+    },
+    {
+      "id": "X5.10",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 688,
+      "end": 702,
+      "beat": "B5",
+      "what": "crosses his arms, too late to stop it; slammed onto his back, the turf tears"
+    },
+    {
+      "id": "X6.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 728,
+      "end": 745,
+      "beat": "B6",
+      "what": "stamps down at him (misses)"
+    },
+    {
+      "id": "X6.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 731,
+      "end": 748,
+      "beat": "B6",
+      "what": "rolls clear through the torn turf"
+    },
+    {
+      "id": "X6.3",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 757,
+      "end": 774,
+      "beat": "B6",
+      "what": "buffets grit into its face with his wings (lands)"
+    },
+    {
+      "id": "X6.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 762,
+      "end": 774,
+      "beat": "B6",
+      "what": "turns its face from the grit, too late"
+    },
+    {
+      "id": "X6.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 776,
+      "end": 800,
+      "beat": "B6",
+      "what": "Body Press, half blind (misses)"
+    },
+    {
+      "id": "X6.6",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 781,
+      "end": 800,
+      "beat": "B6",
+      "what": "vaults over its back"
+    },
+    {
+      "id": "X6.7",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 800,
+      "end": 815,
+      "beat": "B6",
+      "what": "kicks off its back (lands)"
+    },
+    {
+      "id": "X7.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 820,
+      "end": 836,
+      "beat": "B6",
+      "what": "stamps the torn turf, cracking it under him (misses)"
+    },
+    {
+      "id": "X7.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 822,
+      "end": 836,
+      "beat": "B6",
+      "what": "slips as he jumps back"
+    },
+    {
+      "id": "X7.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 839,
+      "end": 856,
+      "beat": "B6",
+      "what": "tail sweep while he slips (guarded)"
+    },
+    {
+      "id": "X7.4",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 844,
+      "end": 856,
+      "beat": "B6",
+      "what": "gets his arms down in time"
+    },
+    {
+      "id": "X7.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 856,
+      "end": 872,
+      "beat": "B6",
+      "what": "beats his wings for footing and Slashes at its arm (misses)"
+    },
+    {
+      "id": "X7.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 860,
+      "end": 872,
+      "beat": "B6",
+      "what": "pulls the arm back"
+    },
+    {
+      "id": "X8.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 880,
+      "end": 911,
+      "beat": "B6-B7",
+      "what": "Twister after him (misses)"
+    },
+    {
+      "id": "X8.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 884,
+      "end": 913,
+      "beat": "B6-B7",
+      "what": "slips through its edge and climbs east over the stream"
+    },
+    {
+      "id": "X8.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 911,
+      "end": 940,
+      "beat": "B6-B7",
+      "what": "climbs after him, flying straight"
+    },
+    {
+      "id": "X8.4",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 918,
+      "end": 940,
+      "beat": "B6-B7",
+      "what": "turns over the stream, faster in the turn"
+    },
+    {
+      "id": "X8.5",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 940,
+      "end": 956,
+      "beat": "B6-B7",
+      "what": "Wing Attack pass (guarded: it glances off its raised arm)"
+    },
+    {
+      "id": "X8.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "block",
+      "start": 944,
+      "end": 956,
+      "beat": "B6-B7",
+      "what": "raised arm"
+    },
+    {
+      "id": "X8.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 956,
+      "end": 973,
+      "beat": "B6-B7",
+      "what": "backhand swat as he passes (grazes his wing)"
+    },
+    {
+      "id": "X8.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 961,
+      "end": 976,
+      "beat": "B6-B7",
+      "what": "rolls with it and turns inside it"
+    },
+    {
+      "id": "X9.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 978,
+      "end": 997,
+      "beat": "B7",
+      "what": "second Wing Attack pass, from below (misses)"
+    },
+    {
+      "id": "X9.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 985,
+      "end": 1000,
+      "beat": "B7",
+      "what": "rolls away, and he overshoots"
+    },
+    {
+      "id": "X9.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 1000,
+      "end": 1024,
+      "beat": "B7",
+      "what": "comes straight at his back"
+    },
+    {
+      "id": "X9.4",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 1004,
+      "end": 1024,
+      "beat": "B7",
+      "what": "turns tight to meet it head-on"
+    },
+    {
+      "id": "X9.5",
+      "fighter": "Ash's Charizard",
+      "kind": "clash",
+      "start": 1024,
+      "end": 1040,
+      "beat": "B7",
+      "what": "Wing Attack into its forearm; a shock ring over the stream"
+    },
+    {
+      "id": "X9.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "clash",
+      "start": 1024,
+      "end": 1040,
+      "beat": "B7",
+      "what": "forearm smash into the wing"
+    },
+    {
+      "id": "X9.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1040,
+      "end": 1057,
+      "beat": "B7",
+      "what": "headbutt out of the clash (lands)"
+    },
+    {
+      "id": "X9.8",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1055,
+      "end": 1072,
+      "beat": "B7",
+      "what": "Slash across its arm as they break apart (grazes)"
+    },
+    {
+      "id": "X9.9",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1060,
+      "end": 1072,
+      "beat": "B7",
+      "what": "twists away"
+    },
+    {
+      "id": "X9b.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 1076,
+      "end": 1093,
+      "beat": "B7",
+      "what": "Slash as they fly side by side (misses)"
+    },
+    {
+      "id": "X9b.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1081,
+      "end": 1093,
+      "beat": "B7",
+      "what": "drops a wingspan below it"
+    },
+    {
+      "id": "X9b.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1093,
+      "end": 1110,
+      "beat": "B7",
+      "what": "shoulder check up into him (lands)"
+    },
+    {
+      "id": "X9b.4",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1098,
+      "end": 1112,
+      "beat": "B7",
+      "what": "spins off it"
+    },
+    {
+      "id": "X9b.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1112,
+      "end": 1129,
+      "beat": "B7",
+      "what": "Wing Attack into its wing (grazes)"
+    },
+    {
+      "id": "X9b.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1117,
+      "end": 1129,
+      "beat": "B7",
+      "what": "banks away"
+    },
+    {
+      "id": "X9b.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1129,
+      "end": 1158,
+      "beat": "B7",
+      "what": "Twister across his path (misses)"
+    },
+    {
+      "id": "X9b.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1134,
+      "end": 1158,
+      "beat": "B7",
+      "what": "turns inside it"
+    },
+    {
+      "id": "X10.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1163,
+      "end": 1196,
+      "beat": "B7",
+      "what": "Twister drives him down low over the stream (lands)"
+    },
+    {
+      "id": "X10.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1168,
+      "end": 1196,
+      "beat": "B7",
+      "what": "pulls up hard, tail flame held clear of the water"
+    },
+    {
+      "id": "X10.3",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1196,
+      "end": 1213,
+      "beat": "B7",
+      "what": "Wing Attack up at its belly (misses)"
+    },
+    {
+      "id": "X10.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1201,
+      "end": 1213,
+      "beat": "B7",
+      "what": "lifts out of its path"
+    },
+    {
+      "id": "X10.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1213,
+      "end": 1230,
+      "beat": "B7",
+      "what": "tail lash (misses)"
+    },
+    {
+      "id": "X10.6",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1218,
+      "end": 1230,
+      "beat": "B7",
+      "what": "rolls away over the footbridge"
+    },
+    {
+      "id": "X10b.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 1240,
+      "end": 1259,
+      "beat": "B7",
+      "what": "follows him low over the footbridge"
+    },
+    {
+      "id": "X10b.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1259,
+      "end": 1276,
+      "beat": "B7",
+      "what": "forearm swing (misses)"
+    },
+    {
+      "id": "X10b.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1261,
+      "end": 1276,
+      "beat": "B7",
+      "what": "drops under the footbridge without touching it"
+    },
+    {
+      "id": "X10b.4",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1276,
+      "end": 1292,
+      "beat": "B7",
+      "what": "comes up the other side with Slash (grazes)"
+    },
+    {
+      "id": "X10b.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1280,
+      "end": 1292,
+      "beat": "B7",
+      "what": "swerves, late"
+    },
+    {
+      "id": "X10b.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1292,
+      "end": 1309,
+      "beat": "B7",
+      "what": "tail lash (misses)"
+    },
+    {
+      "id": "X10b.7",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1295,
+      "end": 1309,
+      "beat": "B7",
+      "what": "climbs away"
+    },
+    {
+      "id": "X11.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 1319,
+      "end": 1338,
+      "beat": "B7",
+      "what": "comes up under him"
+    },
+    {
+      "id": "X11.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "grapple",
+      "start": 1338,
+      "end": 1355,
+      "beat": "B7",
+      "what": "catches his tail in mid-air and swings him (lands)"
+    },
+    {
+      "id": "X11.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1343,
+      "end": 1357,
+      "beat": "B7",
+      "what": "twists in the swing"
+    },
+    {
+      "id": "X11.4",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1355,
+      "end": 1369,
+      "beat": "B7",
+      "what": "Slash at its wrist (grazes; it lets go)"
+    },
+    {
+      "id": "X11.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1360,
+      "end": 1369,
+      "beat": "B7",
+      "what": "snatches its hand back"
+    },
+    {
+      "id": "X11.6",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 1376,
+      "end": 1393,
+      "beat": "B7",
+      "what": "loops and drives a Wing Attack into its back (lands)"
+    },
+    {
+      "id": "X11.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1393,
+      "end": 1424,
+      "beat": "B7",
+      "what": "takes the hit, turns into him and throws him far out over the far field with Twister at point-blank (lands)"
+    },
+    {
+      "id": "X11.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1398,
+      "end": 1424,
+      "beat": "B7",
+      "what": "spreads his wings to steady himself in the vortex"
+    },
+    {
+      "id": "X12.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 1436,
+      "end": 1475,
+      "beat": "B8",
+      "what": "Wing Attack run-in, flying straight and low over the far field (broken off)"
+    },
+    {
+      "id": "X12.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1441,
+      "end": 1523,
+      "beat": "B8",
+      "what": "Hyper Beam: light gathers at its mouth, then the beam fires north (misses)"
+    },
+    {
+      "id": "X12.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1472,
+      "end": 1492,
+      "beat": "B8",
+      "what": "sees the beam leave and breaks off at the last moment; it passes his wingtip"
+    },
+    {
+      "id": "X13.1",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 1595,
+      "end": 1619,
+      "beat": "B9-B11",
+      "what": "dives at the frozen Dragonite"
+    },
+    {
+      "id": "X13.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1612,
+      "end": 1621,
+      "beat": "B9-B11",
+      "what": "moves again before he gets there and turns to face him"
+    },
+    {
+      "id": "X13.3",
+      "fighter": "Ash's Charizard",
+      "kind": "grapple",
+      "start": 1619,
+      "end": 1652,
+      "beat": "B9-B11",
+      "what": "reaches for its shoulders and stops: half a beat of hesitation, and no hand closes"
+    },
+    {
+      "id": "X13.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1645,
+      "end": 1674,
+      "beat": "B9-B11",
+      "what": "Body Press out of the air through the gap (lands)"
+    },
+    {
+      "id": "X13.5",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 1652,
+      "end": 1667,
+      "beat": "B9-B11",
+      "what": "gets an arm up, too late"
+    },
+    {
+      "id": "X13.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 1674,
+      "end": 1700,
+      "beat": "B9-B11",
+      "what": "rides him down towards the stream by the footbridge"
+    },
+    {
+      "id": "X13.7",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1681,
+      "end": 1703,
+      "beat": "B9-B11",
+      "what": "twists so his tail stays up as they fall"
+    },
+    {
+      "id": "X13.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1700,
+      "end": 1717,
+      "beat": "B9-B11",
+      "what": "forearm hammer as they hit the water (lands)"
+    },
+    {
+      "id": "X13.9",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 1736,
+      "end": 1751,
+      "beat": "B9-B11",
+      "what": "wing buffet from the water throws spray in its face (lands)"
+    },
+    {
+      "id": "X13.10",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1739,
+      "end": 1753,
+      "beat": "B9-B11",
+      "what": "lifts clear of the spray, a moment late"
+    },
+    {
+      "id": "X13b.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1763,
+      "end": 1780,
+      "beat": "B11",
+      "what": "drops back down, stamping into the stream at him (misses)"
+    },
+    {
+      "id": "X13b.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1765,
+      "end": 1782,
+      "beat": "B11",
+      "what": "rolls through the shallows, tail held up"
+    },
+    {
+      "id": "X13b.3",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1782,
+      "end": 1799,
+      "beat": "B11",
+      "what": "tail swing out of the water (misses)"
+    },
+    {
+      "id": "X13b.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1787,
+      "end": 1799,
+      "beat": "B11",
+      "what": "hops back out of reach"
+    },
+    {
+      "id": "X13b.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1799,
+      "end": 1816,
+      "beat": "B11",
+      "what": "forearm hammer (guarded)"
+    },
+    {
+      "id": "X13b.6",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 1804,
+      "end": 1816,
+      "beat": "B11",
+      "what": "arms crossed, knee-deep"
+    },
+    {
+      "id": "X13b.7",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1816,
+      "end": 1832,
+      "beat": "B11",
+      "what": "Slash up at its chest (grazes)"
+    },
+    {
+      "id": "X13b.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1820,
+      "end": 1832,
+      "beat": "B11",
+      "what": "lifts off, a beat late"
+    },
+    {
+      "id": "X14.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 1904,
+      "end": 1948,
+      "beat": "B12",
+      "what": "Twister down over the water, throwing up spray (lands)"
+    },
+    {
+      "id": "X14.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1909,
+      "end": 1950,
+      "beat": "B12",
+      "what": "ducks under the spray and wades for the west bank, tail held high"
+    },
+    {
+      "id": "X14.3",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 1950,
+      "end": 1964,
+      "beat": "B12",
+      "what": "springs out of the spray with Slash as it swoops low (grazes)"
+    },
+    {
+      "id": "X14.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1952,
+      "end": 1964,
+      "beat": "B12",
+      "what": "pulls up, late"
+    },
+    {
+      "id": "X14.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 1964,
+      "end": 1981,
+      "beat": "B12",
+      "what": "tail lash from above (lands)"
+    },
+    {
+      "id": "X14.6",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 1969,
+      "end": 1981,
+      "beat": "B12",
+      "what": "ducks, too late"
+    },
+    {
+      "id": "X15.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 1986,
+      "end": 2005,
+      "beat": "B12",
+      "what": "Wing Attack, slower now, wings dripping (misses)"
+    },
+    {
+      "id": "X15.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 1991,
+      "end": 2005,
+      "beat": "B12",
+      "what": "side-steps the slow wing"
+    },
+    {
+      "id": "X15.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2005,
+      "end": 2024,
+      "beat": "B12",
+      "what": "Twister low over the bank, more spray (lands)"
+    },
+    {
+      "id": "X15.4",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2010,
+      "end": 2027,
+      "beat": "B12",
+      "what": "shields his tail flame with a wing"
+    },
+    {
+      "id": "X15.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2027,
+      "end": 2041,
+      "beat": "B12",
+      "what": "Slash out of the spray (misses)"
+    },
+    {
+      "id": "X15.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2032,
+      "end": 2041,
+      "beat": "B12",
+      "what": "steps back"
+    },
+    {
+      "id": "X16.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 2051,
+      "end": 2068,
+      "beat": "B13",
+      "what": "closes on foot across the bank"
+    },
+    {
+      "id": "X16.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2068,
+      "end": 2080,
+      "beat": "B13",
+      "what": "forearm smash (guarded)"
+    },
+    {
+      "id": "X16.3",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2070,
+      "end": 2080,
+      "beat": "B13",
+      "what": "arms up"
+    },
+    {
+      "id": "X16.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2082,
+      "end": 2094,
+      "beat": "B13",
+      "what": "tail sweep (misses)"
+    },
+    {
+      "id": "X16.5",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2084,
+      "end": 2094,
+      "beat": "B13",
+      "what": "hops it"
+    },
+    {
+      "id": "X16.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2096,
+      "end": 2111,
+      "beat": "B13",
+      "what": "forearm smash again (guarded)"
+    },
+    {
+      "id": "X16.7",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2099,
+      "end": 2108,
+      "beat": "B13",
+      "what": "arms up, driven back a step"
+    },
+    {
+      "id": "X16.8",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2104,
+      "end": 2118,
+      "beat": "B13",
+      "what": "cuts in with a tail swing to its chest (lands)"
+    },
+    {
+      "id": "X16.9",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2108,
+      "end": 2137,
+      "beat": "B13",
+      "what": "takes the swing and Body Presses him through it (lands)"
+    },
+    {
+      "id": "X16.10",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2123,
+      "end": 2140,
+      "beat": "B13",
+      "what": "rolls with it, towards the trench"
+    },
+    {
+      "id": "X17.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2142,
+      "end": 2159,
+      "beat": "B13",
+      "what": "forearm smash (guarded)"
+    },
+    {
+      "id": "X17.2",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2147,
+      "end": 2159,
+      "beat": "B13",
+      "what": "arms up"
+    },
+    {
+      "id": "X17.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2161,
+      "end": 2176,
+      "beat": "B13",
+      "what": "tail sweep (lands; he skids along the edge)"
+    },
+    {
+      "id": "X17.4",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2166,
+      "end": 2176,
+      "beat": "B13",
+      "what": "jumps, late"
+    },
+    {
+      "id": "X17.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2176,
+      "end": 2192,
+      "beat": "B13",
+      "what": "Wing Attack along its flank (lands)"
+    },
+    {
+      "id": "X17.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2190,
+      "end": 2209,
+      "beat": "B13",
+      "what": "takes the wing along its flank and headbutts him through it (lands)"
+    },
+    {
+      "id": "X17.7",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2197,
+      "end": 2209,
+      "beat": "B13",
+      "what": "raises his arms, too slow"
+    },
+    {
+      "id": "X17b.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2219,
+      "end": 2236,
+      "beat": "B13",
+      "what": "Slash, wild now (misses)"
+    },
+    {
+      "id": "X17b.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2224,
+      "end": 2236,
+      "beat": "B13",
+      "what": "leans away"
+    },
+    {
+      "id": "X17b.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2236,
+      "end": 2252,
+      "beat": "B13",
+      "what": "tail sweep (guarded)"
+    },
+    {
+      "id": "X17b.4",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2240,
+      "end": 2252,
+      "beat": "B13",
+      "what": "forearm; driven a step back"
+    },
+    {
+      "id": "X17b.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2252,
+      "end": 2269,
+      "beat": "B13",
+      "what": "Wing Attack, low (grazes its leg)"
+    },
+    {
+      "id": "X17b.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2257,
+      "end": 2269,
+      "beat": "B13",
+      "what": "steps back, slower than it was"
+    },
+    {
+      "id": "X17b.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2269,
+      "end": 2286,
+      "beat": "B13",
+      "what": "forearm smash (lands)"
+    },
+    {
+      "id": "X17b.8",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2274,
+      "end": 2286,
+      "beat": "B13",
+      "what": "tries to roll, late"
+    },
+    {
+      "id": "X18.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 2296,
+      "end": 2310,
+      "beat": "B13",
+      "what": "follows him to the trench's edge"
+    },
+    {
+      "id": "X18.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2310,
+      "end": 2324,
+      "beat": "B13",
+      "what": "tail sweep at his legs (lands)"
+    },
+    {
+      "id": "X18.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2315,
+      "end": 2324,
+      "beat": "B13",
+      "what": "tries to hop it, late"
+    },
+    {
+      "id": "X18.4",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2324,
+      "end": 2341,
+      "beat": "B13",
+      "what": "Slash at its face (misses)"
+    },
+    {
+      "id": "X18.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2329,
+      "end": 2341,
+      "beat": "B13",
+      "what": "sways back"
+    },
+    {
+      "id": "X18.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2341,
+      "end": 2358,
+      "beat": "B13",
+      "what": "backhand (lands)"
+    },
+    {
+      "id": "X18.7",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2346,
+      "end": 2358,
+      "beat": "B13",
+      "what": "raises an arm, too slow"
+    },
+    {
+      "id": "X19.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2442,
+      "end": 2461,
+      "beat": "B14-B15",
+      "what": "shoulder charge into its chest, flame flaring (lands)"
+    },
+    {
+      "id": "X19.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2456,
+      "end": 2473,
+      "beat": "B14-B15",
+      "what": "takes the charge to grab for his tail as he leaps (misses)"
+    },
+    {
+      "id": "X19.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2461,
+      "end": 2478,
+      "beat": "B14-B15",
+      "what": "kicks free of the grab and climbs"
+    },
+    {
+      "id": "X19.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2483,
+      "end": 2516,
+      "beat": "B14-B15",
+      "what": "Twister after him (misses)"
+    },
+    {
+      "id": "X19.5",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2488,
+      "end": 2519,
+      "beat": "B14-B15",
+      "what": "spirals round it, climbing"
+    },
+    {
+      "id": "X20.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 2526,
+      "end": 2548,
+      "beat": "B15",
+      "what": "climbs after him, straight and fast"
+    },
+    {
+      "id": "X20.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2548,
+      "end": 2564,
+      "beat": "B15",
+      "what": "backhand at his legs (misses)"
+    },
+    {
+      "id": "X20.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2550,
+      "end": 2564,
+      "beat": "B15",
+      "what": "pulls his legs up"
+    },
+    {
+      "id": "X20.4",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2564,
+      "end": 2581,
+      "beat": "B15",
+      "what": "Slash down at its head (grazes)"
+    },
+    {
+      "id": "X20.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2569,
+      "end": 2581,
+      "beat": "B15",
+      "what": "ducks its head, late"
+    },
+    {
+      "id": "X20.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2581,
+      "end": 2598,
+      "beat": "B15",
+      "what": "tail lash (grazes him)"
+    },
+    {
+      "id": "X20.7",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2584,
+      "end": 2598,
+      "beat": "B15",
+      "what": "breaks away upward, out of reach"
+    },
+    {
+      "id": "X21.1",
+      "fighter": "Ash's Charizard",
+      "kind": "feint",
+      "start": 2605,
+      "end": 2629,
+      "beat": "B15-B16",
+      "what": "turns over at the top and dives straight down at it: a committed line"
+    },
+    {
+      "id": "X21.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2615,
+      "end": 2675,
+      "beat": "B15-B16",
+      "what": "Hyper Beam: it reads the commitment; light gathers, then the beam fires up when he can't turn (misses)"
+    },
+    {
+      "id": "X21.3",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2627,
+      "end": 2646,
+      "beat": "B15-B16",
+      "what": "breaks away while the light is still gathering, before the beam leaves"
+    },
+    {
+      "id": "X21.4",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 2675,
+      "end": 2706,
+      "beat": "B15-B16",
+      "what": "wheels round and comes straight back while it hangs frozen in the recharge"
+    },
+    {
+      "id": "X21.5",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2706,
+      "end": 2735,
+      "beat": "B15-B16",
+      "what": "Dragon Tail down on its right shoulder (lands, super effective)"
+    },
+    {
+      "id": "X22.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "pursue",
+      "start": 2807,
+      "end": 2828,
+      "beat": "B17",
+      "what": "charges, right arm tucked, to stop him circling"
+    },
+    {
+      "id": "X22.2",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 2814,
+      "end": 2828,
+      "beat": "B17",
+      "what": "meets it head-on"
+    },
+    {
+      "id": "X22.3",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2828,
+      "end": 2843,
+      "beat": "B17",
+      "what": "Slash (guarded by its good arm)"
+    },
+    {
+      "id": "X22.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "block",
+      "start": 2833,
+      "end": 2843,
+      "beat": "B17",
+      "what": "left forearm"
+    },
+    {
+      "id": "X22.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2840,
+      "end": 2855,
+      "beat": "B17",
+      "what": "shoulder check (misses)"
+    },
+    {
+      "id": "X22.6",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2845,
+      "end": 2857,
+      "beat": "B17",
+      "what": "slips under it"
+    },
+    {
+      "id": "X22.7",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2857,
+      "end": 2874,
+      "beat": "B17",
+      "what": "Wing Attack across the hurt arm on the way out (grazes)"
+    },
+    {
+      "id": "X22.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2862,
+      "end": 2874,
+      "beat": "B17",
+      "what": "flinches the arm away, late"
+    },
+    {
+      "id": "X23.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2879,
+      "end": 2891,
+      "beat": "B17",
+      "what": "Slash at the hurt side (misses)"
+    },
+    {
+      "id": "X23.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2881,
+      "end": 2891,
+      "beat": "B17",
+      "what": "turns the hurt arm away"
+    },
+    {
+      "id": "X23.3",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2893,
+      "end": 2905,
+      "beat": "B17",
+      "what": "Wing Attack at the same side (misses)"
+    },
+    {
+      "id": "X23.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2896,
+      "end": 2905,
+      "beat": "B17",
+      "what": "turns again, slower"
+    },
+    {
+      "id": "X23.5",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2908,
+      "end": 2920,
+      "beat": "B17",
+      "what": "a third try, Slash (lands on the hurt side)"
+    },
+    {
+      "id": "X23.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 2912,
+      "end": 2929,
+      "beat": "B17",
+      "what": "takes the claw on its hurt side to headbutt him through it (lands)"
+    },
+    {
+      "id": "X23.7",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 2917,
+      "end": 2929,
+      "beat": "B17",
+      "what": "rolls with it"
+    },
+    {
+      "id": "X23.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 2934,
+      "end": 2951,
+      "beat": "B17",
+      "what": "forearm smash with its good arm (guarded)"
+    },
+    {
+      "id": "X23.9",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 2939,
+      "end": 2951,
+      "beat": "B17",
+      "what": "forearm"
+    },
+    {
+      "id": "X23b.1",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 2960,
+      "end": 2977,
+      "beat": "B17",
+      "what": "tail swing at its hurt arm (misses)"
+    },
+    {
+      "id": "X23b.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2965,
+      "end": 2977,
+      "beat": "B17",
+      "what": "pulls the hurt arm back out of reach"
+    },
+    {
+      "id": "X23b.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "clash",
+      "start": 2977,
+      "end": 2994,
+      "beat": "B17",
+      "what": "tail sweep meets his tail swing"
+    },
+    {
+      "id": "X23b.4",
+      "fighter": "Ash's Charizard",
+      "kind": "clash",
+      "start": 2977,
+      "end": 2994,
+      "beat": "B17",
+      "what": "tail swing meets its tail; sparks fly off his flame"
+    },
+    {
+      "id": "X23b.5",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 2994,
+      "end": 3008,
+      "beat": "B17",
+      "what": "Slash through the opening (lands on the hurt arm)"
+    },
+    {
+      "id": "X23b.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 2999,
+      "end": 3008,
+      "beat": "B17",
+      "what": "tries to turn the arm away, too slow"
+    },
+    {
+      "id": "X23b.7",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 3008,
+      "end": 3025,
+      "beat": "B17",
+      "what": "headbutt (guarded)"
+    },
+    {
+      "id": "X23b.8",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 3013,
+      "end": 3025,
+      "beat": "B17",
+      "what": "forearm"
+    },
+    {
+      "id": "X24.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3032,
+      "end": 3044,
+      "beat": "B17",
+      "what": "forearm smash with its good arm (guarded)"
+    },
+    {
+      "id": "X24.2",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 3035,
+      "end": 3044,
+      "beat": "B17",
+      "what": "forearms"
+    },
+    {
+      "id": "X24.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3047,
+      "end": 3059,
+      "beat": "B17",
+      "what": "headbutt (guarded)"
+    },
+    {
+      "id": "X24.4",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 3049,
+      "end": 3059,
+      "beat": "B17",
+      "what": "forearm, driven back a step"
+    },
+    {
+      "id": "X24.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3061,
+      "end": 3076,
+      "beat": "B17",
+      "what": "shoulder check (lands; drives him back)"
+    },
+    {
+      "id": "X24.6",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3064,
+      "end": 3076,
+      "beat": "B17",
+      "what": "twists away, too late"
+    },
+    {
+      "id": "X24.7",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 3068,
+      "end": 3083,
+      "beat": "B17",
+      "what": "cuts in with a tail swing into its hurt arm (lands)"
+    },
+    {
+      "id": "X24.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 3073,
+      "end": 3083,
+      "beat": "B17",
+      "what": "turns the arm away, too slow"
+    },
+    {
+      "id": "X24.9",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 3083,
+      "end": 3100,
+      "beat": "B17",
+      "what": "backhand with its good arm (misses)"
+    },
+    {
+      "id": "X24.10",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3085,
+      "end": 3100,
+      "beat": "B17",
+      "what": "ducks under it"
+    },
+    {
+      "id": "X25.1",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 3102,
+      "end": 3121,
+      "beat": "B18",
+      "what": "circles to its hurt side"
+    },
+    {
+      "id": "X25.2",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 3121,
+      "end": 3136,
+      "beat": "B18",
+      "what": "Slash at the hurt arm (lands)"
+    },
+    {
+      "id": "X25.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 3126,
+      "end": 3162,
+      "beat": "B18",
+      "what": "lets the claw land on its hurt arm and Body Presses him on his exit, down into the trench (lands)"
+    },
+    {
+      "id": "X25.4",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 3140,
+      "end": 3155,
+      "beat": "B18",
+      "what": "forearms, too late: it drives him down anyway"
+    },
+    {
+      "id": "X26.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3167,
+      "end": 3181,
+      "beat": "B18",
+      "what": "stamps down into the trench at him (misses)"
+    },
+    {
+      "id": "X26.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3169,
+      "end": 3181,
+      "beat": "B18",
+      "what": "twists aside between the walls"
+    },
+    {
+      "id": "X26.3",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3184,
+      "end": 3198,
+      "beat": "B18",
+      "what": "tail swipe down into the trench (guarded)"
+    },
+    {
+      "id": "X26.4",
+      "fighter": "Ash's Charizard",
+      "kind": "block",
+      "start": 3186,
+      "end": 3198,
+      "beat": "B18",
+      "what": "a wing raised against it"
+    },
+    {
+      "id": "X26.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3200,
+      "end": 3215,
+      "beat": "B18",
+      "what": "stamps again (misses)"
+    },
+    {
+      "id": "X26.6",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3203,
+      "end": 3215,
+      "beat": "B18",
+      "what": "rolls against the other wall, tail flame guttering"
+    },
+    {
+      "id": "X26.7",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 3208,
+      "end": 3222,
+      "beat": "B18",
+      "what": "cuts in with a Slash up at its hurt arm as it leans over the edge (lands)"
+    },
+    {
+      "id": "X26.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 3212,
+      "end": 3222,
+      "beat": "B18",
+      "what": "rears back out of reach, too slow"
+    },
+    {
+      "id": "X27.1",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 3229,
+      "end": 3246,
+      "beat": "B18",
+      "what": "claws up the trench wall"
+    },
+    {
+      "id": "X27.2",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3236,
+      "end": 3253,
+      "beat": "B18",
+      "what": "tail swipe knocks him back down (lands)"
+    },
+    {
+      "id": "X27.3",
+      "fighter": "Ash's Charizard",
+      "kind": "counter",
+      "start": 3251,
+      "end": 3265,
+      "beat": "B18",
+      "what": "Slash at the tail (grazes)"
+    },
+    {
+      "id": "X27.4",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 3265,
+      "end": 3280,
+      "beat": "B18",
+      "what": "stamp at the trench's edge (misses)"
+    },
+    {
+      "id": "X27.5",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3268,
+      "end": 3280,
+      "beat": "B18",
+      "what": "drops flat"
+    },
+    {
+      "id": "X28.1",
+      "fighter": "Lance's Dragonite",
+      "kind": "attack",
+      "start": 3284,
+      "end": 3352,
+      "beat": "B19-B20",
+      "what": "rears at the trench's edge; light gathers, closer than ever; the held Hyper Beam fires point-blank down into the trench (grazes him)"
+    },
+    {
+      "id": "X28.2",
+      "fighter": "Ash's Charizard",
+      "kind": "evade",
+      "start": 3323,
+      "end": 3344,
+      "beat": "B19-B20",
+      "what": "launches up out of the trench through the beam's edge"
+    },
+    {
+      "id": "X28.3",
+      "fighter": "Ash's Charizard",
+      "kind": "pursue",
+      "start": 3352,
+      "end": 3383,
+      "beat": "B19-B20",
+      "what": "spins round above it while it hangs frozen"
+    },
+    {
+      "id": "X28.4",
+      "fighter": "Ash's Charizard",
+      "kind": "attack",
+      "start": 3383,
+      "end": 3414,
+      "beat": "B19-B20",
+      "what": "Dragon Tail on its chest (lands)"
+    }
+  ],
+  "breathers": [
+    {
+      "id": "R1",
+      "start": 1523,
+      "end": 1595,
+      "beat": "B9",
+      "purpose": "Dragonite freezes in the recharge, and Charizard, still tumbling from the blast, sees it and stares",
+      "tension": "its eyes follow him while its body can't move, so it knows he saw"
+    },
+    {
+      "id": "R2",
+      "start": 1832,
+      "end": 1904,
+      "beat": "B11",
+      "purpose": "Charizard stands in the shallow stream, steam rising, tail held high, its flame shrunk but lit",
+      "tension": "he glares up at Dragonite hovering above, and its wingbeats ripple the water"
+    },
+    {
+      "id": "R3",
+      "start": 2358,
+      "end": 2442,
+      "beat": "B14",
+      "purpose": "Charizard is down on one knee beside the trench, breathing hard, tail flame guttering, and Dragonite waits instead of striking",
+      "tension": "it stands over him, ready, its own chest heaving; his flame gutters, catches and flares again, and he gets back up"
+    },
+    {
+      "id": "R4",
+      "start": 2735,
+      "end": 2807,
+      "beat": "B16",
+      "purpose": "Dragonite hits the ground and gets up holding its right arm: the first blow it can't shrug off, and the balance tips",
+      "tension": "it glares at him over the tucked arm, and his flame burns higher"
+    }
+  ]
+}

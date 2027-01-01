@@ -199,6 +199,27 @@ class FlowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Flow check failed"):
             flow.verify(self.doc, brief)
 
+    def test_turn_taking_is_reported(self):
+        t = flow.measure(self.doc)[0]["turns"]
+        self.assertEqual((t["changes_inside"], t["switch_share"], t["replies"], t["cut_in"]), (8, 1.0, 15, 0))
+        self.assertEqual((t["longest_string"], t["openers"], t["opener_changes"]), (1, 8, 0))
+        self.assertEqual(t["resets"], dict(count=7, min_s=round(14 / 24, 3), median_s=round(14 / 24, 3),
+                                           max_s=round(14 / 24, 3)))
+        # Exchange 0 becomes a string: a strikes three times, b only defends, then b cuts in mid-strike.
+        acts = [x for x in self.doc["actions"] if x["id"][1] != "0"]
+        acts += [dict(id="s1", fighter="a", kind="attack", start=24, end=32, beat="B1", what="one"),
+                 dict(id="s2", fighter="a", kind="attack", start=33, end=41, beat="B1", what="two"),
+                 dict(id="s3", fighter="a", kind="attack", start=42, end=52, beat="B1", what="three"),
+                 dict(id="s4", fighter="b", kind="evade", start=25, end=41, beat="B1", what="ducks"),
+                 dict(id="s5", fighter="b", kind="counter", start=46, end=60, beat="B1", what="cuts in")]
+        self.doc["actions"] = acts
+        m, bad = flow.measure(self.doc)
+        self.assertEqual(bad, [])
+        t = m["turns"]
+        self.assertEqual((t["longest_string"], t["cut_in"]), (3, 1))
+        self.assertLess(t["switch_share"], 1.0)
+        self.assertIn("turn-taking (reported, no limit)", flow.report(m))
+
     def test_duplicate_json_key(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "flow.json"

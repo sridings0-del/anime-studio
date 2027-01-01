@@ -193,7 +193,7 @@ def measure(record):
     window = w1 - w0
     offence = sorted((x for x in acts if x["kind"] in OFFENCE), key=lambda x: x["start"])
 
-    groups = []
+    groups, member = [], {}
     for x in sorted(acts, key=lambda x: (x["start"], x["end"])):
         if groups and x["start"] - groups[-1]["end"] <= JOIN_S * fps:
             g = groups[-1]
@@ -201,6 +201,7 @@ def measure(record):
         else:
             g = dict(start=x["start"], end=x["end"], who=set(), attackers=set())
             groups.append(g)
+        member[x["id"]] = len(groups) - 1
         g["who"].add(x["fighter"])
         if x["kind"] in OFFENCE:
             g["attackers"].add(x["fighter"])
@@ -222,6 +223,33 @@ def measure(record):
             since = max(since, x["end"])
         waits[name] = dict(seconds=sec(best[0]), start_s=sec(best[1]), end_s=sec(best[2]))
 
+    # Turn-taking inside exchanges (reported only; Fight-Flow.md). A defender acting in every exchange
+    # keeps the one-sided and handover counts at zero, so strike-for-strike rhythm needs its own measures.
+    strikes = sorted(offence, key=lambda x: (x["start"], x["end"]))
+    pairs = list(zip(strikes, strikes[1:]))
+    inside = [(a, b) for a, b in pairs if member[a["id"]] == member[b["id"]]]
+    replies = [(a, b) for a, b in pairs if a["fighter"] != b["fighter"]]
+    run = best = min(1, len(strikes))
+    for a, b in pairs:  # strings of attacks by one fighter inside one exchange
+        run = run + 1 if a["fighter"] == b["fighter"] and member[a["id"]] == member[b["id"]] else 1
+        best = max(best, run)
+    resets = sorted(h["start"] - g["end"] for g, h in zip(groups, groups[1:])
+                    if not any(a < h["start"] and g["end"] < b for a, b in paused))
+    openers = []
+    for i in range(len(groups)):
+        first = next((x for x in strikes if member[x["id"]] == i), None)
+        if first is not None:
+            openers.append(first["fighter"])
+    turns = dict(changes_inside=len(inside),
+                 switch_share=round(sum(a["fighter"] != b["fighter"] for a, b in inside) / len(inside), 3)
+                 if inside else 0.0,
+                 replies=len(replies), cut_in=sum(b["start"] < a["end"] for a, b in replies),
+                 longest_string=best,
+                 resets=dict(count=len(resets), min_s=sec(resets[0]) if resets else None,
+                             median_s=sec(resets[len(resets) // 2]) if resets else None,
+                             max_s=sec(resets[-1]) if resets else None),
+                 openers=len(openers), opener_changes=sum(p != q for p, q in zip(openers, openers[1:])))
+
     longest = {k: max((x["end"] - x["start"] for x in acts if (x["kind"] == "pursue") == k), default=0)
                for k in (False, True)}
     m = dict(picture_id=record["picture_id"], basis=record["basis"], seconds=sec(total),
@@ -235,7 +263,7 @@ def measure(record):
              longest_gap=worst(gaps), exchanges=len(groups), one_sided=len(one_sided),
              contested=len(contested), one_sided_share=round(len(one_sided) / len(groups), 3),
              contested_share=round(len(contested) / len(groups), 3), handovers=handovers, waits=waits,
-             longest_action_s=sec(longest[False]), longest_pursuit_s=sec(longest[True]))
+             longest_action_s=sec(longest[False]), longest_pursuit_s=sec(longest[True]), turns=turns)
 
     lim, bad = LIMITS, []
 
@@ -301,6 +329,14 @@ def report(m):
              "  longest wait without an own attack: " + "; ".join(
                  f"{k} {v['seconds']:.2f} s ({v['start_s']:.2f}–{v['end_s']:.2f} s)" for k, v in m["waits"].items()),
              f"  longest action {m['longest_action_s']:.2f} s; longest pursuit {m['longest_pursuit_s']:.2f} s"]
+    t, r = m["turns"], m["turns"]["resets"]
+    lines.append(f"  turn-taking (reported, no limit): {t['switch_share']:.0%} of {t['changes_inside']} "
+                 f"strike-to-strike changes inside exchanges switch fighter; {t['cut_in']} of {t['replies']} "
+                 f"replies cut in; longest string by one fighter in one exchange {t['longest_string']}; "
+                 f"the opening attacker changes {t['opener_changes']} times in {max(t['openers'] - 1, 0)}")
+    if r["count"]:
+        lines.append(f"  resets between exchanges (pauses left out): {r['count']}, "
+                     f"{r['min_s']:.2f}–{r['max_s']:.2f} s, median {r['median_s']:.2f} s")
     return "\n".join(lines)
 
 

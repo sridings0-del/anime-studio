@@ -51,6 +51,17 @@ Labels must match what happens, or the record is refused:
 
 These are **provisional**. They rest on the director's verdicts and on episode-wide cut rates, not on measured fights from the three shows he named, because no such measurements could be found (below). On 2026-12-31 the director let them stand (README decision 25 in `charizard-vs-dragonite`). Change a value only with a recorded director decision, then rerun every open fight.
 
+## Turn-taking, reported without a limit
+
+When a defender acts in every exchange, the one-sided and handover counts are zero by construction, so they can't see a fight that still trades strike for strike. The independent density review of CvD r2 v2 found exactly that (its finding B2). `flow.py` therefore also reports, under `turns` in `--json`:
+- **Switch share:** of the changes from one attack to the next inside an exchange, the share that switch fighter. Strict alternation is 100%.
+- **Cut-ins:** of the replies (consecutive attacks by different fighters), how many start before the attack they answer ends.
+- **Longest string:** the most attacks one fighter makes in a row inside one exchange.
+- **Resets:** the shortest, median and longest gap between exchanges, leaving out gaps that contain a declared pause.
+- **Opener changes:** how often the fighter who attacks first in an exchange changes from one exchange to the next.
+
+Exchanges here are runs of actions less than 0.25 s apart, so the figures differ slightly from counts by written exchange. For v2 this gives 87% of 93 changes switching fighter, where the review counted 81 of 91 (89%) by written exchange. These measures have no limit yet, because the director hasn't set one. The density reviewer reads them beside the limits.
+
 ## Motion check on drafts
 
 ```

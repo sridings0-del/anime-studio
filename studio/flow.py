@@ -169,8 +169,47 @@ def claims(acts, pauses, fps):
         need(a2 >= b1, k2, "breathers overlap")
 
 
-def measure(record):
-    """Return (metrics, failures). Malformed or unsupported records raise ValueError."""
+def turn_taking(strikes, member, paused, sec):
+    """Turn-taking among time-ordered attacks. `member` maps an action id to its exchange."""
+    pairs = list(zip(strikes, strikes[1:]))
+    inside = [(a, b) for a, b in pairs if member[a["id"]] == member[b["id"]]]
+    replies = [(a, b) for a, b in pairs if a["fighter"] != b["fighter"]]
+    runs = []  # strings: attacks by one fighter in a row inside one exchange
+    for x in strikes:
+        if runs and x["fighter"] == runs[-1][-1]["fighter"] and member[x["id"]] == member[runs[-1][-1]["id"]]:
+            runs[-1].append(x)
+        else:
+            runs.append([x])
+    # A string ends in a cut-in when the other fighter's next attack, in the same exchange, starts before
+    # the string's last attack ends.
+    cut_strings = sum(1 for r, n in zip(runs, runs[1:]) if len(r) >= 3 and member[n[0]["id"]] == member[r[-1]["id"]]
+                      and n[0]["start"] < r[-1]["end"])
+    # A waiting run alternates fighters, each attack starting after the one it answers has ended.
+    # Only a declared pause breaks it; resets between exchanges don't.
+    best, first = (min(1, len(strikes)), 0, 0), 0
+    for i, (a, b) in enumerate(pairs, 1):
+        waiting = (a["fighter"] != b["fighter"] and b["start"] >= a["end"]
+                   and not any(p0 < b["start"] and a["end"] < p1 for p0, p1 in paused))
+        if not waiting:
+            first = i
+        elif i - first + 1 > best[0]:
+            best = (i - first + 1, first, i)
+    n, lo, hi = best
+    wait = dict(strikes=n, first=strikes[lo]["id"] if n else None, last=strikes[hi]["id"] if n else None,
+                start_s=sec(strikes[lo]["start"]) if n else None, end_s=sec(strikes[hi]["end"]) if n else None)
+    return dict(attacks=len(strikes), changes_inside=len(inside),
+                switch_share=round(sum(a["fighter"] != b["fighter"] for a, b in inside) / len(inside), 3)
+                if inside else 0.0,
+                replies=len(replies), cut_in=sum(b["start"] < a["end"] for a, b in replies),
+                longest_string=max((len(r) for r in runs), default=0), cut_strings=cut_strings,
+                waiting_run=wait)
+
+
+def measure(record, clip_s=None):
+    """Return (metrics, failures). Malformed or unsupported records raise ValueError.
+
+    With clip_s, turn-taking is also reported for each clip of that many seconds, by attack start.
+    """
     fps, total, (w0, w1), cast, acts, pauses = parse(record)
     claims(acts, pauses, fps)
 
@@ -226,13 +265,6 @@ def measure(record):
     # Turn-taking inside exchanges (reported only; Fight-Flow.md). A defender acting in every exchange
     # keeps the one-sided and handover counts at zero, so strike-for-strike rhythm needs its own measures.
     strikes = sorted(offence, key=lambda x: (x["start"], x["end"]))
-    pairs = list(zip(strikes, strikes[1:]))
-    inside = [(a, b) for a, b in pairs if member[a["id"]] == member[b["id"]]]
-    replies = [(a, b) for a, b in pairs if a["fighter"] != b["fighter"]]
-    run = best = min(1, len(strikes))
-    for a, b in pairs:  # strings of attacks by one fighter inside one exchange
-        run = run + 1 if a["fighter"] == b["fighter"] and member[a["id"]] == member[b["id"]] else 1
-        best = max(best, run)
     resets = sorted(h["start"] - g["end"] for g, h in zip(groups, groups[1:])
                     if not any(a < h["start"] and g["end"] < b for a, b in paused))
     openers = []
@@ -240,15 +272,22 @@ def measure(record):
         first = next((x for x in strikes if member[x["id"]] == i), None)
         if first is not None:
             openers.append(first["fighter"])
-    turns = dict(changes_inside=len(inside),
-                 switch_share=round(sum(a["fighter"] != b["fighter"] for a, b in inside) / len(inside), 3)
-                 if inside else 0.0,
-                 replies=len(replies), cut_in=sum(b["start"] < a["end"] for a, b in replies),
-                 longest_string=best,
+    turns = dict(turn_taking(strikes, member, paused, sec),
                  resets=dict(count=len(resets), min_s=sec(resets[0]) if resets else None,
                              median_s=sec(resets[len(resets) // 2]) if resets else None,
                              max_s=sec(resets[-1]) if resets else None),
                  openers=len(openers), opener_changes=sum(p != q for p, q in zip(openers, openers[1:])))
+    by_clip = []
+    if clip_s is not None:
+        step = Fraction(str(clip_s)) * fps
+        need(step > 0, "clip", "give a positive clip length in seconds")
+        k = 0
+        while k * step < total:
+            lo, hi = k * step, min((k + 1) * step, total)
+            part = [x for x in strikes if lo <= x["start"] < hi]
+            by_clip.append(dict(clip=k + 1, start_s=sec(lo), end_s=sec(hi),
+                                **turn_taking(part, member, paused, sec)))
+            k += 1
 
     longest = {k: max((x["end"] - x["start"] for x in acts if (x["kind"] == "pursue") == k), default=0)
                for k in (False, True)}
@@ -264,6 +303,8 @@ def measure(record):
              contested=len(contested), one_sided_share=round(len(one_sided) / len(groups), 3),
              contested_share=round(len(contested) / len(groups), 3), handovers=handovers, waits=waits,
              longest_action_s=sec(longest[False]), longest_pursuit_s=sec(longest[True]), turns=turns)
+    if clip_s is not None:
+        m["turns_by_clip"] = by_clip
 
     lim, bad = LIMITS, []
 
@@ -330,23 +371,33 @@ def report(m):
                  f"{k} {v['seconds']:.2f} s ({v['start_s']:.2f}–{v['end_s']:.2f} s)" for k, v in m["waits"].items()),
              f"  longest action {m['longest_action_s']:.2f} s; longest pursuit {m['longest_pursuit_s']:.2f} s"]
     t, r = m["turns"], m["turns"]["resets"]
-    lines.append(f"  turn-taking (reported, no limit): {t['switch_share']:.0%} of {t['changes_inside']} "
-                 f"strike-to-strike changes inside exchanges switch fighter; {t['cut_in']} of {t['replies']} "
-                 f"replies cut in; longest string by one fighter in one exchange {t['longest_string']}; "
+    lines.append(f"  turn-taking (reported, no limit): {turn_line(t)}; "
                  f"the opening attacker changes {t['opener_changes']} times in {max(t['openers'] - 1, 0)}")
     if r["count"]:
         lines.append(f"  resets between exchanges (pauses left out): {r['count']}, "
                      f"{r['min_s']:.2f}–{r['max_s']:.2f} s, median {r['median_s']:.2f} s")
+    for c in m.get("turns_by_clip", []):
+        lines.append(f"  clip {c['clip']} ({c['start_s']:.2f}–{c['end_s']:.2f} s): {turn_line(c)}")
     return "\n".join(lines)
+
+
+def turn_line(t):
+    w = t["waiting_run"]
+    run = f"{w['strikes']} ({w['first']}–{w['last']}, {w['start_s']:.2f}–{w['end_s']:.2f} s)" if w["strikes"] else "0"
+    return (f"{t['switch_share']:.0%} of {t['changes_inside']} strike-to-strike changes inside exchanges switch "
+            f"fighter; {t['cut_in']} of {t['replies']} replies cut in; longest string {t['longest_string']}, "
+            f"{t['cut_strings']} strings of 3 or more end in a cut-in; longest waiting run {run}")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("flow", type=Path)
     parser.add_argument("--json", action="store_true", help="Print the measurements as JSON")
+    parser.add_argument("--clip", type=float, metavar="SECONDS",
+                        help="Also report turn-taking for each clip of this length")
     args = parser.parse_args()
     try:
-        m, bad = measure(read(args.flow))
+        m, bad = measure(read(args.flow), clip_s=args.clip)
     except (OSError, ValueError) as exc:
         print(f"Flow check failed — {exc}", file=sys.stderr)
         return 1

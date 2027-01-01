@@ -216,9 +216,27 @@ class FlowTests(unittest.TestCase):
         m, bad = flow.measure(self.doc)
         self.assertEqual(bad, [])
         t = m["turns"]
-        self.assertEqual((t["longest_string"], t["cut_in"]), (3, 1))
+        self.assertEqual((t["longest_string"], t["cut_in"], t["cut_strings"]), (3, 1, 1))
         self.assertLess(t["switch_share"], 1.0)
         self.assertIn("turn-taking (reported, no limit)", flow.report(m))
+
+    def test_waiting_runs_and_clips(self):
+        # Every reply starts when the strike before it ends, and nothing pauses, so all 16 strikes wait in turn.
+        m = flow.measure(self.doc, clip_s=10)[0]
+        w = m["turns"]["waiting_run"]
+        self.assertEqual((w["strikes"], w["first"], w["last"]), (16, "x0a", "x7c"))
+        clips = m["turns_by_clip"]
+        self.assertEqual([(c["clip"], c["attacks"], c["waiting_run"]["strikes"]) for c in clips], [(1, 9, 9), (2, 7, 7)])
+        self.assertIn("clip 2 (10.00–20.00 s)", flow.report(m))
+        self.assertNotIn("turns_by_clip", flow.measure(self.doc)[0])
+        # A declared pause breaks a waiting run; a cut-in does too.
+        self.drop(3)
+        self.doc["breathers"] = [pause("r1", 165, 215)]
+        self.assertEqual(flow.measure(self.doc)[0]["turns"]["waiting_run"]["strikes"], 8)
+        self.act("x5c").update(start=self.act("x5a")["end"] - 4)
+        self.assertEqual(flow.measure(self.doc)[0]["turns"]["waiting_run"]["strikes"], 6)
+        with self.assertRaisesRegex(ValueError, "clip"):
+            flow.measure(self.doc, clip_s=0)
 
     def test_duplicate_json_key(self):
         with tempfile.TemporaryDirectory() as tmp:

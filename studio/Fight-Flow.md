@@ -60,7 +60,12 @@ When a defender acts in every exchange, the one-sided and handover counts are ze
 - **Resets:** the shortest, median and longest gap between exchanges, leaving out gaps that contain a declared pause.
 - **Opener changes:** how often the fighter who attacks first in an exchange changes from one exchange to the next.
 
+- **Strings ending in a cut-in:** strings of three or more attacks where the other fighter's next attack, in the same exchange, starts before the string's last attack ends.
+- **Waiting run:** the longest stretch of attacks that alternate fighters, each starting after the one it answers has ended. Only a declared pause breaks it; resets between exchanges don't.
+
 Exchanges here are runs of actions less than 0.25 s apart, so the figures differ slightly from counts by written exchange. For v2 this gives 87% of 93 changes switching fighter, where the review counted 81 of 91 (89%) by written exchange. These measures have no limit yet, because the director hasn't set one. The density reviewer reads them beside the limits.
+
+**Read them clip by clip.** A whole-fight average can hide a strike-for-strike half. The re-review of CvD r2 v2.1 found 74% switching overall, but 83% in clip 1 against 56% in clip 4. `flow.py FLOW.json --clip 37.5` adds the same measures for each clip of that length, by attack start. The re-review proposed a test for that plan: in every clip, at least two strings ending in a cut-in and no waiting run over six attacks. It is not a house limit unless the director makes it one.
 
 ## Motion check on drafts
 

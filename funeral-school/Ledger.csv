@@ -1,0 +1,6 @@
+project_id,entry_id,date,kind,credits,unit_id,shot_id,job_id,ref,by,evidence,notes
+funeral-school,b1,2027-01-01,balance,1794.01,,,,,,Higgsfield list_workspaces 2027-01-01 11:31 UTC (workspace ac126adc),Before the Arata style round
+funeral-school,q1,2027-01-01,quote,7.00,arata-style-r1,,,,Kiro,,4 Anime Cast sheets (animation_studio_image 2K) at 1.75 credits each; one estimate_image_cost quote per style
+funeral-school,a1,2027-01-01,approval,7.00,arata-style-r1,,,q1,Sam Ridings,Chat request 2027-01-01: start generating some character sheet options,The request came before the quote; the quote is within it
+funeral-school,s1,2027-01-01,spend,7.00,arata-style-r1,,e7e78ca3-5b47-4b00-918d-38da660f0ef1;88ea2d4b-1414-4845-ae88-8b35a709940c;609dafa3-4d9c-42ef-bd19-85edc590582f;9e99d0b8-cff9-4d0d-8908-c0c9b1e3e534,a1,Kiro,,4 sheets at 1.75 credits each
+funeral-school,b2,2027-01-01,balance,1787.01,,,,,,Higgsfield list_workspaces 2027-01-01 after the 4 jobs completed,

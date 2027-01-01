@@ -2,7 +2,7 @@
 
 Project `funeral-school` · unit `arata-style-r2` · revision r1 · source: the director's requests of 2027-01-01 ("trial other styles of art work for the same character prompt", "trial versions of blue hair"), approved as "run all 11" against quote `q2` (19.25 credits)
 
-**Status: waiting for the director's pick. Nothing is locked.** The director favoured option A of [round 1](../arata-style-r1/NOTES.md) (Dark Sakuga).
+**Status: the director favoured E (Modern TV Anime) on 2027-01-01. Nothing is locked.** Before this round the director had favoured option A of [round 1](../arata-style-r1/NOTES.md) (Dark Sakuga). The hair work continues in [round 3](../arata-hair-r3/NOTES.md) in style E, with no reference image.
 
 ## Where it lives in Higgsfield
 

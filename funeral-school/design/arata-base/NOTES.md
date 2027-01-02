@@ -2,7 +2,7 @@
 
 Project `funeral-school` · unit `arata-base` · revision v1 · source: the director's request of 2027-01-01 ("E1_navy_7032528f is definitely the winner. In base character sheet remove the veins from the glove.")
 
-**Status: the director chose E1 as the base. This v1 sheet is E1 with clean gloves, waiting for the director's review and lock.** The design pack lists it as `draft` ([Design-Pack.csv](../../Design-Pack.csv)).
+**Status: locked by the director on 2027-01-02.** In [Design-Pack.csv](../../Design-Pack.csv) this sheet is the locked `main-look` and `hands` items. The `turnaround` and `face` items stay draft until a side view and a front face close-up are added.
 
 ![Base sheet](arata-base_v1.png)
 
@@ -40,8 +40,8 @@ Checks:
 - Assigned as the image of Arata's look (Element `321a7f24-1b91-4e29-8fb6-a4bc73ff3c12`, asset `ce74c425-2e57-4a66-befd-441151e4a36a`) in project Funeral School `0661a125-88e2-4e34-97d1-b93355773ee0`. Read back: `medias[0]` is this upload, and the asset thumbnail is this sheet. Use this media ID as the image reference for Arata in clips.
 - The look's description now matches the chosen design: navy hair, deep blue eyes, fair skin, navy trousers, black boots, clean gloves at rest, the lantern in his right hand, and the Modern TV Anime style (`higgsfield/modern_tv`).
 
-## Open decisions (director)
+## Decisions
 
-1. Review the sheet and lock it, or ask for changes.
-2. The bible still says "messy jet-black hair" ([03-characters.md](../../03-characters.md), [04-ai-prompts.md](../../04-ai-prompts.md)). Update it to navy?
-3. The studio's character pack also needs a side view in the turnaround and a front face close-up. Both are missing from this sheet. It may also need a Rigor look with the veins, as a separate state.
+- 2027-01-02, director: lock this sheet. Change the bible's hair to navy. Build the side view and the front face close-up.
+- Done 2027-01-02: the Arata prompt in [04-ai-prompts.md](../../04-ai-prompts.md) now has round 3's navy hair wording. [03-characters.md](../../03-characters.md) never described his hair, so it needed no change.
+- Still open: the bible's prompt still gives him "ink-black veins creeping halfway up the fingers", and it doesn't name his other locked traits. A Rigor look with the veins may also be needed as a separate state.

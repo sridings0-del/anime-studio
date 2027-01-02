@@ -18,7 +18,7 @@ Modern high-budget shonen anime background art, sharp ink linework, high-contras
 
 ### Kujo Arata
 ```text
-Anime character sheet, 16-year-old male protagonist, messy jet-black hair, sharp determined eyes, wearing a tailored matte-black double-breasted frock coat with long flaring coattails, crisp white mandarin-collar shirt buttoned to the throat, single silver bud lapel pin. Stark white cotton funeral gloves with ink-black veins creeping halfway up the fingers. Carrying a dented brass hand-lantern on a short chain burning with intense freezing pale-blue fire, blue embers drifting off his coat. Standing in a dark rain-slicked alley, dramatic cold pale-blue rim lighting casting harsh shadows across his face.
+Anime character sheet, 16-year-old male protagonist, messy navy-blue hair, the same rich navy blue from the roots to the tips, with bright blue highlights and deeper navy shadows, sharp determined eyes, wearing a tailored matte-black double-breasted frock coat with long flaring coattails, crisp white mandarin-collar shirt buttoned to the throat, single silver bud lapel pin. Stark white cotton funeral gloves with ink-black veins creeping halfway up the fingers. Carrying a dented brass hand-lantern on a short chain burning with intense freezing pale-blue fire, blue embers drifting off his coat. Standing in a dark rain-slicked alley, dramatic cold pale-blue rim lighting casting harsh shadows across his face. His hair is navy blue throughout.
 ```
 
 ### Tachibana Shion

@@ -638,10 +638,10 @@
       "id": "X8.7",
       "fighter": "Lance's Dragonite",
       "kind": "counter",
-      "start": 913,
+      "start": 909,
       "end": 930,
       "beat": "B6-B7",
-      "what": "backhand swat as he passes (grazes his wing)"
+      "what": "cuts in with a backhand swat of its other arm as he passes (grazes his wing)"
     },
     {
       "id": "X8.8",
@@ -1188,7 +1188,7 @@
       "fighter": "Lance's Dragonite",
       "kind": "evade",
       "start": 1787,
-      "end": 1799,
+      "end": 1794,
       "beat": "B11",
       "what": "hops back out of reach"
     },
@@ -1196,10 +1196,10 @@
       "id": "X13b.5",
       "fighter": "Lance's Dragonite",
       "kind": "counter",
-      "start": 1799,
+      "start": 1794,
       "end": 1816,
       "beat": "B11",
-      "what": "forearm hammer (guarded)"
+      "what": "cuts in with a forearm hammer as the swing passes (guarded)"
     },
     {
       "id": "X13b.6",
@@ -2232,7 +2232,7 @@
       "fighter": "Ash's Charizard",
       "kind": "evade",
       "start": 3236,
-      "end": 3248,
+      "end": 3246,
       "beat": "B19",
       "what": "twists past the stamp"
     },
@@ -2240,17 +2240,17 @@
       "id": "X27.4",
       "fighter": "Ash's Charizard",
       "kind": "counter",
-      "start": 3248,
-      "end": 3265,
+      "start": 3244,
+      "end": 3260,
       "beat": "B19",
-      "what": "Wing Attack across its chest as he clears the trench (lands)"
+      "what": "cuts in with a Wing Attack across its chest as he clears the trench (lands)"
     },
     {
       "id": "X27.5",
       "fighter": "Lance's Dragonite",
       "kind": "evade",
-      "start": 3253,
-      "end": 3265,
+      "start": 3248,
+      "end": 3260,
       "beat": "B19",
       "what": "steps back, too slow"
     },
@@ -2258,8 +2258,8 @@
       "id": "X27.6",
       "fighter": "Lance's Dragonite",
       "kind": "counter",
-      "start": 3265,
-      "end": 3282,
+      "start": 3260,
+      "end": 3277,
       "beat": "B19",
       "what": "tail sweep as he lands (misses)"
     },
@@ -2267,8 +2267,8 @@
       "id": "X27.7",
       "fighter": "Ash's Charizard",
       "kind": "evade",
-      "start": 3268,
-      "end": 3282,
+      "start": 3263,
+      "end": 3277,
       "beat": "B19",
       "what": "hops back out of reach, and they break apart"
     },
@@ -2285,10 +2285,10 @@
       "id": "X28.2",
       "fighter": "Ash's Charizard",
       "kind": "attack",
-      "start": 3340,
+      "start": 3352,
       "end": 3371,
       "beat": "B20",
-      "what": "Fire Blast: cut to him, chest swelling, fire gathering at his jaws, then he fires at the same moment"
+      "what": "Flamethrower: cut to him, chest swelling, flame gathering at his jaws, then he fires at the same moment"
     },
     {
       "id": "X28.3",
@@ -2380,10 +2380,10 @@
     },
     {
       "id": "R5",
-      "start": 3282,
+      "start": 3277,
       "end": 3335,
       "beat": "B19",
-      "purpose": "Both worn down, they turn and face each other with open ground between them, breathing hard",
+      "purpose": "Both worn down, they turn and face each other with open ground between them, breathing hard, Dragonite's right arm hanging",
       "tension": "neither looks away; Dragonite lowers its head and Charizard's tail flame swells"
     }
   ]

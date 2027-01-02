@@ -20,6 +20,8 @@ Header: `schema` (`fight-flow/v2`), `project_id`, `unit_id`, `revision`, `pictur
 
 A `fight-flow/v1` record has no `clips`. It is still measured, and `--clip` reports it in equal clips, but the per-clip rule isn't checked and a combat review refuses it.
 
+**A sustained struggle**, such as a beam clash or a test of strength, is recorded in phases. Each fighter's release is an `attack` from wind-up to release. Then each fighter gets one `clash` for each change in who is winning, and the struggle ends in the winner's `attack` that lands. Every phase is one action inside the 4 s limit. In the combat review's pace counts, the whole struggle is one attempt per fighter. The boards and the draft's observed record must show each change of balance. If they show one frozen lock instead, record one action per fighter, and the check fails. This rule came from the density re-review of CvD r2 v2.3 (its finding N6).
+
 Each **action** has `id`, `fighter`, `kind`, `start` and `end` (frames, end exclusive), `beat` and `what`. An action runs from its first visible wind-up to its follow-through. Kinds:
 - **Offence:** `attack`, `counter`, `clash`, `feint`, `grapple`.
 - **Defence:** `block`, `parry`, `evade`.

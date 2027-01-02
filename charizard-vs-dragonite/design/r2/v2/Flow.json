@@ -1,9 +1,9 @@
 {
-  "schema": "fight-flow/v1",
+  "schema": "fight-flow/v2",
   "project_id": "charizard-vs-dragonite",
   "unit_id": "battle",
   "revision": "r2",
-  "picture_id": "r2-plan-v2.2",
+  "picture_id": "r2-plan-v2.3",
   "basis": "planned",
   "fps": "24",
   "total_frames": 3600,
@@ -13,8 +13,14 @@
   ],
   "window": {
     "start": 90,
-    "end": 3414
+    "end": 3474
   },
+  "clips": [
+    0,
+    900,
+    1800,
+    2700
+  ],
   "actions": [
     {
       "id": "X1.1",
@@ -2208,81 +2214,135 @@
       "fighter": "Ash's Charizard",
       "kind": "pursue",
       "start": 3229,
-      "end": 3246,
-      "beat": "B18",
-      "what": "claws up the trench wall"
+      "end": 3244,
+      "beat": "B19",
+      "what": "beats his wings and bursts up out of the trench while it is reared back"
     },
     {
       "id": "X27.2",
       "fighter": "Lance's Dragonite",
       "kind": "attack",
-      "start": 3236,
-      "end": 3253,
-      "beat": "B18",
-      "what": "tail swipe knocks him back down (lands)"
+      "start": 3234,
+      "end": 3248,
+      "beat": "B19",
+      "what": "stamps at him as he comes over the edge (misses)"
     },
     {
       "id": "X27.3",
       "fighter": "Ash's Charizard",
-      "kind": "counter",
-      "start": 3251,
-      "end": 3265,
-      "beat": "B18",
-      "what": "Slash at the tail (grazes)"
+      "kind": "evade",
+      "start": 3236,
+      "end": 3248,
+      "beat": "B19",
+      "what": "twists past the stamp"
     },
     {
       "id": "X27.4",
-      "fighter": "Lance's Dragonite",
+      "fighter": "Ash's Charizard",
       "kind": "counter",
-      "start": 3265,
-      "end": 3280,
-      "beat": "B18",
-      "what": "stamp at the trench's edge (misses)"
+      "start": 3248,
+      "end": 3265,
+      "beat": "B19",
+      "what": "Wing Attack across its chest as he clears the trench (lands)"
     },
     {
       "id": "X27.5",
+      "fighter": "Lance's Dragonite",
+      "kind": "evade",
+      "start": 3253,
+      "end": 3265,
+      "beat": "B19",
+      "what": "steps back, too slow"
+    },
+    {
+      "id": "X27.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "counter",
+      "start": 3265,
+      "end": 3282,
+      "beat": "B19",
+      "what": "tail sweep as he lands (misses)"
+    },
+    {
+      "id": "X27.7",
       "fighter": "Ash's Charizard",
       "kind": "evade",
       "start": 3268,
-      "end": 3280,
-      "beat": "B18",
-      "what": "drops flat"
+      "end": 3282,
+      "beat": "B19",
+      "what": "hops back out of reach, and they break apart"
     },
     {
       "id": "X28.1",
       "fighter": "Lance's Dragonite",
       "kind": "attack",
-      "start": 3284,
-      "end": 3352,
-      "beat": "B19-B20",
-      "what": "rears at the trench's edge; light gathers, closer than ever; the held Hyper Beam fires point-blank down into the trench (grazes him)"
+      "start": 3335,
+      "end": 3371,
+      "beat": "B20",
+      "what": "Hyper Beam: antennae twitching, light gathers at its mouth, then the beam fires"
     },
     {
       "id": "X28.2",
       "fighter": "Ash's Charizard",
-      "kind": "evade",
-      "start": 3323,
-      "end": 3344,
-      "beat": "B19-B20",
-      "what": "launches up out of the trench through the beam's edge"
+      "kind": "attack",
+      "start": 3340,
+      "end": 3371,
+      "beat": "B20",
+      "what": "Fire Blast: cut to him, chest swelling, fire gathering at his jaws, then he fires at the same moment"
     },
     {
       "id": "X28.3",
-      "fighter": "Ash's Charizard",
-      "kind": "pursue",
-      "start": 3352,
-      "end": 3383,
-      "beat": "B19-B20",
-      "what": "spins round above it while it hangs frozen"
+      "fighter": "Lance's Dragonite",
+      "kind": "clash",
+      "start": 3371,
+      "end": 3404,
+      "beat": "B20",
+      "what": "the beam meets the fire in the middle: a stalemate, then it leans into the beam and the collision point slides towards Charizard"
     },
     {
       "id": "X28.4",
       "fighter": "Ash's Charizard",
+      "kind": "clash",
+      "start": 3371,
+      "end": 3404,
+      "beat": "B20",
+      "what": "the fire meets the beam; he gives ground, then digs in"
+    },
+    {
+      "id": "X28.5",
+      "fighter": "Ash's Charizard",
+      "kind": "clash",
+      "start": 3404,
+      "end": 3433,
+      "beat": "B20",
+      "what": "he pushes back, and the collision point slides back past the middle"
+    },
+    {
+      "id": "X28.6",
+      "fighter": "Lance's Dragonite",
+      "kind": "clash",
+      "start": 3404,
+      "end": 3433,
+      "beat": "B20",
+      "what": "the beam holds, then flickers"
+    },
+    {
+      "id": "X28.7",
+      "fighter": "Ash's Charizard",
       "kind": "attack",
-      "start": 3383,
-      "end": 3414,
-      "beat": "B19-B20",
-      "what": "Dragon Tail on its chest (lands)"
+      "start": 3433,
+      "end": 3474,
+      "beat": "B20",
+      "what": "his fire slowly forces the beam back until it reaches Dragonite (lands)"
+    },
+    {
+      "id": "X28.8",
+      "fighter": "Lance's Dragonite",
+      "kind": "clash",
+      "start": 3433,
+      "end": 3460,
+      "beat": "B20",
+      "what": "strains to hold the beam as it is forced back"
     }
   ],
   "breathers": [
@@ -2317,6 +2377,14 @@
       "beat": "B16",
       "purpose": "Dragonite hits the ground and gets up holding its right arm: the first blow it can't shrug off, and the balance tips",
       "tension": "it glares at him over the tucked arm, and his flame burns higher"
+    },
+    {
+      "id": "R5",
+      "start": 3282,
+      "end": 3335,
+      "beat": "B19",
+      "purpose": "Both worn down, they turn and face each other with open ground between them, breathing hard",
+      "tension": "neither looks away; Dragonite lowers its head and Charizard's tail flame swells"
     }
   ]
 }

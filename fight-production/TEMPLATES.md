@@ -224,7 +224,9 @@ Time the fight as exchanges, not turns. An exchange is a run of actions in which
 | X1 | | | | A attacks: … (guarded); B parries: …; B counters: … (lands); A evades: … | |
 | R1 | | | **Pause:** | Purpose. *Holds because* … | — |
 
-Kinds are `attack`, `counter`, `clash`, `feint`, `grapple`, `block`, `parry`, `evade` and `pursue`. Taking a hit, getting up, roaring, staring and landing are not actions. Write the same timings as a `fight-flow/v1` record and run [`studio/flow.py`](../studio/Fight-Flow.md) before the combat review. Charizard vs Dragonite's [r2 v2 plan](../charizard-vs-dragonite/design/r2/v2/Beat-Plan.md) is a worked example.
+Kinds are `attack`, `counter`, `clash`, `feint`, `grapple`, `block`, `parry`, `evade` and `pursue`. Taking a hit, getting up, roaring, staring and landing are not actions. Write the same timings and the clip plan as a `fight-flow/v2` record and run [`studio/flow.py`](../studio/Fight-Flow.md) before the combat review. Charizard vs Dragonite's [r2 exchange plan](../charizard-vs-dragonite/design/r2/v2/Beat-Plan.md) is a worked example.
+
+In every clip, let one fighter string three or more strikes at least twice while the other only defends, and end each string with the other's counter cutting in mid-strike. Never let more than six strikes in a row wait their turn. This is a house rule (README decision 27 in `charizard-vs-dragonite`).
 
 Check each exchange before timing the next:
 - Does the defender do something, or only receive?

@@ -16,9 +16,13 @@ import test_flow
 
 
 def flow_for(brief, **change):
-    doc = test_flow.passing(brief["project_id"], brief["unit_id"], brief["revision"], tuple(brief["subjects"]))
+    doc = test_flow.passing_v2(brief["project_id"], brief["unit_id"], brief["revision"], tuple(brief["subjects"]))
     doc.update(change)
     return doc
+
+
+def slow_for(brief):
+    return test_flow.drop_exchange(flow_for(brief), 3)
 
 
 def write(path, data):
@@ -172,9 +176,7 @@ class CombatTests(unittest.TestCase):
             plan.write_text("different movement")
             call("check", "--text", "flow.json", "--text", "plan.md", "--verify", "with-plan.json", ok=False)
             call("check", "--text", "flow.json", "--verify", "with-plan.json", ok=False)
-            slow = flow_for(self.brief)
-            slow["actions"] = slow["actions"][:12] + slow["actions"][16:]
-            put("flow.json", slow)
+            put("flow.json", slow_for(self.brief))
             self.assertIn("Flow check failed", call("check", "--text", "flow.json", "--verify", "board.json",
                                                     ok=False))
             put("flow.json", flow_for(self.brief))
@@ -196,10 +198,15 @@ class CombatTests(unittest.TestCase):
         other = write(self.tmp / "other.json", flow_for(self.brief, revision="r9"))
         with self.assertRaisesRegex(ValueError, "different project"):
             self.output(self.record, texts=[other])
-        slow = flow_for(self.brief)
-        slow["actions"] = slow["actions"][:12] + slow["actions"][16:]
         with self.assertRaisesRegex(ValueError, "undeclared gap"):
-            self.output(self.record, texts=[write(self.tmp / "slow.json", slow)])
+            self.output(self.record, texts=[write(self.tmp / "slow.json", slow_for(self.brief))])
+        old = test_flow.passing(self.brief["project_id"], self.brief["unit_id"], self.brief["revision"],
+                                tuple(self.brief["subjects"]))
+        with self.assertRaisesRegex(ValueError, "Attach exactly one"):
+            self.output(self.record, texts=[write(self.tmp / "old.json", old)])
+        turns = dict(old, schema=test_flow.flow.SCHEMA, clips=[0, 240])
+        with self.assertRaisesRegex(ValueError, "wait their turn"):
+            self.output(self.record, texts=[write(self.tmp / "turns.json", turns)])
         notes = self.tmp / "cards.json"
         notes.write_text('{"schema": "other"}')
         self.assertEqual(self.output(self.record, texts=[self.flow, notes])["source_step"], combat.STAGE)

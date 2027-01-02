@@ -1,21 +1,24 @@
 # Fight flow check
 
-`flow.py` measures dead time and turn-taking in one fight's timed action list and fails it over the house limits. From `combat-design/v2`, a combat review can't release storyboards unless exactly one passing `fight-flow/v1` record is attached with `--text` (README decision 24 in `charizard-vs-dragonite`). Older `combat-design/v1` reviews can still be verified but not released again.
+`flow.py` measures dead time and turn-taking in one fight's timed action list and fails it over the house limits. From `combat-design/v2`, a combat review can't release storyboards unless exactly one passing `fight-flow/v2` record, with its clip plan, is attached with `--text` (README decisions 24 and 27 in `charizard-vs-dragonite`). Older `combat-design/v1` reviews can still be verified but not released again.
 
 It exists because the Charizard vs Dragonite r2 drafts passed every check and the director still found "a tremendous amount of dead time" and a "your turn, my turn" rhythm (Workflow-Findings 45). The old review recorded attack counts but had no limit that could fail.
 
 ## Run it
 
 ```
-python -B studio/flow.py PATH/Flow.json          # report, then PASS or the failures
-python -B studio/flow.py PATH/Flow.json --json   # the same measurements as JSON
+python -B studio/flow.py PATH/Flow.json              # report, then PASS or the failures
+python -B studio/flow.py PATH/Flow.json --json       # the same measurements as JSON
+python -B studio/flow.py PATH/OLD.json --clip 37.5   # a fight-flow/v1 record, reported in 37.5 s clips
 ```
 
 Run it on the timed plan before the combat review, on the boards' timing before quoting, and on an observed record of each draft (`basis: observed`, timed from the picture) before any 1080p decision.
 
 ## The record
 
-Header: `schema` (`fight-flow/v1`), `project_id`, `unit_id`, `revision`, `picture_id`, `basis` (`planned` or `observed`), `fps` as text, `total_frames`, `fighters` (the brief's subjects, in order) and `window` (`start` and `end` frames of the fight itself; the picture before it is the opening and after it the aftermath).
+Header: `schema` (`fight-flow/v2`), `project_id`, `unit_id`, `revision`, `picture_id`, `basis` (`planned` or `observed`), `fps` as text, `total_frames`, `fighters` (the brief's subjects, in order), `window` (`start` and `end` frames of the fight itself; the picture before it is the opening and after it the aftermath) and `clips`: each clip's first frame, starting at 0, such as `[0, 900, 1800, 2700]` for four 37.5 s clips at 24 fps. When the clip plan changes, change the record and rerun the check.
+
+A `fight-flow/v1` record has no `clips`. It is still measured, and `--clip` reports it in equal clips, but the per-clip rule isn't checked and a combat review refuses it.
 
 Each **action** has `id`, `fighter`, `kind`, `start` and `end` (frames, end exclusive), `beat` and `what`. An action runs from its first visible wind-up to its follow-through. Kinds:
 - **Offence:** `attack`, `counter`, `clash`, `feint`, `grapple`.
@@ -48,24 +51,25 @@ Labels must match what happens, or the record is refused:
 | One-sided exchanges that hand over to the other side | ≤ 2 | The exact "your turn, my turn" pattern. |
 | A fighter's longest wait without an own attack, breathers removed | ≤ 10.0 s | CvD r2 had Charizard wait 37.8 s on this measure. |
 | Longest single action; longest pursuit | ≤ 4.0 s; ≤ 3.0 s | One long action can't cover a gap. |
+| In every clip that overlaps the fight window: strings of three or more attacks by one fighter that end in the other's mid-strike cut-in | at least 2 | Proposed by the density re-review of CvD r2 v2.1 and made a house rule by the director (README decision 27). A whole-fight average hid a strike-for-strike first half. |
+| In every such clip: the longest run of attacks that wait their turn | ≤ 6 | The same decision. The v2.1 first clip had a run of 11. |
 
 These are **provisional**. They rest on the director's verdicts and on episode-wide cut rates, not on measured fights from the three shows he named, because no such measurements could be found (below). On 2026-12-31 the director let them stand (README decision 25 in `charizard-vs-dragonite`). Change a value only with a recorded director decision, then rerun every open fight.
 
-## Turn-taking, reported without a limit
+## Turn-taking
 
-When a defender acts in every exchange, the one-sided and handover counts are zero by construction, so they can't see a fight that still trades strike for strike. The independent density review of CvD r2 v2 found exactly that (its finding B2). `flow.py` therefore also reports, under `turns` in `--json`:
-- **Switch share:** of the changes from one attack to the next inside an exchange, the share that switch fighter. Strict alternation is 100%.
-- **Cut-ins:** of the replies (consecutive attacks by different fighters), how many start before the attack they answer ends.
-- **Longest string:** the most attacks one fighter makes in a row inside one exchange.
-- **Resets:** the shortest, median and longest gap between exchanges, leaving out gaps that contain a declared pause.
-- **Opener changes:** how often the fighter who attacks first in an exchange changes from one exchange to the next.
+When a defender acts in every exchange, the one-sided and handover counts are zero by construction, so they can't see a fight that still trades strike for strike. The independent density review of CvD r2 v2 found exactly that (its finding B2). `flow.py` therefore also measures turn-taking, under `turns` in `--json`:
+- **Switch share:** of the changes from one attack to the next inside an exchange, the share that switch fighter. Strict alternation is 100%. Reported only.
+- **Cut-ins:** of the replies (consecutive attacks by different fighters), how many start before the attack they answer ends. Reported only.
+- **Longest string:** the most attacks one fighter makes in a row inside one exchange. Reported only.
+- **Strings ending in a cut-in:** strings of three or more attacks where the other fighter's next attack, in the same exchange, starts before the string's last attack ends. Limited per clip.
+- **Waiting run:** the longest stretch of attacks that alternate fighters, each starting after the one it answers has ended. Only a declared pause breaks it; resets between exchanges don't. Limited per clip.
+- **Resets:** the shortest, median and longest gap between exchanges, leaving out gaps that contain a declared pause. Reported only.
+- **Opener changes:** how often the fighter who attacks first in an exchange changes from one exchange to the next. Reported only.
 
-- **Strings ending in a cut-in:** strings of three or more attacks where the other fighter's next attack, in the same exchange, starts before the string's last attack ends.
-- **Waiting run:** the longest stretch of attacks that alternate fighters, each starting after the one it answers has ended. Only a declared pause breaks it; resets between exchanges don't.
+Exchanges here are runs of actions less than 0.25 s apart, so the figures differ slightly from counts by written exchange. For v2 this gives 87% of 93 changes switching fighter, where the review counted 81 of 91 (89%) by written exchange. The density reviewer reads the reported measures beside the limits.
 
-Exchanges here are runs of actions less than 0.25 s apart, so the figures differ slightly from counts by written exchange. For v2 this gives 87% of 93 changes switching fighter, where the review counted 81 of 91 (89%) by written exchange. These measures have no limit yet, because the director hasn't set one. The density reviewer reads them beside the limits.
-
-**Read them clip by clip.** A whole-fight average can hide a strike-for-strike half. The re-review of CvD r2 v2.1 found 74% switching overall, but 83% in clip 1 against 56% in clip 4. `flow.py FLOW.json --clip 37.5` adds the same measures for each clip of that length, by attack start. The re-review proposed a test for that plan: in every clip, at least two strings ending in a cut-in and no waiting run over six attacks. It is not a house limit unless the director makes it one.
+**Clip by clip.** A whole-fight average can hide a strike-for-strike half. The re-review of CvD r2 v2.1 found 74% switching overall, but 83% in clip 1 against 56% in clip 4. It proposed a test, and on 2027-01-01 the director made it a house rule for every fight (README decision 27 in `charizard-vs-dragonite`): in every clip that overlaps the fight window, at least two strings ending in a cut-in and no waiting run over six attacks. Each clip counts the attacks that start in it. A clip that is mostly opening or aftermath can fail this on little fight time; if that happens, move the clip join or ask the director, rather than padding the clip with strikes.
 
 ## Motion check on drafts
 

@@ -39,7 +39,7 @@ def video(path, still=(), flash=(), frames=288, fps=24):
 
 
 def record(frames=288, fps="24", pauses=()):
-    return dict(schema=flow.SCHEMA, project_id="p", unit_id="u", revision="r1", picture_id="test-cut",
+    return dict(schema=flow.LEGACY, project_id="p", unit_id="u", revision="r1", picture_id="test-cut",
                 basis="observed", fps=fps, total_frames=frames, fighters=["a", "b"],
                 window=dict(start=24, end=frames - 24),
                 actions=[dict(id="x1", fighter="a", kind="attack", start=24, end=40, beat="B1", what="swing"),

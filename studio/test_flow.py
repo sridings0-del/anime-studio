@@ -14,7 +14,8 @@ HERE = Path(__file__).resolve().parent
 
 
 def passing(project="p", unit="u", revision="r1", fighters=("a", "b")):
-    """Eight contested exchanges of 36 frames, 14 frames apart, at 24 fps."""
+    """A fight-flow/v1 record: eight contested exchanges of 36 frames, 14 frames apart, at 24 fps.
+    Strikes alternate and wait their turn, which only a clip plan can catch."""
     a, b = fighters
     acts = []
     for k in range(8):
@@ -23,9 +24,34 @@ def passing(project="p", unit="u", revision="r1", fighters=("a", "b")):
                  dict(id=f"x{k}b", fighter=b, kind="block", start=t + 8, end=t + 20, beat="B1", what="guard"),
                  dict(id=f"x{k}c", fighter=b, kind="counter", start=t + 20, end=t + 36, beat="B1", what="reply"),
                  dict(id=f"x{k}d", fighter=a, kind="evade", start=t + 24, end=t + 36, beat="B1", what="duck")]
-    return dict(schema=flow.SCHEMA, project_id=project, unit_id=unit, revision=revision,
+    return dict(schema=flow.LEGACY, project_id=project, unit_id=unit, revision=revision,
                 picture_id="test-plan", basis="planned", fps="24", total_frames=480,
                 fighters=list(fighters), window=dict(start=24, end=420), actions=acts, breathers=[])
+
+
+def passing_v2(project="p", unit="u", revision="r1", fighters=("a", "b")):
+    """A fight-flow/v2 record in two 10 s clips: in each of eight exchanges, a strikes three times while
+    b evades, then b cuts in during the third strike."""
+    a, b = fighters
+    acts = []
+    for k in range(8):
+        t = 24 + 50 * k
+        acts += [dict(id=f"s{k}a", fighter=a, kind="attack", start=t, end=t + 6, beat="B1", what="one"),
+                 dict(id=f"s{k}b", fighter=b, kind="evade", start=t + 1, end=t + 6, beat="B1", what="sway"),
+                 dict(id=f"s{k}c", fighter=a, kind="attack", start=t + 7, end=t + 13, beat="B1", what="two"),
+                 dict(id=f"s{k}d", fighter=b, kind="evade", start=t + 8, end=t + 13, beat="B1", what="step"),
+                 dict(id=f"s{k}e", fighter=a, kind="attack", start=t + 14, end=t + 20, beat="B1", what="three"),
+                 dict(id=f"s{k}f", fighter=b, kind="counter", start=t + 17, end=t + 33, beat="B1", what="cuts in"),
+                 dict(id=f"s{k}g", fighter=a, kind="evade", start=t + 24, end=t + 33, beat="B1", what="duck")]
+    return dict(schema=flow.SCHEMA, project_id=project, unit_id=unit, revision=revision,
+                picture_id="test-plan", basis="planned", fps="24", total_frames=480,
+                fighters=list(fighters), window=dict(start=24, end=420), clips=[0, 240],
+                actions=acts, breathers=[])
+
+
+def drop_exchange(doc, k):
+    doc["actions"] = [x for x in doc["actions"] if x["id"][1:-1] != str(k)]
+    return doc
 
 
 def pause(key, start, end):
@@ -55,8 +81,7 @@ class FlowTests(unittest.TestCase):
         self.assertEqual((m["attacks"], m["exchanges"], m["contested"], m["one_sided"]), (16, 8, 8, 0))
         self.assertEqual(m["dead_s"], 0)
         self.assertEqual(m["waits"]["a"]["seconds"], round(30 / 24, 3))
-        self.assertEqual(flow.verify(self.doc, dict(project_id="p", unit_id="u", revision="r1",
-                                                    subjects=["a", "b"]))["attacks"], 16)
+        self.assertEqual(m["clip_rule"], "not checked: no clip plan")
 
     def test_short_resets_are_not_dead_time(self):
         m = flow.measure(self.doc)[0]
@@ -192,12 +217,53 @@ class FlowTests(unittest.TestCase):
 
     def test_brief_must_match(self):
         brief = dict(project_id="p", unit_id="u", revision="r1", subjects=["a", "b"])
+        doc = passing_v2()
+        self.assertEqual(flow.verify(doc, brief)["attacks"], 32)
         for key, value in (("revision", "r2"), ("subjects", ["b", "a"])):
             with self.subTest(key=key), self.assertRaisesRegex(ValueError, "differ"):
-                flow.verify(self.doc, {**brief, key: value})
-        self.drop(3)
+                flow.verify(doc, {**brief, key: value})
         with self.assertRaisesRegex(ValueError, "Flow check failed"):
+            flow.verify(drop_exchange(doc, 3), brief)
+        with self.assertRaisesRegex(ValueError, "clip plan"):
             flow.verify(self.doc, brief)
+
+    def test_clip_plan_passes_the_clip_rule(self):
+        m, bad = flow.measure(passing_v2())
+        self.assertEqual(bad, [])
+        self.assertEqual(m["clip_rule"], "checked")
+        clips = m["turns_by_clip"]
+        self.assertEqual([(c["clip"], c["cut_strings"], c["waiting_run"]["strikes"]) for c in clips],
+                         [(1, 4, 2), (2, 3, 2)])
+        self.assertEqual(m["turns"]["switch_share"], round(1 / 3, 3))
+
+    def test_turn_taking_fails_the_clip_rule(self):
+        doc = dict(self.doc, schema=flow.SCHEMA, clips=[0, 240])
+        text = " / ".join(flow.measure(doc)[1])
+        self.assertIn("clip 1 (0.00–10.00 s): 0 strings of 3 or more ending in a cut-in (at least 2)", text)
+        self.assertIn("clip 1 (0.00–10.00 s): 9 attacks wait their turn in a row, x0a–x4a (limit 6)", text)
+        self.assertIn("clip 2", text)
+
+    def test_clips_outside_the_fight_are_not_checked(self):
+        doc = passing_v2()
+        doc["clips"] = [0, 240, 430]
+        m, bad = flow.measure(doc)
+        self.assertEqual(bad, [])
+        self.assertFalse(m["turns_by_clip"][2]["in_fight"])
+
+    def test_clip_plan_is_checked(self):
+        for clips in ([], [24, 240], [0, 240, 240], [0, 480], [0, 240.0], "0"):
+            doc = passing_v2()
+            doc["clips"] = clips
+            with self.subTest(clips=clips), self.assertRaisesRegex(ValueError, "clips"):
+                flow.measure(doc)
+        with self.assertRaisesRegex(ValueError, "own clip plan"):
+            flow.measure(passing_v2(), clip_s=10)
+        doc = passing_v2()
+        del doc["clips"]
+        with self.assertRaisesRegex(ValueError, "missing or extra"):
+            flow.measure(doc)
+        with self.assertRaisesRegex(ValueError, "missing or extra"):
+            flow.measure(dict(self.doc, clips=[0]))
 
     def test_turn_taking_is_reported(self):
         t = flow.measure(self.doc)[0]["turns"]
@@ -255,9 +321,14 @@ class FlowTests(unittest.TestCase):
                                       capture_output=True, text=True, env=dict(os.environ))
             ok = run()
             self.assertEqual(ok.returncode, 0, ok.stderr)
-            self.assertIn("PASS", ok.stdout)
+            self.assertIn("PASS on the whole-fight limits only", ok.stdout)
             self.assertEqual(json.loads(run("--json").stdout)["failures"], [])
-            self.drop(3)
+            self.doc = passing_v2()
+            ok = run()
+            self.assertEqual(ok.returncode, 0, ok.stderr)
+            self.assertIn("PASS within the provisional house limits", ok.stdout)
+            self.assertIn("clip 2 (10.00–20.00 s)", ok.stdout)
+            drop_exchange(self.doc, 3)
             bad = run()
             self.assertEqual(bad.returncode, 1)
             self.assertIn("Flow check failed", bad.stderr)

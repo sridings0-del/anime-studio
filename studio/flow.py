@@ -1,6 +1,6 @@
 """Measure dead time and turn-taking in one fight's timed action list, and fail it over the house limits.
 
-Usage: python -B flow.py FLOW.json [--json]. Reads one record. No writes or network.
+Usage: python -B flow.py FLOW.json [--json] [--clip SECONDS]. Reads one record. No writes or network.
 Fight-Flow.md describes the record, the limits and where each limit comes from.
 """
 import argparse
@@ -9,10 +9,12 @@ import json
 from pathlib import Path
 import sys
 
-SCHEMA = "fight-flow/v1"
+SCHEMA = "fight-flow/v2"    # carries the clip plan, so the per-clip house rule can be checked
+LEGACY = "fight-flow/v1"    # no clip plan: measured, but it can't pass a combat review
 IDENTITY = ("project_id", "unit_id", "revision")
-HEADER = ("schema", *IDENTITY, "picture_id", "basis", "fps", "total_frames", "fighters",
-          "window", "actions", "breathers")
+HEADER_V1 = ("schema", *IDENTITY, "picture_id", "basis", "fps", "total_frames", "fighters",
+             "window", "actions", "breathers")
+HEADER = (*HEADER_V1, "clips")
 ACTION = ("id", "fighter", "kind", "start", "end", "beat", "what")
 BREATHER = ("id", "start", "end", "beat", "purpose", "tension")
 OFFENCE = {"attack", "counter", "clash", "feint", "grapple"}
@@ -24,7 +26,10 @@ EMPTY = {"unknown", "pending", "tbd", "todo", "untested", "?", "-", "n/a", "none
 # with a recorded director decision, then rerun every open fight.
 LIMITS = dict(opening_s=4.0, aftermath_s=8.0, gap_s=2.0, dead_share=0.05, held_s=4.0,
               breather_share=0.15, attack_rate=0.4, one_sided_share=0.4, contested_share=0.4,
-              handovers=2, wait_s=10.0, action_s=4.0, pursue_s=3.0)
+              handovers=2, wait_s=10.0, action_s=4.0, pursue_s=3.0,
+              # Per clip (README decision 27 in charizard-vs-dragonite): strings of 3+ ending in a cut-in,
+              # and the longest run of attacks that wait their turn.
+              cut_strings=2, waiting_run=6)
 QUIET_S = Fraction(1)       # a stretch with no action longer than this is quiet (or dead) time
 JOIN_S = Fraction(1, 4)     # actions this close together belong to one exchange
 REPLY_S = Fraction(1, 2)    # a counter starts within this time of the action it answers ending
@@ -89,8 +94,9 @@ def holes(lo, hi, merged):
 
 
 def parse(record):
-    fields(record, HEADER, "flow")
-    need(record["schema"] == SCHEMA, "schema", "expected " + SCHEMA)
+    need(isinstance(record, dict) and record.get("schema") in (SCHEMA, LEGACY), "schema",
+         f"expected {SCHEMA} (or {LEGACY})")
+    fields(record, HEADER if record["schema"] == SCHEMA else HEADER_V1, "flow")
     for key in (*IDENTITY, "picture_id"):
         label(record[key], key)
     need(record["basis"] in ("planned", "observed"), "basis", "choose planned or observed")
@@ -101,6 +107,11 @@ def parse(record):
         raise ValueError("fps — invalid frame rate") from exc
     total = record["total_frames"]
     need(fps > 0 and type(total) is int and total > 0, "flow", "invalid timebase")
+    if record["schema"] == SCHEMA:
+        clips = record["clips"]
+        need(isinstance(clips, list) and clips and all(type(c) is int for c in clips) and clips[0] == 0
+             and all(a < b for a, b in zip(clips, clips[1:])) and clips[-1] < total, "clips",
+             "list each clip's first frame, starting at 0, in order, inside the picture")
     cast = record["fighters"]
     need(isinstance(cast, list) and len(cast) >= 2 and len(set(map(str, cast))) == len(cast),
          "fighters", "list two or more different fighters")
@@ -208,10 +219,14 @@ def turn_taking(strikes, member, paused, sec):
 def measure(record, clip_s=None):
     """Return (metrics, failures). Malformed or unsupported records raise ValueError.
 
-    With clip_s, turn-taking is also reported for each clip of that many seconds, by attack start.
+    A fight-flow/v2 record's own clip plan sets the clips, and each clip that overlaps the fight window
+    must pass the per-clip limits. For a fight-flow/v1 record, clip_s reports clips of that many seconds,
+    by attack start, without limits.
     """
     fps, total, (w0, w1), cast, acts, pauses = parse(record)
     claims(acts, pauses, fps)
+    planned = record["schema"] == SCHEMA
+    need(not (planned and clip_s is not None), "clip", "this record has its own clip plan")
 
     def sec(n):
         return round(float(Fraction(n) / fps), 3)
@@ -277,17 +292,21 @@ def measure(record, clip_s=None):
                              median_s=sec(resets[len(resets) // 2]) if resets else None,
                              max_s=sec(resets[-1]) if resets else None),
                  openers=len(openers), opener_changes=sum(p != q for p, q in zip(openers, openers[1:])))
-    by_clip = []
-    if clip_s is not None:
+    bounds = []
+    if planned:
+        bounds = list(zip(record["clips"], [*record["clips"][1:], total]))
+    elif clip_s is not None:
         step = Fraction(str(clip_s)) * fps
         need(step > 0, "clip", "give a positive clip length in seconds")
         k = 0
         while k * step < total:
-            lo, hi = k * step, min((k + 1) * step, total)
-            part = [x for x in strikes if lo <= x["start"] < hi]
-            by_clip.append(dict(clip=k + 1, start_s=sec(lo), end_s=sec(hi),
-                                **turn_taking(part, member, paused, sec)))
+            bounds.append((k * step, min((k + 1) * step, total)))
             k += 1
+    by_clip = []
+    for k, (lo, hi) in enumerate(bounds, 1):
+        part = [x for x in strikes if lo <= x["start"] < hi]
+        by_clip.append(dict(clip=k, start_s=sec(lo), end_s=sec(hi), in_fight=lo < w1 and w0 < hi,
+                            **turn_taking(part, member, paused, sec)))
 
     longest = {k: max((x["end"] - x["start"] for x in acts if (x["kind"] == "pursue") == k), default=0)
                for k in (False, True)}
@@ -303,8 +322,9 @@ def measure(record, clip_s=None):
              contested=len(contested), one_sided_share=round(len(one_sided) / len(groups), 3),
              contested_share=round(len(contested) / len(groups), 3), handovers=handovers, waits=waits,
              longest_action_s=sec(longest[False]), longest_pursuit_s=sec(longest[True]), turns=turns)
-    if clip_s is not None:
+    if bounds:
         m["turns_by_clip"] = by_clip
+    m["clip_rule"] = "checked" if planned else "not checked: no clip plan"
 
     lim, bad = LIMITS, []
 
@@ -339,11 +359,25 @@ def measure(record, clip_s=None):
           f"one action lasts {m['longest_action_s']:.2f} s (limit {lim['action_s']} s)")
     check(m["longest_pursuit_s"] <= lim["pursue_s"],
           f"one pursuit lasts {m['longest_pursuit_s']:.2f} s (limit {lim['pursue_s']} s)")
+    if planned:
+        for c in by_clip:
+            if not c["in_fight"]:
+                continue
+            where = f"clip {c['clip']} ({c['start_s']:.2f}–{c['end_s']:.2f} s)"
+            check(c["cut_strings"] >= lim["cut_strings"],
+                  f"{where}: {c['cut_strings']} strings of 3 or more ending in a cut-in "
+                  f"(at least {lim['cut_strings']})")
+            w = c["waiting_run"]
+            check(w["strikes"] <= lim["waiting_run"],
+                  f"{where}: {w['strikes']} attacks wait their turn in a row, {w['first']}–{w['last']} "
+                  f"(limit {lim['waiting_run']})")
     return m, bad
 
 
 def verify(record, brief=None):
-    """Raise ValueError unless the record matches the brief and passes every limit."""
+    """Raise ValueError unless the record has a clip plan, matches the brief and passes every limit."""
+    need(isinstance(record, dict) and record.get("schema") == SCHEMA, "flow",
+         f"use a {SCHEMA} record with the clip plan, so the per-clip rule is checked")
     m, bad = measure(record)
     if brief is not None:
         for key in IDENTITY:
@@ -408,6 +442,10 @@ def main():
     if bad:
         print("Flow check failed — " + "; ".join(bad), file=sys.stderr)
         return 1
+    if m["clip_rule"] != "checked":
+        print(f"PASS on the whole-fight limits only. A {LEGACY} record has no clip plan, so the per-clip rule "
+              f"wasn't checked, and a combat review needs {SCHEMA}.")
+        return 0
     print("PASS within the provisional house limits. This measures the timed plan, not the picture.")
     return 0
 

@@ -2,7 +2,7 @@
 
 Project `funeral-school` · unit `arata-hair-r3` · revision r1 · source: the director's request of 2027-01-01 to use style E (Modern TV Anime) with different blue hair colours, changing the full hair colour rather than black with blue tints. Approved as "run all 6" against quote `q3` (10.50 credits).
 
-**Status: waiting for the director's pick. Nothing is locked.** The director favoured E ([round 2](../arata-style-r2/NOTES.md)).
+**Status: the director chose E1 (navy) on 2027-01-01 as the base.** The base sheet is E1 with the glove veins removed: [arata-base](../arata-base/NOTES.md). Nothing is locked yet. The director had favoured E ([round 2](../arata-style-r2/NOTES.md)).
 
 ## What changed from round 2
 

@@ -2,7 +2,7 @@
 
 Project `funeral-school` · unit `arata-views` · revision v2 · source: the director's request of 2027-01-02 ("build the side and front face close up view too"), approved against quote `q4` (7.00 credits)
 
-**Status: waiting for the director's lock.** In [Design-Pack.csv](../../Design-Pack.csv), these are `turnaround` v2 and `face` v2, both draft. The versions they replace (v1, the locked sheet alone) are marked superseded.
+**Status: locked by the director on 2027-01-02.** In [Design-Pack.csv](../../Design-Pack.csv), these are `turnaround` v2 and `face` v2, both locked. The versions they replace (v1, the locked sheet alone) are marked superseded. With them, Arata's pack passes `check_pack.py --ready`.
 
 ## The sheets
 
@@ -60,4 +60,7 @@ I checked both sheets and full-size crops of the side view (head, chest, hand an
 ## Higgsfield
 
 - The four new views are generations in Arata's asset folder.
-- The assembled sheets aren't uploaded yet. After the lock, upload both and add them to the look's images, after the main look, so clips can use them as references.
+- Both assembled sheets were uploaded on 2027-01-02 and downloaded back; each matches the local file byte for byte.
+  - Turnaround: media `27e52e97-1d3e-4486-a68e-b0d77f99aaef`.
+  - Face sheet: media `72eb704e-6dac-45ce-b00b-b0425c90eeea`.
+- Arata's look (Element `321a7f24-1b91-4e29-8fb6-a4bc73ff3c12`) now holds three images, in this order: the main sheet (`ee0736f0-168d-4708-9673-4f7dfbfb54d0`), the turnaround, then the face sheet. The look's thumbnail is still the main sheet. Pass these media IDs as image references for Arata in clips.

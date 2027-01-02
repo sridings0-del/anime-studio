@@ -44,4 +44,8 @@ Checks:
 
 - 2027-01-02, director: lock this sheet. Change the bible's hair to navy. Build the side view and the front face close-up.
 - Done 2027-01-02: the Arata prompt in [04-ai-prompts.md](../../04-ai-prompts.md) now has round 3's navy hair wording. [03-characters.md](../../03-characters.md) never described his hair, so it needed no change.
-- Still open: the bible's prompt still gives him "ink-black veins creeping halfway up the fingers", and it doesn't name his other locked traits. A Rigor look with the veins may also be needed as a separate state.
+- 2027-01-02, director: the base form has clean gloves, and the bible lists his other locked traits. Done:
+  - the Arata prompt in [04-ai-prompts.md](../../04-ai-prompts.md) now says fair skin, deep blue eyes, navy trousers, black lace-up boots and clean, unmarked gloves;
+  - the old vein wording sits in a note under the prompt, for his Rigor state.
+- Also 2027-01-02: the side view and front face close-up were locked ([arata-views](../arata-views/NOTES.md)), which completes Arata's pack.
+- Still open: a Rigor look with the veins, as a separate state.
